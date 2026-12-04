@@ -1,0 +1,25 @@
+{
+  "projection_head_local_to_photo11": [
+    [
+      16.149826049804688,
+      4.615595817565918,
+      -0.3061899244785309,
+      499.4446716308594
+    ],
+    [
+      0.15189632773399353,
+      5.960752487182617,
+      -16.343048095703125,
+      1005.251953125
+    ],
+    [
+      0.0003076286520808935,
+      0.009980885311961174,
+      -0.0005359884235076606,
+      1.0774983167648315
+    ]
+  ],
+  "camera_path": "D:\\cadjeagerbench-runtime\\red-ressha\\.mechanical\\visual\\fit-719f85e28c334ede975bc107f0d9f17d\\camera.json",
+  "units": "head-local authoring mm; fixed photo11 image 1024x1366",
+  "scope": "projection for reference-constrained x/z edits; y depth protected"
+}

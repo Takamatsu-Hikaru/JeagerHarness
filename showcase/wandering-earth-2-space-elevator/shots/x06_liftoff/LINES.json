@@ -1,0 +1,2583 @@
+{
+ "shot": "x06_liftoff",
+ "frames": {
+  "660": {
+   "anchors": {
+    "tower.L.jawFoot": [
+     441,
+     282
+    ],
+    "tower.L.jawShoulder": [
+     441,
+     185
+    ],
+    "tower.L.jawNose": [
+     527,
+     222
+    ],
+    "tower.L.ramStop": [
+     344,
+     154
+    ],
+    "tower.L.cradleHeel": [
+     322,
+     251
+    ],
+    "tower.R.jawNose": [
+     731,
+     202
+    ],
+    "car.near_left_outlet": [
+     560,
+     138
+    ],
+    "car.near_right_outlet": [
+     744,
+     102
+    ],
+    "car.far_left_outlet": [
+     630,
+     191
+    ],
+    "car.near_left_sleeve": [
+     583,
+     70
+    ],
+    "car.near_right_sleeve": [
+     725,
+     39
+    ]
+   },
+   "lines": {
+    "tower.L.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       386,
+       1
+      ],
+      [
+       366,
+       150
+      ]
+     ]
+    },
+    "tower.L.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       441,
+       185
+      ],
+      [
+       527,
+       222
+      ],
+      [
+       526,
+       240
+      ],
+      [
+       441,
+       282
+      ],
+      [
+       441,
+       185
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       731,
+       202
+      ],
+      [
+       835,
+       115
+      ],
+      [
+       837,
+       252
+      ],
+      [
+       732,
+       223
+      ],
+      [
+       731,
+       202
+      ]
+     ]
+    },
+    "tower.R.flankJaw": {
+     "kind": "fold",
+     "pts": [
+      [
+       1177,
+       14
+      ],
+      [
+       1228,
+       0
+      ],
+      [
+       1267,
+       164
+      ],
+      [
+       1186,
+       206
+      ],
+      [
+       1177,
+       14
+      ]
+     ]
+    },
+    "tower.L.cradle": {
+     "kind": "step",
+     "pts": [
+      [
+       322,
+       192
+      ],
+      [
+       363,
+       251
+      ],
+      [
+       322,
+       251
+      ],
+      [
+       322,
+       192
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       560,
+       138
+      ],
+      [
+       744,
+       102
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       583,
+       70
+      ],
+      [
+       725,
+       39
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       560,
+       138
+      ],
+      [
+       559,
+       164
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       744,
+       102
+      ],
+      [
+       743,
+       133
+      ]
+     ]
+    },
+    "bank.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       -15,
+       172
+      ],
+      [
+       74,
+       150
+      ],
+      [
+       135,
+       120
+      ],
+      [
+       183,
+       76
+      ],
+      [
+       242,
+       67
+      ],
+      [
+       288,
+       89
+      ],
+      [
+       322,
+       150
+      ]
+     ]
+    },
+    "bank.right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       854,
+       225
+      ],
+      [
+       893,
+       185
+      ],
+      [
+       948,
+       176
+      ],
+      [
+       986,
+       146
+      ],
+      [
+       1019,
+       127
+      ],
+      [
+       1062,
+       142
+      ],
+      [
+       1110,
+       201
+      ]
+     ]
+    },
+    "bank.blanket": {
+     "kind": "fold",
+     "pts": [
+      [
+       0,
+       392
+      ],
+      [
+       210,
+       345
+      ],
+      [
+       430,
+       382
+      ],
+      [
+       617,
+       343
+      ],
+      [
+       824,
+       369
+      ],
+      [
+       990,
+       345
+      ],
+      [
+       1270,
+       385
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       521,
+       125
+      ],
+      [
+       554,
+       146
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       175
+      ],
+      [
+       610,
+       183
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       130
+      ],
+      [
+       837,
+       49
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       151
+      ],
+      [
+       834,
+       94
+      ]
+     ]
+    }
+   }
+  },
+  "680": {
+   "anchors": {
+    "tower.L.jawFoot": [
+     440,
+     282
+    ],
+    "tower.L.jawShoulder": [
+     441,
+     185
+    ],
+    "tower.L.jawNose": [
+     527,
+     222
+    ],
+    "tower.L.ramStop": [
+     344,
+     154
+    ],
+    "tower.L.cradleHeel": [
+     322,
+     251
+    ],
+    "tower.R.jawNose": [
+     731,
+     202
+    ],
+    "car.near_left_outlet": [
+     560,
+     137
+    ],
+    "car.near_right_outlet": [
+     744,
+     100
+    ],
+    "car.far_left_outlet": [
+     630,
+     191
+    ],
+    "car.near_left_sleeve": [
+     583,
+     68
+    ],
+    "car.near_right_sleeve": [
+     725,
+     38
+    ]
+   },
+   "lines": {
+    "tower.L.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       387,
+       1
+      ],
+      [
+       366,
+       150
+      ]
+     ]
+    },
+    "tower.L.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       441,
+       185
+      ],
+      [
+       526,
+       222
+      ],
+      [
+       526,
+       239
+      ],
+      [
+       440,
+       282
+      ],
+      [
+       441,
+       185
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       731,
+       202
+      ],
+      [
+       835,
+       113
+      ],
+      [
+       837,
+       250
+      ],
+      [
+       731,
+       221
+      ],
+      [
+       731,
+       202
+      ]
+     ]
+    },
+    "tower.R.flankJaw": {
+     "kind": "fold",
+     "pts": [
+      [
+       1177,
+       10
+      ],
+      [
+       1215,
+       0
+      ],
+      [
+       1267,
+       161
+      ],
+      [
+       1186,
+       202
+      ],
+      [
+       1177,
+       10
+      ]
+     ]
+    },
+    "tower.L.cradle": {
+     "kind": "step",
+     "pts": [
+      [
+       322,
+       192
+      ],
+      [
+       363,
+       251
+      ],
+      [
+       322,
+       251
+      ],
+      [
+       322,
+       192
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       560,
+       137
+      ],
+      [
+       744,
+       100
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       583,
+       68
+      ],
+      [
+       725,
+       38
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       560,
+       137
+      ],
+      [
+       559,
+       166
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       744,
+       100
+      ],
+      [
+       743,
+       134
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       124
+      ],
+      [
+       554,
+       146
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       176
+      ],
+      [
+       610,
+       183
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       779,
+       129
+      ],
+      [
+       837,
+       48
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       150
+      ],
+      [
+       834,
+       94
+      ]
+     ]
+    }
+   }
+  },
+  "700": {
+   "anchors": {
+    "tower.L.jawFoot": [
+     440,
+     282
+    ],
+    "tower.L.jawShoulder": [
+     441,
+     185
+    ],
+    "tower.L.jawNose": [
+     527,
+     222
+    ],
+    "tower.L.ramStop": [
+     344,
+     154
+    ],
+    "tower.L.cradleHeel": [
+     322,
+     251
+    ],
+    "tower.R.jawNose": [
+     731,
+     202
+    ],
+    "car.near_left_outlet": [
+     560,
+     139
+    ],
+    "car.near_right_outlet": [
+     744,
+     100
+    ],
+    "car.far_left_outlet": [
+     630,
+     191
+    ],
+    "car.near_left_sleeve": [
+     583,
+     71
+    ],
+    "car.near_right_sleeve": [
+     725,
+     39
+    ]
+   },
+   "lines": {
+    "tower.L.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       387,
+       2
+      ],
+      [
+       367,
+       150
+      ]
+     ]
+    },
+    "tower.L.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       441,
+       185
+      ],
+      [
+       527,
+       221
+      ],
+      [
+       526,
+       239
+      ],
+      [
+       441,
+       282
+      ],
+      [
+       441,
+       185
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       731,
+       201
+      ],
+      [
+       834,
+       112
+      ],
+      [
+       837,
+       248
+      ],
+      [
+       731,
+       220
+      ],
+      [
+       731,
+       201
+      ]
+     ]
+    },
+    "tower.R.flankJaw": {
+     "kind": "fold",
+     "pts": [
+      [
+       1175,
+       7
+      ],
+      [
+       1201,
+       0
+      ],
+      [
+       1267,
+       157
+      ],
+      [
+       1185,
+       199
+      ],
+      [
+       1175,
+       7
+      ]
+     ]
+    },
+    "tower.L.cradle": {
+     "kind": "step",
+     "pts": [
+      [
+       323,
+       192
+      ],
+      [
+       364,
+       251
+      ],
+      [
+       323,
+       251
+      ],
+      [
+       323,
+       192
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       560,
+       139
+      ],
+      [
+       744,
+       100
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       583,
+       71
+      ],
+      [
+       725,
+       39
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       560,
+       139
+      ],
+      [
+       559,
+       166
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       744,
+       100
+      ],
+      [
+       743,
+       132
+      ]
+     ]
+    },
+    "bank.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       -15,
+       127
+      ],
+      [
+       76,
+       110
+      ],
+      [
+       125,
+       76
+      ],
+      [
+       180,
+       56
+      ],
+      [
+       244,
+       54
+      ],
+      [
+       289,
+       63
+      ],
+      [
+       322,
+       125
+      ]
+     ]
+    },
+    "bank.right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       859,
+       194
+      ],
+      [
+       894,
+       155
+      ],
+      [
+       936,
+       142
+      ],
+      [
+       961,
+       92
+      ],
+      [
+       1009,
+       83
+      ],
+      [
+       1056,
+       107
+      ],
+      [
+       1110,
+       180
+      ]
+     ]
+    },
+    "bank.blanket": {
+     "kind": "fold",
+     "pts": [
+      [
+       0,
+       415
+      ],
+      [
+       201,
+       399
+      ],
+      [
+       423,
+       407
+      ],
+      [
+       564,
+       306
+      ],
+      [
+       648,
+       423
+      ],
+      [
+       824,
+       363
+      ],
+      [
+       1000,
+       340
+      ],
+      [
+       1270,
+       366
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       124
+      ],
+      [
+       554,
+       146
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       176
+      ],
+      [
+       610,
+       183
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       779,
+       129
+      ],
+      [
+       837,
+       48
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       150
+      ],
+      [
+       834,
+       94
+      ]
+     ]
+    }
+   }
+  },
+  "720": {
+   "anchors": {
+    "tower.L.jawFoot": [
+     440,
+     282
+    ],
+    "tower.L.jawShoulder": [
+     441,
+     185
+    ],
+    "tower.L.jawNose": [
+     527,
+     222
+    ],
+    "tower.L.ramStop": [
+     344,
+     154
+    ],
+    "tower.L.cradleHeel": [
+     322,
+     251
+    ],
+    "tower.R.jawNose": [
+     731,
+     202
+    ],
+    "car.near_left_outlet": [
+     560,
+     132
+    ],
+    "car.near_right_outlet": [
+     744,
+     96
+    ],
+    "car.far_left_outlet": [
+     630,
+     185
+    ],
+    "car.far_right_outlet": [
+     790,
+     139
+    ],
+    "car.near_left_sleeve": [
+     583,
+     64
+    ],
+    "car.near_right_sleeve": [
+     725,
+     34
+    ]
+   },
+   "lines": {
+    "tower.L.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       387,
+       2
+      ],
+      [
+       366,
+       150
+      ]
+     ]
+    },
+    "tower.L.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       441,
+       185
+      ],
+      [
+       526,
+       222
+      ],
+      [
+       525,
+       240
+      ],
+      [
+       440,
+       282
+      ],
+      [
+       441,
+       185
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       730,
+       203
+      ],
+      [
+       834,
+       114
+      ],
+      [
+       836,
+       251
+      ],
+      [
+       731,
+       221
+      ],
+      [
+       730,
+       203
+      ]
+     ]
+    },
+    "tower.R.flankJaw": {
+     "kind": "fold",
+     "pts": [
+      [
+       1176,
+       11
+      ],
+      [
+       1216,
+       0
+      ],
+      [
+       1267,
+       161
+      ],
+      [
+       1185,
+       203
+      ],
+      [
+       1176,
+       11
+      ]
+     ]
+    },
+    "tower.L.cradle": {
+     "kind": "step",
+     "pts": [
+      [
+       322,
+       192
+      ],
+      [
+       363,
+       251
+      ],
+      [
+       322,
+       251
+      ],
+      [
+       322,
+       192
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       560,
+       132
+      ],
+      [
+       744,
+       96
+      ]
+     ]
+    },
+    "car.rear_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       630,
+       185
+      ],
+      [
+       790,
+       139
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       583,
+       64
+      ],
+      [
+       725,
+       34
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       560,
+       132
+      ],
+      [
+       559,
+       164
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       744,
+       96
+      ],
+      [
+       743,
+       132
+      ]
+     ]
+    },
+    "bank.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       -15,
+       103
+      ],
+      [
+       63,
+       88
+      ],
+      [
+       119,
+       62
+      ],
+      [
+       176,
+       43
+      ],
+      [
+       238,
+       45
+      ],
+      [
+       293,
+       60
+      ],
+      [
+       323,
+       106
+      ]
+     ]
+    },
+    "bank.right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       857,
+       170
+      ],
+      [
+       892,
+       147
+      ],
+      [
+       939,
+       107
+      ],
+      [
+       957,
+       53
+      ],
+      [
+       991,
+       38
+      ],
+      [
+       1054,
+       68
+      ],
+      [
+       1110,
+       128
+      ]
+     ]
+    },
+    "bank.blanket": {
+     "kind": "fold",
+     "pts": [
+      [
+       0,
+       456
+      ],
+      [
+       209,
+       440
+      ],
+      [
+       424,
+       398
+      ],
+      [
+       554,
+       291
+      ],
+      [
+       652,
+       294
+      ],
+      [
+       828,
+       263
+      ],
+      [
+       986,
+       293
+      ],
+      [
+       1270,
+       298
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       118
+      ],
+      [
+       553,
+       140
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       520,
+       169
+      ],
+      [
+       608,
+       178
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       123
+      ],
+      [
+       836,
+       43
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       780,
+       145
+      ],
+      [
+       833,
+       89
+      ]
+     ]
+    }
+   }
+  },
+  "732": {
+   "anchors": {
+    "tower.L.jawFoot": [
+     437,
+     452
+    ],
+    "tower.L.jawShoulder": [
+     439,
+     355
+    ],
+    "tower.L.jawNose": [
+     523,
+     393
+    ],
+    "tower.L.ramStop": [
+     345,
+     323
+    ],
+    "tower.L.cradleHeel": [
+     317,
+     422
+    ],
+    "tower.R.jawNose": [
+     729,
+     373
+    ],
+    "tower.R.slideFoot": [
+     888,
+     37
+    ],
+    "tower.R.channelHeel": [
+     1016,
+     125
+    ],
+    "tower.L.boxFoot": [
+     314,
+     191
+    ],
+    "car.near_left_outlet": [
+     564,
+     154
+    ],
+    "car.near_right_outlet": [
+     738,
+     111
+    ],
+    "car.far_left_outlet": [
+     631,
+     201
+    ],
+    "car.far_right_outlet": [
+     785,
+     162
+    ],
+    "car.near_left_sleeve": [
+     588,
+     96
+    ],
+    "car.near_right_sleeve": [
+     720,
+     57
+    ]
+   },
+   "lines": {
+    "tower.L.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       293,
+       0
+      ],
+      [
+       264,
+       214
+      ]
+     ]
+    },
+    "tower.L.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       530,
+       0
+      ],
+      [
+       524,
+       216
+      ]
+     ]
+    },
+    "tower.L.rail": {
+     "kind": "fold",
+     "pts": [
+      [
+       466,
+       0
+      ],
+      [
+       456,
+       214
+      ]
+     ]
+    },
+    "tower.R.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       819,
+       0
+      ],
+      [
+       830,
+       191
+      ]
+     ]
+    },
+    "tower.R.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1253,
+       0
+      ],
+      [
+       1254,
+       2
+      ]
+     ]
+    },
+    "tower.L.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       440,
+       355
+      ],
+      [
+       525,
+       393
+      ],
+      [
+       524,
+       411
+      ],
+      [
+       436,
+       452
+      ],
+      [
+       440,
+       355
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       731,
+       373
+      ],
+      [
+       833,
+       292
+      ],
+      [
+       840,
+       430
+      ],
+      [
+       733,
+       400
+      ],
+      [
+       731,
+       373
+      ]
+     ]
+    },
+    "tower.R.slide": {
+     "kind": "step",
+     "pts": [
+      [
+       942,
+       0
+      ],
+      [
+       943,
+       8
+      ],
+      [
+       888,
+       37
+      ],
+      [
+       884,
+       0
+      ]
+     ]
+    },
+    "tower.R.channel": {
+     "kind": "seam",
+     "pts": [
+      [
+       1013,
+       0
+      ],
+      [
+       1016,
+       125
+      ],
+      [
+       992,
+       133
+      ],
+      [
+       986,
+       0
+      ]
+     ]
+    },
+    "tower.L.guy2": {
+     "kind": "seam",
+     "pts": [
+      [
+       118,
+       0
+      ],
+      [
+       99,
+       98
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       564,
+       154
+      ],
+      [
+       738,
+       111
+      ]
+     ]
+    },
+    "car.rear_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       631,
+       201
+      ],
+      [
+       785,
+       162
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       588,
+       96
+      ],
+      [
+       720,
+       57
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       564,
+       154
+      ],
+      [
+       563,
+       181
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       738,
+       111
+      ],
+      [
+       737,
+       143
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       525,
+       139
+      ],
+      [
+       556,
+       158
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       524,
+       197
+      ],
+      [
+       612,
+       208
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       775,
+       153
+      ],
+      [
+       818,
+       62
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       777,
+       175
+      ],
+      [
+       818,
+       128
+      ]
+     ]
+    }
+   }
+  },
+  "740": {
+   "anchors": {
+    "tower.R.slideFoot": [
+     884,
+     271
+    ],
+    "tower.R.channelHeel": [
+     1020,
+     365
+    ],
+    "tower.L.boxFoot": [
+     309,
+     414
+    ],
+    "car.near_left_outlet": [
+     573,
+     151
+    ],
+    "car.near_right_outlet": [
+     723,
+     96
+    ],
+    "car.far_left_outlet": [
+     632,
+     207
+    ],
+    "car.far_right_outlet": [
+     767,
+     155
+    ],
+    "car.near_left_sleeve": [
+     593,
+     108
+    ],
+    "car.near_right_sleeve": [
+     707,
+     60
+    ]
+   },
+   "lines": {
+    "tower.L.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       353,
+       0
+      ],
+      [
+       256,
+       436
+      ]
+     ]
+    },
+    "tower.L.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       544,
+       0
+      ],
+      [
+       521,
+       438
+      ]
+     ]
+    },
+    "tower.L.rail": {
+     "kind": "fold",
+     "pts": [
+      [
+       491,
+       0
+      ],
+      [
+       452,
+       437
+      ]
+     ]
+    },
+    "tower.R.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       790,
+       0
+      ],
+      [
+       834,
+       428
+      ]
+     ]
+    },
+    "tower.R.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1141,
+       0
+      ],
+      [
+       1241,
+       241
+      ]
+     ]
+    },
+    "tower.R.jaw": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       805,
+       563
+      ],
+      [
+       843,
+       535
+      ],
+      [
+       846,
+       563
+      ]
+     ]
+    },
+    "tower.R.slide": {
+     "kind": "step",
+     "pts": [
+      [
+       893,
+       0
+      ],
+      [
+       937,
+       247
+      ],
+      [
+       884,
+       271
+      ],
+      [
+       838,
+       0
+      ]
+     ]
+    },
+    "tower.R.channel": {
+     "kind": "seam",
+     "pts": [
+      [
+       957,
+       76
+      ],
+      [
+       985,
+       59
+      ],
+      [
+       1020,
+       365
+      ],
+      [
+       995,
+       373
+      ],
+      [
+       957,
+       76
+      ]
+     ]
+    },
+    "tower.L.guy2": {
+     "kind": "seam",
+     "pts": [
+      [
+       206,
+       0
+      ],
+      [
+       105,
+       315
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       573,
+       151
+      ],
+      [
+       723,
+       96
+      ]
+     ]
+    },
+    "car.rear_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       632,
+       207
+      ],
+      [
+       767,
+       155
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       593,
+       108
+      ],
+      [
+       707,
+       60
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       573,
+       151
+      ],
+      [
+       572,
+       171
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       723,
+       96
+      ],
+      [
+       722,
+       123
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       539,
+       151
+      ],
+      [
+       562,
+       165
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       540,
+       204
+      ],
+      [
+       619,
+       211
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       754,
+       151
+      ],
+      [
+       793,
+       63
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       757,
+       177
+      ],
+      [
+       795,
+       115
+      ]
+     ]
+    }
+   }
+  },
+  "746": {
+   "anchors": {
+    "tower.R.slideFoot": [
+     889,
+     390
+    ],
+    "tower.R.channelHeel": [
+     1033,
+     493
+    ],
+    "tower.L.boxFoot": [
+     298,
+     532
+    ],
+    "car.near_left_outlet": [
+     576,
+     148
+    ],
+    "car.near_right_outlet": [
+     715,
+     87
+    ],
+    "car.far_left_outlet": [
+     633,
+     204
+    ],
+    "car.far_right_outlet": [
+     754,
+     157
+    ],
+    "car.near_left_sleeve": [
+     600,
+     108
+    ],
+    "car.near_right_sleeve": [
+     700,
+     62
+    ]
+   },
+   "lines": {
+    "tower.L.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       389,
+       0
+      ],
+      [
+       242,
+       556
+      ]
+     ]
+    },
+    "tower.L.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       554,
+       0
+      ],
+      [
+       517,
+       558
+      ]
+     ]
+    },
+    "tower.L.rail": {
+     "kind": "fold",
+     "pts": [
+      [
+       506,
+       2
+      ],
+      [
+       445,
+       558
+      ]
+     ]
+    },
+    "tower.L.outerRib": {
+     "kind": "step",
+     "pts": [
+      [
+       402,
+       4
+      ],
+      [
+       280,
+       510
+      ]
+     ]
+    },
+    "tower.R.in": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       774,
+       0
+      ],
+      [
+       842,
+       558
+      ]
+     ]
+    },
+    "tower.R.out": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1076,
+       0
+      ],
+      [
+       1252,
+       361
+      ]
+     ]
+    },
+    "tower.R.guide": {
+     "kind": "fold",
+     "pts": [
+      [
+       954,
+       0
+      ],
+      [
+       1114,
+       443
+      ]
+     ]
+    },
+    "tower.L.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       385,
+       513
+      ],
+      [
+       371,
+       563
+      ]
+     ]
+    },
+    "tower.R.slide": {
+     "kind": "step",
+     "pts": [
+      [
+       827,
+       77
+      ],
+      [
+       877,
+       54
+      ],
+      [
+       942,
+       367
+      ],
+      [
+       889,
+       390
+      ],
+      [
+       827,
+       77
+      ]
+     ]
+    },
+    "tower.R.channel": {
+     "kind": "seam",
+     "pts": [
+      [
+       956,
+       195
+      ],
+      [
+       983,
+       178
+      ],
+      [
+       1034,
+       493
+      ],
+      [
+       1008,
+       501
+      ],
+      [
+       956,
+       195
+      ]
+     ]
+    },
+    "tower.L.shoe": {
+     "kind": "step",
+     "pts": [
+      [
+       345,
+       269
+      ],
+      [
+       383,
+       249
+      ],
+      [
+       335,
+       533
+      ],
+      [
+       298,
+       532
+      ],
+      [
+       345,
+       269
+      ]
+     ]
+    },
+    "tower.L.head": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       154,
+       0
+      ],
+      [
+       125,
+       71
+      ],
+      [
+       14,
+       303
+      ]
+     ]
+    },
+    "tower.L.bridge": {
+     "kind": "fold",
+     "pts": [
+      [
+       150,
+       12
+      ],
+      [
+       240,
+       17
+      ],
+      [
+       321,
+       30
+      ],
+      [
+       378,
+       31
+      ]
+     ]
+    },
+    "tower.L.guy1": {
+     "kind": "seam",
+     "pts": [
+      [
+       212,
+       0
+      ],
+      [
+       27,
+       468
+      ]
+     ]
+    },
+    "tower.L.guy2": {
+     "kind": "seam",
+     "pts": [
+      [
+       258,
+       0
+      ],
+      [
+       95,
+       426
+      ]
+     ]
+    },
+    "tower.L.guy3": {
+     "kind": "seam",
+     "pts": [
+      [
+       316,
+       0
+      ],
+      [
+       146,
+       559
+      ]
+     ]
+    },
+    "tower.L.guy4": {
+     "kind": "seam",
+     "pts": [
+      [
+       344,
+       0
+      ],
+      [
+       185,
+       559
+      ]
+     ]
+    },
+    "tower.R.guy1": {
+     "kind": "seam",
+     "pts": [
+      [
+       1180,
+       215
+      ],
+      [
+       1257,
+       351
+      ]
+     ]
+    },
+    "tower.R.guy2": {
+     "kind": "seam",
+     "pts": [
+      [
+       1201,
+       235
+      ],
+      [
+       1262,
+       321
+      ]
+     ]
+    },
+    "tower.R.highGuy": {
+     "kind": "seam",
+     "pts": [
+      [
+       1231,
+       0
+      ],
+      [
+       1265,
+       62
+      ]
+     ]
+    },
+    "tower.L.centerGuy": {
+     "kind": "seam",
+     "pts": [
+      [
+       608,
+       0
+      ],
+      [
+       589,
+       562
+      ]
+     ]
+    },
+    "tower.L.centerGuide": {
+     "kind": "seam",
+     "pts": [
+      [
+       637,
+       0
+      ],
+      [
+       640,
+       561
+      ]
+     ]
+    },
+    "tower.R.centerGuide": {
+     "kind": "seam",
+     "pts": [
+      [
+       698,
+       0
+      ],
+      [
+       736,
+       559
+      ]
+     ]
+    },
+    "tower.R.centerGuy": {
+     "kind": "seam",
+     "pts": [
+      [
+       765,
+       0
+      ],
+      [
+       759,
+       65
+      ]
+     ]
+    },
+    "car.forward_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       576,
+       148
+      ],
+      [
+       715,
+       87
+      ]
+     ]
+    },
+    "car.rear_pod_base": {
+     "kind": "step",
+     "pts": [
+      [
+       633,
+       204
+      ],
+      [
+       754,
+       157
+      ]
+     ]
+    },
+    "car.forward_roof": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       600,
+       108
+      ],
+      [
+       700,
+       62
+      ]
+     ]
+    },
+    "car.left_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       576,
+       148
+      ],
+      [
+       575,
+       167
+      ]
+     ]
+    },
+    "car.right_flame": {
+     "kind": "paint",
+     "pts": [
+      [
+       715,
+       87
+      ],
+      [
+       714,
+       111
+      ]
+     ]
+    },
+    "guide.port.upper tie": {
+     "kind": "fold",
+     "pts": [
+      [
+       545,
+       147
+      ],
+      [
+       568,
+       160
+      ]
+     ]
+    },
+    "guide.port.tracking arm": {
+     "kind": "fold",
+     "pts": [
+      [
+       546,
+       198
+      ],
+      [
+       620,
+       205
+      ]
+     ]
+    },
+    "guide.starboard.ram": {
+     "kind": "fold",
+     "pts": [
+      [
+       743,
+       142
+      ],
+      [
+       774,
+       69
+      ]
+     ]
+    },
+    "guide.starboard.rod": {
+     "kind": "fold",
+     "pts": [
+      [
+       750,
+       163
+      ],
+      [
+       780,
+       112
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "tower.bays": {
+   "shape": "double-depth service frame with guide flanges, sliding plates and recessed machinery"
+  },
+  "tower.jaws": {
+   "shape": "projecting, ribbed wedge service decks and west lower cradle"
+  },
+  "tower.guy": {
+   "shape": "fanned independent guy lines strung across the open sky"
+  },
+  "car": {
+   "shape": "SEV-02 shared mesh, four twin-nozzle pods and guides",
+   "notes": "Front pod-to-pod chord and sleeve crowns register the forward face. The rear pod chord sets belly depth."
+  },
+  "bank.left": {
+   "shape": "Three overlapping cool rolls venting toward camera-left."
+  },
+  "bank.right": {
+   "shape": "Warm rounded foreground head with a separate taller, receding shoulder."
+  },
+  "bank.blanket": {
+   "shape": "Low scudding foreground steam; a ragged dark trough opens left of centre."
+  },
+  "guide links": {
+   "shape": "Upper hydraulic barrel and lower link meet each sliding rail carriage."
+  }
+ },
+ "ratios": [
+  "746: clear lane between the inner flanges is 0.17 frame widths at the top and 0.25 at the bottom.",
+  "660: west and east launch jaws project about 0.07 and 0.08 frame widths into the launch bay.",
+  "The two forward nozzles span 0.144 of the film width at 660 and 0.109 at 746."
+ ]
+}

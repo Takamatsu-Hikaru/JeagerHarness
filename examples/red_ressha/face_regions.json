@@ -1,0 +1,15 @@
+{
+  "reference": "D:/Temp/codex-clipboard-32459e61-76d3-446a-b0fd-8e72f0749932.jpg",
+  "camera": "validation/head-registration.json",
+  "annotation": "Manual visible outlines frozen before this refinement. Approximate 5 px boundary uncertainty. Eye scores measure gold insert placement through a hidden visor, separately from transmitted appearance. Equal-weight mean excludes the overlapping face_outline diagnostic.",
+  "crop": [240,360,700,980],
+  "regions": {
+    "helmet": {"prefixes":["helmet shaped", "forehead", "silver crown", "crown cast", "helmet front", "helmet raised"], "polygon":[[256,597],[272,531],[297,470],[271,469],[270,438],[284,399],[301,373],[329,367],[405,373],[432,366],[489,373],[567,373],[593,383],[618,420],[630,458],[617,484],[643,541],[661,599]], "note":"Crown envelope including its silver crest and badge, above the black carrier."},
+    "badge": {"prefixes":["forehead ivory"], "polygon":[[376,546],[381,520],[403,470],[413,455],[434,451],[436,477],[488,479],[493,453],[512,458],[526,491],[546,530],[552,549],[543,561],[522,566],[398,565],[384,558]], "holes":[[[423,532],[435,484],[485,484],[510,531]]]},
+    "goggles": {"prefixes":["smoke transparent"], "polygon":[[300,714],[638,713],[621,755],[601,802],[568,799],[530,785],[488,776],[459,777],[429,770],[393,778],[362,792],[337,805],[322,788],[310,757]]},
+    "eye_left": {"prefixes":["gold eye window -1"], "hide":["smoke transparent"], "polygon":[[319,723],[395,724],[407,732],[408,746],[397,754],[329,750],[321,744]]},
+    "eye_right": {"prefixes":["gold eye window 1"], "hide":["smoke transparent"], "polygon":[[526,726],[597,725],[607,732],[603,746],[591,753],[528,752],[520,743]]},
+    "silver_face": {"prefixes":["FACE_continuous"], "polygon":[[345,800],[391,779],[428,770],[456,779],[489,776],[535,787],[573,803],[558,837],[540,877],[515,926],[486,919],[461,913],[436,918],[406,927],[382,887],[361,846]]},
+    "face_outline": {"prefixes":["FACE_continuous", "smoke transparent", "blue chin", "blue solid", "lower ivory"], "polygon":[[277,685],[309,676],[399,674],[537,674],[622,680],[651,687],[653,711],[636,718],[617,784],[589,837],[566,895],[538,945],[510,960],[404,960],[381,947],[355,895],[331,837],[310,783],[296,717],[277,714]]}
+  }
+}

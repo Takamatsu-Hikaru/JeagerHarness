@@ -1,0 +1,1590 @@
+{
+  "shot": "l8_spine",
+  "frames": {
+    "2805": {
+      "anchors": {
+        "chain.bore": [
+          648,
+          438
+        ],
+        "chain.tank_cap": [
+          1129,
+          397
+        ],
+        "clamp.small": [
+          462,
+          366
+        ]
+      },
+      "lines": {
+        "chain.crown": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              602,
+              401
+            ],
+            [
+              675,
+              403
+            ],
+            [
+              713,
+              417
+            ],
+            [
+              707,
+              470
+            ],
+            [
+              606,
+              470
+            ]
+          ]
+        },
+        "chain.bore_edge": {
+          "kind": "step",
+          "pts": [
+            [
+              619,
+              429
+            ],
+            [
+              637,
+              420
+            ],
+            [
+              665,
+              424
+            ],
+            [
+              683,
+              444
+            ],
+            [
+              663,
+              457
+            ],
+            [
+              628,
+              457
+            ],
+            [
+              617,
+              445
+            ],
+            [
+              619,
+              429
+            ]
+          ]
+        },
+        "chain.starboard": {
+          "kind": "fold",
+          "pts": [
+            [
+              757,
+              493
+            ],
+            [
+              825,
+              493
+            ],
+            [
+              928,
+              530
+            ],
+            [
+              985,
+              558
+            ]
+          ]
+        },
+        "chain.tank": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1090,
+              505
+            ],
+            [
+              1102,
+              410
+            ],
+            [
+              1111,
+              396
+            ],
+            [
+              1135,
+              391
+            ],
+            [
+              1156,
+              398
+            ],
+            [
+              1161,
+              413
+            ],
+            [
+              1145,
+              502
+            ]
+          ]
+        },
+        "chain.port_berth_chine": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              131,
+              534
+            ],
+            [
+              139,
+              508
+            ],
+            [
+              151,
+              480
+            ],
+            [
+              154,
+              458
+            ],
+            [
+              173,
+              435
+            ],
+            [
+              187,
+              420
+            ],
+            [
+              207,
+              416
+            ],
+            [
+              211,
+              435
+            ],
+            [
+              190,
+              461
+            ],
+            [
+              174,
+              505
+            ],
+            [
+              159,
+              542
+            ],
+            [
+              150,
+              549
+            ],
+            [
+              131,
+              534
+            ]
+          ]
+        },
+        "chain.port_berth_fork": {
+          "kind": "fold",
+          "pts": [
+            [
+              146,
+              398
+            ],
+            [
+              154,
+              397
+            ],
+            [
+              190,
+              416
+            ],
+            [
+              203,
+              422
+            ],
+            [
+              198,
+              431
+            ],
+            [
+              162,
+              411
+            ],
+            [
+              146,
+              398
+            ]
+          ]
+        },
+        "chain.port_saddle": {
+          "kind": "step",
+          "pts": [
+            [
+              323,
+              443
+            ],
+            [
+              366,
+              422
+            ],
+            [
+              390,
+              412
+            ],
+            [
+              401,
+              419
+            ],
+            [
+              399,
+              430
+            ],
+            [
+              333,
+              462
+            ],
+            [
+              323,
+              458
+            ]
+          ]
+        }
+      }
+    },
+    "2821": {
+      "anchors": {},
+      "lines": {
+        "rail5.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              26,
+              38
+            ],
+            [
+              95,
+              539
+            ]
+          ]
+        },
+        "rail42.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              346,
+              40
+            ],
+            [
+              379,
+              539
+            ]
+          ]
+        },
+        "rail50.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              529,
+              47
+            ],
+            [
+              535,
+              292
+            ]
+          ]
+        },
+        "rail51.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              716,
+              21
+            ],
+            [
+              707,
+              529
+            ]
+          ]
+        },
+        "rail14.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              890,
+              54
+            ],
+            [
+              863,
+              525
+            ]
+          ]
+        },
+        "rail17.ridge": {
+          "kind": "fold",
+          "pts": [
+            [
+              1102,
+              190
+            ],
+            [
+              1067,
+              508
+            ]
+          ]
+        }
+      }
+    },
+    "2841": {
+      "anchors": {
+        "far.pylon_top": [
+          431,
+          46
+        ],
+        "far.sill": [
+          678,
+          448
+        ],
+        "far.port_turn": [
+          24,
+          225
+        ]
+      },
+      "lines": {
+        "far.rear_cap": {
+          "kind": "fold",
+          "pts": [
+            [
+              26,
+              226
+            ],
+            [
+              76,
+              182
+            ],
+            [
+              209,
+              141
+            ],
+            [
+              411,
+              112
+            ],
+            [
+              603,
+              105
+            ],
+            [
+              773,
+              109
+            ],
+            [
+              975,
+              133
+            ],
+            [
+              1114,
+              165
+            ],
+            [
+              1210,
+              203
+            ]
+          ]
+        },
+        "far.front_cap": {
+          "kind": "fold",
+          "pts": [
+            [
+              23,
+              253
+            ],
+            [
+              135,
+              295
+            ],
+            [
+              331,
+              331
+            ],
+            [
+              552,
+              346
+            ],
+            [
+              722,
+              346
+            ],
+            [
+              917,
+              329
+            ],
+            [
+              1080,
+              303
+            ],
+            [
+              1231,
+              248
+            ]
+          ]
+        },
+        "far.gallery_sill": {
+          "kind": "step",
+          "pts": [
+            [
+              225,
+              420
+            ],
+            [
+              370,
+              437
+            ],
+            [
+              546,
+              449
+            ],
+            [
+              676,
+              450
+            ],
+            [
+              784,
+              444
+            ]
+          ]
+        },
+        "far.pylon_deck": {
+          "kind": "step",
+          "pts": [
+            [
+              408,
+              108
+            ],
+            [
+              430,
+              97
+            ],
+            [
+              576,
+              96
+            ],
+            [
+              604,
+              106
+            ],
+            [
+              613,
+              163
+            ],
+            [
+              576,
+              162
+            ]
+          ]
+        }
+      }
+    },
+    "2861": {
+      "anchors": {
+        "near.port_control": [
+          151,
+          201
+        ],
+        "near.outer_lip": [
+          380,
+          506
+        ],
+        "stack.lower_shoulder": [
+          564,
+          49
+        ]
+      },
+      "lines": {
+        "near.rear_cap": {
+          "kind": "fold",
+          "pts": [
+            [
+              16,
+              256
+            ],
+            [
+              158,
+              238
+            ],
+            [
+              340,
+              219
+            ],
+            [
+              529,
+              216
+            ],
+            [
+              735,
+              219
+            ],
+            [
+              909,
+              226
+            ],
+            [
+              1070,
+              242
+            ],
+            [
+              1252,
+              263
+            ]
+          ]
+        },
+        "near.leading_gallery": {
+          "kind": "step",
+          "pts": [
+            [
+              16,
+              336
+            ],
+            [
+              151,
+              355
+            ],
+            [
+              307,
+              362
+            ],
+            [
+              478,
+              369
+            ],
+            [
+              741,
+              379
+            ],
+            [
+              965,
+              368
+            ],
+            [
+              1145,
+              340
+            ]
+          ]
+        },
+        "near.outer_lip": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              15,
+              480
+            ],
+            [
+              187,
+              498
+            ],
+            [
+              379,
+              510
+            ],
+            [
+              587,
+              519
+            ],
+            [
+              852,
+              516
+            ],
+            [
+              1103,
+              498
+            ],
+            [
+              1260,
+              472
+            ]
+          ]
+        },
+        "stack.lower_drum": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              566,
+              44
+            ],
+            [
+              545,
+              61
+            ],
+            [
+              541,
+              101
+            ],
+            [
+              532,
+              112
+            ],
+            [
+              541,
+              158
+            ],
+            [
+              560,
+              176
+            ],
+            [
+              562,
+              219
+            ],
+            [
+              576,
+              266
+            ],
+            [
+              605,
+              275
+            ],
+            [
+              690,
+              275
+            ],
+            [
+              721,
+              262
+            ],
+            [
+              738,
+              213
+            ],
+            [
+              746,
+              155
+            ],
+            [
+              762,
+              135
+            ],
+            [
+              753,
+              83
+            ],
+            [
+              735,
+              49
+            ]
+          ]
+        }
+      }
+    },
+    "2889": {
+      "anchors": {
+        "stack.upper_crown": [
+          635,
+          49
+        ],
+        "stack.upper_port": [
+          449,
+          114
+        ],
+        "stack.can_band": [
+          553,
+          374
+        ],
+        "stack.port_carrier": [
+          306,
+          329
+        ]
+      },
+      "lines": {
+        "stack.upper_tiers": {
+          "kind": "step",
+          "pts": [
+            [
+              450,
+              103
+            ],
+            [
+              547,
+              85
+            ],
+            [
+              553,
+              59
+            ],
+            [
+              615,
+              44
+            ],
+            [
+              686,
+              45
+            ],
+            [
+              720,
+              65
+            ],
+            [
+              734,
+              82
+            ],
+            [
+              754,
+              82
+            ],
+            [
+              754,
+              96
+            ],
+            [
+              836,
+              113
+            ]
+          ]
+        },
+        "stack.can_shell": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              554,
+              365
+            ],
+            [
+              557,
+              347
+            ],
+            [
+              580,
+              335
+            ],
+            [
+              616,
+              322
+            ],
+            [
+              675,
+              323
+            ],
+            [
+              714,
+              339
+            ],
+            [
+              727,
+              361
+            ],
+            [
+              731,
+              495
+            ],
+            [
+              721,
+              525
+            ],
+            [
+              677,
+              541
+            ],
+            [
+              607,
+              541
+            ],
+            [
+              558,
+              517
+            ],
+            [
+              550,
+              493
+            ],
+            [
+              554,
+              365
+            ]
+          ]
+        },
+        "stack.port_carrier": {
+          "kind": "fold",
+          "pts": [
+            [
+              12,
+              293
+            ],
+            [
+              196,
+              292
+            ],
+            [
+              202,
+              310
+            ],
+            [
+              296,
+              312
+            ],
+            [
+              312,
+              324
+            ],
+            [
+              315,
+              390
+            ],
+            [
+              200,
+              398
+            ],
+            [
+              11,
+              395
+            ]
+          ]
+        },
+        "bulkhead.recess": {
+          "kind": "fold",
+          "pts": [
+            [
+              1013,
+              21
+            ],
+            [
+              1018,
+              274
+            ],
+            [
+              1020,
+              527
+            ]
+          ]
+        },
+        "bulkhead.port_flange": {
+          "kind": "step",
+          "pts": [
+            [
+              846,
+              24
+            ],
+            [
+              855,
+              146
+            ],
+            [
+              860,
+              274
+            ]
+          ]
+        },
+        "bulkhead.outer_fold": {
+          "kind": "fold",
+          "pts": [
+            [
+              1205,
+              18
+            ],
+            [
+              1209,
+              180
+            ],
+            [
+              1215,
+              420
+            ]
+          ]
+        }
+      }
+    },
+    "2919": {
+      "anchors": {
+        "sleeve.near_lower_left": [
+          498,
+          303
+        ],
+        "sleeve.far_lower_right": [
+          856,
+          300
+        ],
+        "slot.lower_end": [
+          635,
+          455
+        ]
+      },
+      "lines": {
+        "sleeve.near_leaf": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              499,
+              105
+            ],
+            [
+              626,
+              105
+            ],
+            [
+              632,
+              120
+            ],
+            [
+              632,
+              297
+            ],
+            [
+              620,
+              307
+            ],
+            [
+              502,
+              308
+            ],
+            [
+              498,
+              303
+            ]
+          ]
+        },
+        "sleeve.far_leaf": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              722,
+              114
+            ],
+            [
+              732,
+              105
+            ],
+            [
+              847,
+              105
+            ],
+            [
+              856,
+              116
+            ],
+            [
+              856,
+              300
+            ],
+            [
+              844,
+              305
+            ],
+            [
+              718,
+              305
+            ]
+          ]
+        },
+        "slot.reflector": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              631,
+              0
+            ],
+            [
+              665,
+              0
+            ],
+            [
+              671,
+              64
+            ],
+            [
+              664,
+              94
+            ],
+            [
+              665,
+              402
+            ],
+            [
+              652,
+              418
+            ],
+            [
+              635,
+              455
+            ],
+            [
+              632,
+              365
+            ]
+          ]
+        },
+        "slot.shadow_break": {
+          "kind": "seam",
+          "pts": [
+            [
+              634,
+              273
+            ],
+            [
+              653,
+              277
+            ],
+            [
+              665,
+              280
+            ]
+          ]
+        }
+      }
+    },
+    "2949": {
+      "anchors": {
+        "collar.far_left_cheek": [
+          305,
+          428
+        ],
+        "collar.near_lamp": [
+          1103,
+          235
+        ],
+        "tower.service_step": [
+          655,
+          316
+        ],
+        "column.sun_corner": [
+          229,
+          505
+        ]
+      },
+      "lines": {
+        "collar.far_envelope": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              305,
+              425
+            ],
+            [
+              319,
+              410
+            ],
+            [
+              342,
+              411
+            ],
+            [
+              353,
+              401
+            ],
+            [
+              372,
+              410
+            ],
+            [
+              479,
+              414
+            ],
+            [
+              520,
+              401
+            ],
+            [
+              541,
+              410
+            ],
+            [
+              586,
+              412
+            ],
+            [
+              596,
+              422
+            ],
+            [
+              595,
+              474
+            ],
+            [
+              574,
+              480
+            ],
+            [
+              513,
+              478
+            ],
+            [
+              487,
+              494
+            ],
+            [
+              365,
+              495
+            ],
+            [
+              344,
+              478
+            ],
+            [
+              307,
+              477
+            ]
+          ]
+        },
+        "collar.near_envelope": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              935,
+              217
+            ],
+            [
+              948,
+              205
+            ],
+            [
+              980,
+              204
+            ],
+            [
+              991,
+              198
+            ],
+            [
+              1007,
+              210
+            ],
+            [
+              1067,
+              207
+            ],
+            [
+              1075,
+              196
+            ],
+            [
+              1094,
+              207
+            ],
+            [
+              1127,
+              209
+            ],
+            [
+              1145,
+              205
+            ],
+            [
+              1153,
+              213
+            ],
+            [
+              1174,
+              215
+            ],
+            [
+              1184,
+              223
+            ],
+            [
+              1185,
+              257
+            ],
+            [
+              1168,
+              267
+            ],
+            [
+              1135,
+              265
+            ],
+            [
+              1120,
+              282
+            ],
+            [
+              988,
+              285
+            ],
+            [
+              971,
+              270
+            ],
+            [
+              941,
+              264
+            ]
+          ]
+        },
+        "collar.lamp": {
+          "kind": "fold",
+          "pts": [
+            [
+              1077,
+              207
+            ],
+            [
+              1102,
+              217
+            ],
+            [
+              1145,
+              222
+            ],
+            [
+              1153,
+              234
+            ],
+            [
+              1148,
+              253
+            ],
+            [
+              1104,
+              247
+            ],
+            [
+              1076,
+              229
+            ]
+          ]
+        },
+        "column.light_break": {
+          "kind": "step",
+          "pts": [
+            [
+              228,
+              504
+            ],
+            [
+              245,
+              497
+            ],
+            [
+              253,
+              475
+            ],
+            [
+              272,
+              462
+            ],
+            [
+              273,
+              450
+            ],
+            [
+              290,
+              440
+            ],
+            [
+              311,
+              441
+            ]
+          ]
+        },
+        "tower.service_seam": {
+          "kind": "seam",
+          "pts": [
+            [
+              655,
+              316
+            ],
+            [
+              697,
+              315
+            ],
+            [
+              737,
+              314
+            ]
+          ]
+        },
+        "tower.knee": {
+          "kind": "fold",
+          "pts": [
+            [
+              745,
+              202
+            ],
+            [
+              758,
+              167
+            ],
+            [
+              810,
+              106
+            ],
+            [
+              859,
+              66
+            ]
+          ]
+        },
+        "column.gantry_deck": {
+          "kind": "fold",
+          "pts": [
+            [
+              493,
+              271
+            ],
+            [
+              513,
+              266
+            ],
+            [
+              550,
+              263
+            ],
+            [
+              577,
+              266
+            ]
+          ]
+        }
+      }
+    },
+    "2984": {
+      "anchors": {
+        "canopy.left_jamb": [
+          399,
+          151
+        ],
+        "canopy.right_jamb": [
+          740,
+          154
+        ],
+        "canopy.bay_sill": [
+          593,
+          172
+        ],
+        "canopy.diagonal_knee": [
+          90,
+          329
+        ]
+      },
+      "lines": {
+        "canopy.left_fascia": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              0,
+              23
+            ],
+            [
+              399,
+              23
+            ],
+            [
+              399,
+              151
+            ],
+            [
+              372,
+              155
+            ],
+            [
+              0,
+              151
+            ]
+          ]
+        },
+        "canopy.right_fascia": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              740,
+              25
+            ],
+            [
+              1280,
+              15
+            ],
+            [
+              1280,
+              145
+            ],
+            [
+              740,
+              154
+            ]
+          ]
+        },
+        "canopy.diagonal": {
+          "kind": "fold",
+          "pts": [
+            [
+              0,
+              364
+            ],
+            [
+              90,
+              281
+            ],
+            [
+              204,
+              161
+            ],
+            [
+              237,
+              159
+            ],
+            [
+              253,
+              185
+            ],
+            [
+              129,
+              319
+            ],
+            [
+              90,
+              329
+            ],
+            [
+              0,
+              430
+            ]
+          ]
+        },
+        "canopy.bay_sill": {
+          "kind": "step",
+          "pts": [
+            [
+              593,
+              133
+            ],
+            [
+              681,
+              129
+            ],
+            [
+              682,
+              174
+            ],
+            [
+              593,
+              172
+            ]
+          ]
+        },
+        "canopy.apron": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              743,
+              180
+            ],
+            [
+              998,
+              178
+            ],
+            [
+              952,
+              205
+            ],
+            [
+              903,
+              229
+            ],
+            [
+              744,
+              231
+            ]
+          ]
+        },
+        "canopy.jamb": {
+          "kind": "fold",
+          "pts": [
+            [
+              396,
+              24
+            ],
+            [
+              444,
+              -12
+            ],
+            [
+              486,
+              -8
+            ],
+            [
+              485,
+              77
+            ],
+            [
+              472,
+              103
+            ],
+            [
+              471,
+              143
+            ],
+            [
+              449,
+              158
+            ],
+            [
+              436,
+              208
+            ],
+            [
+              412,
+              218
+            ],
+            [
+              399,
+              165
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "parts": {
+    "chain": {
+      "shape": "square open-bore crown and side tank quays"
+    },
+    "far": {
+      "shape": "faceted annular docking gallery with bridge house"
+    },
+    "near": {
+      "shape": "double annular frame carrying controls"
+    },
+    "stack": {
+      "shape": "ribbed spine and three-tier nodes with opposing service arms"
+    },
+    "clamp": {
+      "shape": "suspended four-corner carriage"
+    },
+    "cables": {
+      "shape": "Fluted service rails and round tension members",
+      "notes": "Each traced line establishes the direction of a physical cross section in cables.build. Narrow gaps between neighboring ridges separate individual members."
+    },
+    "sleeve": {
+      "shape": "two box section rail sleeves enclosing open X-braced bays"
+    },
+    "slot": {
+      "shape": "offset bright backplate behind sleeves"
+    },
+    "collar": {
+      "shape": "two articulated rectangular cable carriages at distinct depths"
+    },
+    "tower": {
+      "shape": "upper service pier with diagonal knee and lattice gantry"
+    },
+    "column": {
+      "shape": "seamed upright with sunlit inner face"
+    },
+    "canopy": {
+      "shape": "transverse divided fascia and paired fore-reaching beams"
+    },
+    "bulkhead": {
+      "shape": "Fore and aft folded plates with recessed axial channels and far-side service rails",
+      "notes": "The returning central drum and its near-side arm pass behind this dark foreground group."
+    }
+  },
+  "ratios": [
+    "2841 gallery depth at front / diameter = 100/1248",
+    "2889 station node width / cylinder width = 403/180",
+    "2919 paired sleeve widths 134 and 138 px, with a 35 px reflector in the gap.",
+    "2949 far collar width 292 px, near collar width 250 px.",
+    "2984 opening spans 341 px between the two lintel ends."
+  ]
+}

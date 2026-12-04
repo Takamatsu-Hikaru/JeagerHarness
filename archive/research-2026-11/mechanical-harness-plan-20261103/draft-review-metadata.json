@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4-pro",
+  "usage": {
+    "prompt_tokens": 10075,
+    "completion_tokens": 1002,
+    "total_tokens": 11077,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 10075
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 23.03,
+  "review_type": "actual three-document draft review, text only"
+}

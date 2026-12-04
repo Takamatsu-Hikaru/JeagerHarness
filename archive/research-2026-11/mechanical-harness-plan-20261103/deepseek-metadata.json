@@ -1,0 +1,21 @@
+{
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "response_model": "deepseek-v4-pro",
+  "usage": {
+    "prompt_tokens": 5023,
+    "completion_tokens": 6585,
+    "total_tokens": 11608,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4659
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5023
+  },
+  "finish_reason": "stop",
+  "elapsed_seconds": 114.99,
+  "review_type": "text-only supplied-source engineering consultation"
+}

@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "shared.workspace",
+      "domain": "shared",
+      "kind": "workflow",
+      "state": "active",
+      "title": "Craft 统一制作目录",
+      "owner": "Craft",
+      "summary": "根目录、迁移说明、恢复与实际验收。",
+      "links": {
+        "home": "bundle:README.md",
+        "migration": "bundle:MIGRATION.md",
+        "verification": "bundle:VERIFY.md",
+        "catalog": "bundle:repo/catalog/resources.json",
+        "configure": "bundle:ops/configure_mcp.py"
+      },
+      "related": [
+        "cad.harness",
+        "game.craft",
+        "jaeger.ressha",
+        "game.atlas",
+        "cad.earbuds"
+      ]
+    },
+    {
+      "id": "cad.harness",
+      "domain": "cad",
+      "kind": "harness",
+      "state": "active",
+      "title": "CAD Harness 与 Mechanical MCP",
+      "owner": "cadjeagerbench",
+      "summary": "实体、关系、姿态、距离、修订与几何检查。",
+      "links": {
+        "code": "bundle:repo/src/mechharness",
+        "contract": "bundle:repo/docs/IMPLEMENTATION.md",
+        "visual": "bundle:repo/docs/VISUAL_TOOLS.md",
+        "sample": "bundle:repo/examples/plate.py"
+      },
+      "related": [
+        "cad.agentcad",
+        "jaeger.harness",
+        "jaeger.engineering"
+      ]
+    },
+    {
+      "id": "jaeger.engineering",
+      "domain": "jaeger",
+      "kind": "workflow",
+      "state": "active",
+      "title": "变形机构设计与工程验收",
+      "owner": "cadjeagerbench",
+      "summary": "原图三视图对照、实体扫掠抽查、轴孔支承与固定轴拟合。通过 Mechanical MCP 的 engineering 运行。",
+      "links": {
+        "workflow": "bundle:repo/docs/JAEGER_ENGINEERING.md",
+        "validation": "bundle:repo/docs/JAEGER_ENGINEERING_VALIDATION.md",
+        "geometry": "bundle:repo/methods/geometric-fidelity/README.md",
+        "motion_sample": "bundle:repo/examples/transformation_motion/swing_arm.py",
+        "verify": "bundle:repo/methods/verify_jaeger_engineering.py"
+      },
+      "related": ["cad.harness", "cad.mechanism-library", "jaeger.harness"]
+    },
+    {
+      "id": "cad.mechanism-library",
+      "domain": "cad",
+      "kind": "asset",
+      "state": "reusable",
+      "title": "机械机构与开放 CAD 素材库",
+      "owner": "cadjeagerbench",
+      "summary": "用同一接口查找和验证铰链、C 形止脱件、滑轨轴承与联动参考。",
+      "links": {
+        "workflow": "bundle:repo/methods/mechanism-library/README.md",
+        "catalog": "bundle:repo/methods/mechanism-library/catalog.json",
+        "native": "bundle:repo/methods/mechanism-library/native/captured_hinge/entry.py",
+        "step": "bundle:repo/methods/mechanism-library/assets/freecad-lm8uu/LM8uu.stp"
+      },
+      "related": ["cad.harness", "jaeger.engineering"]
+    },
+    {
+      "id": "cad.agentcad",
+      "domain": "cad",
+      "kind": "tool",
+      "state": "active",
+      "title": "AgentCAD 二维绘图 MCP",
+      "owner": "AgentCAD",
+      "summary": "本地可调用的二维绘图、测量和三视图工作台。",
+      "links": {
+        "source": "bundle:dependencies/AgentCAD",
+        "configure": "bundle:ops/configure_mcp.py"
+      },
+      "related": [
+        "cad.harness"
+      ]
+    },
+    {
+      "id": "cad.bench",
+      "domain": "cad",
+      "kind": "bench",
+      "state": "active",
+      "title": "机械任务评测",
+      "owner": "cadjeagerbench",
+      "summary": "机械任务、提交和验收；工具和历史运行位置已区分。",
+      "links": {
+        "tasks": "bundle:repo/tasks/mechanical-v1.json",
+        "checks": "bundle:repo/scripts/verify_case.py"
+      },
+      "related": [
+        "cad.harness"
+      ]
+    },
+    {
+      "id": "jaeger.harness",
+      "domain": "jaeger",
+      "kind": "harness",
+      "state": "design",
+      "title": "JaegerHarness 的装配、变形与制作流程",
+      "owner": "cadjeagerbench",
+      "summary": "依赖 CAD Harness、Blender 和案例脚本的机械作品工作流。",
+      "links": {
+        "design": "bundle:repo/docs/references/jaegerharness-architecture-20261104.md",
+        "visual": "bundle:repo/docs/VISUAL_RECONSTRUCTION_WORKFLOW.md",
+        "trajectory": "bundle:repo/docs/CRAFT_TRAJECTORIES.md"
+      },
+      "related": [
+        "jaeger.ressha",
+        "cad.harness"
+      ]
+    },
+    {
+      "id": "jaeger.ressha",
+      "domain": "jaeger",
+      "kind": "demo",
+      "state": "accepted",
+      "title": "原版红色烈车",
+      "owner": "原版烈车项目",
+      "summary": "用户面雕安装后的完整整车和首支黑底成片，保留续编入口。",
+      "links": {
+        "guide": "bundle:projects/red-ressha/README.md",
+        "manifest": "bundle:projects/red-ressha/project.json",
+        "blend": "bundle:projects/red-ressha/models/red-ressha-final.blend",
+        "film": "bundle:projects/red-ressha/film/red-ressha-first-demo.mp4",
+        "photos": "bundle:projects/red-ressha/references/photos",
+        "video_reference": "bundle:projects/red-ressha/references/videos"
+      },
+      "related": [
+        "jaeger.head-trajectory",
+        "jaeger.fable-ressha",
+        "shared.models"
+      ]
+    },
+    {
+      "id": "jaeger.head-trajectory",
+      "domain": "jaeger",
+      "kind": "trajectory",
+      "state": "recorded",
+      "title": "烈车面雕编辑和接受决定",
+      "owner": "原版烈车项目",
+      "summary": "有真实候选、回退和用户提供面部的安装验收。",
+      "links": {
+        "workflow": "bundle:repo/docs/CRAFT_TRAJECTORIES.md",
+        "proof": "bundle:projects/red-ressha/evidence/acceptance/acceptance.json",
+        "session": "bundle:projects/red-ressha/feedback/session.template.json",
+        "resume": "bundle:projects/red-ressha/tools/verify_relocation.py"
+      },
+      "related": [
+        "jaeger.ressha"
+      ]
+    },
+    {
+      "id": "jaeger.fable-ressha",
+      "domain": "jaeger",
+      "kind": "demo",
+      "state": "comparison",
+      "title": "Fable High 烈车复建",
+      "owner": "Fable 独立分支",
+      "summary": "独立机械、头雕和动作证据，保留与原版的差异。",
+      "links": {
+        "guide": "bundle:projects/comparisons/red-ressha-fable/README.md",
+        "output": "bundle:projects/comparisons/red-ressha-fable/output"
+      },
+      "related": [
+        "jaeger.ressha"
+      ]
+    },
+    {
+      "id": "cad.earbuds",
+      "domain": "cad",
+      "kind": "demo",
+      "state": "baseline",
+      "title": "耳机拆装教学",
+      "owner": "耳机项目",
+      "summary": "可操作装配版，35 个部件与 9 步拆装。",
+      "links": {
+        "guide": "bundle:projects/earbuds/README.md",
+        "viewer": "bundle:projects/earbuds/release/viewer/README.md",
+        "model": "bundle:projects/earbuds/release/blender/earbuds.blend",
+        "checks": "bundle:projects/earbuds/release/evidence/acceptance/acceptance.json"
+      },
+      "related": [
+        "cad.earbuds-refinement"
+      ]
+    },
+    {
+      "id": "cad.earbuds-refinement",
+      "domain": "cad",
+      "kind": "trajectory",
+      "state": "candidate",
+      "title": "耳机 High 修形会话",
+      "owner": "Fable High 耳机",
+      "summary": "冻结参考 06 和 07 的已接受局部候选和待审状态，可从新路径继续验证。",
+      "links": {
+        "history": "bundle:projects/earbuds/state/history",
+        "source": "bundle:projects/earbuds/refinement",
+        "resume": "bundle:projects/earbuds/tools/resume_feedback.py"
+      },
+      "related": [
+        "cad.earbuds",
+        "cad.harness"
+      ]
+    },
+    {
+      "id": "game.craft",
+      "domain": "game",
+      "kind": "skill",
+      "state": "active",
+      "title": "GameCraft 技能与制作手册",
+      "owner": "GameCraft",
+      "summary": "游戏体验、地图、角色、声画、实机回放和精修。",
+      "links": {
+        "skill": "bundle:skills/procedural-game-craft/SKILL.md",
+        "playbooks": "bundle:skills/procedural-game-craft/playbooks"
+      },
+      "related": [
+        "game.atlas"
+      ]
+    },
+    {
+      "id": "game.atlas",
+      "domain": "game",
+      "kind": "demo",
+      "state": "released",
+      "title": "Atlas / ABYSS 现行游戏",
+      "owner": "Atlas",
+      "summary": "完整本地构建版本 10863c57c971，包含机甲、环境、材质、音频和游戏测试。",
+      "links": {
+        "guide": "bundle:projects/atlas/README.md",
+        "source": "bundle:projects/atlas/game",
+        "start": "bundle:projects/atlas/game/Play-Atlas.cmd",
+        "release": "bundle:projects/atlas/releases/10863c57c971.json",
+        "verify": "bundle:ops/verify_atlas.cjs"
+      },
+      "related": [
+        "game.atlas-playthrough",
+        "game.atlas-lighting",
+        "game.atlas-assets"
+      ]
+    },
+    {
+      "id": "game.atlas-playthrough",
+      "domain": "game",
+      "kind": "trajectory",
+      "state": "recorded",
+      "title": "Atlas 实机轨迹和构建历史",
+      "owner": "Atlas",
+      "summary": "旧通关回放保留构建身份，ZIP 复验另记浏览器输入与帧。",
+      "links": {
+        "past": "bundle:projects/atlas/evidence/earlier-campaign",
+        "checkpoints": "bundle:projects/atlas/evidence/CRAFT_CHECKPOINTS.md",
+        "promotions": "bundle:projects/atlas/releases/integration-history.md"
+      },
+      "related": [
+        "game.atlas"
+      ]
+    },
+    {
+      "id": "game.atlas-lighting",
+      "domain": "game",
+      "kind": "algorithm",
+      "state": "integrated",
+      "title": "Atlas 实机天空和光影",
+      "owner": "Atlas",
+      "summary": "栅格天空、雾、现行后处理，保留 Atlas 自己的发布版本。",
+      "links": {
+        "sky": "bundle:projects/atlas/game/src/saltline-sky.js",
+        "environment": "bundle:projects/atlas/game/src/world-environment.js",
+        "post": "bundle:projects/atlas/game/src/post.js",
+        "comparison": "bundle:projects/atlas/evidence/saltline-transfer/transfer-review.jpg"
+      },
+      "related": [
+        "shared.sky",
+        "shared.lighting"
+      ]
+    },
+    {
+      "id": "game.atlas-assets",
+      "domain": "game",
+      "kind": "asset",
+      "state": "integrated",
+      "title": "Atlas 的模型与程序生成素材",
+      "owner": "Atlas",
+      "summary": "机甲、角色和程序化地表在游戏内部维护，由工作目录引用。",
+      "links": {
+        "scene": "bundle:projects/atlas/game/src/world.js",
+        "mech": "bundle:projects/atlas/game/src/mech.js",
+        "creatures": "bundle:projects/atlas/game/src/creatures.js",
+        "texture": "bundle:projects/atlas/game/src/textures.js",
+        "sound": "bundle:projects/atlas/game/src/audio-synth.js"
+      },
+      "related": [
+        "game.atlas",
+        "shared.textures",
+        "shared.action-audio"
+      ]
+    },
+    {
+      "id": "shared.sky",
+      "domain": "shared",
+      "kind": "asset",
+      "state": "reusable",
+      "title": "程序天空预设",
+      "owner": "Craft 素材库",
+      "summary": "可独立使用的天空模块、可调参数与两个实际场景。",
+      "links": {
+        "source": "bundle:assets/sky",
+        "demo": "bundle:assets/index.html",
+        "verify": "bundle:assets/verify.mjs"
+      },
+      "related": [
+        "shared.lighting",
+        "game.atlas-lighting"
+      ]
+    },
+    {
+      "id": "shared.lighting",
+      "domain": "shared",
+      "kind": "asset",
+      "state": "reusable",
+      "title": "共用日照、环境光与光追实验",
+      "owner": "Craft 素材库",
+      "summary": "独立 Three 光照/天空样件与保留的实验、依赖及证据。",
+      "links": {
+        "source": "bundle:assets/lighting",
+        "demo": "bundle:assets/index.html",
+        "verify": "bundle:assets/verify.mjs"
+      },
+      "related": [
+        "shared.sky",
+        "game.atlas-lighting"
+      ]
+    },
+    {
+      "id": "shared.action-audio",
+      "domain": "shared",
+      "kind": "method",
+      "state": "reusable",
+      "title": "动作音效 WAV、事件和可重跑合成",
+      "owner": "Craft 素材库",
+      "summary": "Atlas 登乘和烈车门片拟音，两条真实事件链。",
+      "links": {
+        "clips": "bundle:assets/audio",
+        "verify": "bundle:assets/audio/verify-audio.mjs",
+        "method": "bundle:repo/methods/action-audio/README.md"
+      },
+      "related": [
+        "game.atlas-assets",
+        "jaeger.ressha"
+      ]
+    },
+    {
+      "id": "shared.textures",
+      "domain": "shared",
+      "kind": "asset",
+      "state": "reusable",
+      "title": "四类地表 PBR 贴图",
+      "owner": "Craft 素材库",
+      "summary": "砂地、道路、碎石、钢板的贴图和实际浏览器样件。",
+      "links": {
+        "assets": "bundle:assets/textures",
+        "demo": "bundle:assets/index.html"
+      },
+      "related": [
+        "game.atlas-assets",
+        "shared.lighting"
+      ]
+    },
+    {
+      "id": "shared.models",
+      "domain": "shared",
+      "kind": "asset",
+      "state": "reusable",
+      "title": "烈车原脸与头部模型",
+      "owner": "用户提供的头部资产",
+      "summary": "可编辑 Blender、GLB 和预览，配合装配源交付。",
+      "links": {
+        "head": "bundle:assets/models/ressha-head",
+        "verify": "bundle:assets/models/ressha-head/verify_models.py"
+      },
+      "related": [
+        "jaeger.ressha",
+        "jaeger.head-trajectory"
+      ]
+    }
+  ]
+}

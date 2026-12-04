@@ -1,0 +1,444 @@
+{
+ "shot": "l1_pullout",
+ "frames": {
+  "1595": {
+   "anchors": {
+    "l1.porthole_glass": [
+     650,
+     272
+    ]
+   },
+   "lines": {}
+  },
+  "1607": {
+   "anchors": {
+    "l1.porthole_glass": [
+     620,
+     270
+    ]
+   },
+   "lines": {}
+  },
+  "1619": {
+   "anchors": {
+    "l1.porthole_glass": [
+     582,
+     277
+    ]
+   },
+   "lines": {}
+  },
+  "1631": {
+   "anchors": {
+    "l1.porthole_glass": [
+     557,
+     270
+    ]
+   },
+   "lines": {}
+  },
+  "1643": {
+   "anchors": {
+    "car.upper.UEG": [
+     752,
+     18
+    ],
+    "car.end_window_left.centre": [
+     900,
+     276
+    ],
+    "car.door_left.port": [
+     1177,
+     255
+    ]
+   },
+   "lines": {}
+  },
+  "1667": {
+   "anchors": {
+    "car.upper.UEG": [
+     590,
+     130
+    ],
+    "car.end_window_left.centre": [
+     662,
+     268
+    ],
+    "car.door_left.port": [
+     815,
+     258
+    ],
+    "car.window_1.centre": [
+     906,
+     268
+    ],
+    "car.window_4.centre": [
+     1062,
+     268
+    ],
+    "car.band.centre_port": [
+     1176,
+     255
+    ],
+    "car.plate_sev.centre": [
+     632,
+     432
+    ],
+    "car.gate.emblem": [
+     1165,
+     443
+    ]
+   },
+   "lines": {}
+  },
+  "1691": {
+   "anchors": {
+    "car.upper.UEG": [
+     492,
+     160
+    ],
+    "car.upper.n02": [
+     1170,
+     166
+    ],
+    "car.end_window_left.centre": [
+     530,
+     237
+    ],
+    "car.door_left.port": [
+     621,
+     232
+    ],
+    "car.window_1.centre": [
+     674,
+     237
+    ],
+    "car.window_4.centre": [
+     770,
+     237
+    ],
+    "car.band.centre_port": [
+     838,
+     228
+    ],
+    "car.window_5.centre": [
+     908,
+     237
+    ],
+    "car.window_8.centre": [
+     1003,
+     237
+    ],
+    "car.end_window_right.centre": [
+     1140,
+     238
+    ],
+    "car.plate_sev.centre": [
+     520,
+     346
+    ],
+    "car.gate.emblem": [
+     832,
+     343
+    ],
+    "car.plate_ueg.centre": [
+     1150,
+     346
+    ],
+    "car.bracket_left": [
+     688,
+     405
+    ],
+    "car.bracket_right": [
+     982,
+     405
+    ]
+   },
+   "lines": {}
+  },
+  "1699": {
+   "anchors": {
+    "car.door_left.port": [
+     594,
+     224
+    ],
+    "car.door_right.port": [
+     981,
+     226
+    ],
+    "car.band.centre_port": [
+     787,
+     221
+    ],
+    "car.gate.emblem": [
+     787,
+     326
+    ],
+    "car.plate_sev.centre": [
+     502,
+     326
+    ],
+    "car.plate_ueg.centre": [
+     1066,
+     324
+    ],
+    "car.upper.UEG": [
+     478,
+     162
+    ],
+    "car.upper.n02": [
+     1090,
+     168
+    ],
+    "car.bracket_left": [
+     656,
+     371
+    ],
+    "car.bracket_right": [
+     920,
+     371
+    ],
+    "car.window_1.centre": [
+     642,
+     227
+    ],
+    "car.window_4.centre": [
+     726,
+     227
+    ],
+    "car.band.module_right": [
+     1157,
+     227
+    ],
+    "car.pod_A.recess_top_outer": [
+     94,
+     206
+    ],
+    "car.hull.top_left": [
+     362,
+     77
+    ],
+    "car.skirt.lip_left": [
+     431,
+     381
+    ],
+    "car.end_window_left.centre": [
+     512,
+     227
+    ]
+   },
+   "lines": {}
+  },
+  "1715": {
+   "anchors": {
+    "car.upper.UEG": [
+     452,
+     141
+    ],
+    "car.upper.n02": [
+     925,
+     145
+    ],
+    "car.end_window_left.centre": [
+     478,
+     187
+    ],
+    "car.door_left.port": [
+     538,
+     182
+    ],
+    "car.window_1.centre": [
+     580,
+     187
+    ],
+    "car.window_4.centre": [
+     640,
+     187
+    ],
+    "car.band.centre_port": [
+     687,
+     181
+    ],
+    "car.window_5.centre": [
+     737,
+     187
+    ],
+    "car.window_8.centre": [
+     802,
+     187
+    ],
+    "car.door_right.port": [
+     838,
+     182
+    ],
+    "car.end_window_right.centre": [
+     902,
+     187
+    ],
+    "car.plate_sev.centre": [
+     466,
+     262
+    ],
+    "car.gate.emblem": [
+     687,
+     262
+    ],
+    "car.plate_ueg.centre": [
+     906,
+     262
+    ],
+    "car.bracket_left": [
+     588,
+     308
+    ],
+    "car.bracket_right": [
+     790,
+     308
+    ],
+    "car.pod_A.n02": [
+     87,
+     160
+    ]
+   },
+   "lines": {}
+  },
+  "1731": {
+   "anchors": {
+    "car.door_left.port": [
+     515,
+     152
+    ],
+    "car.door_right.port": [
+     754,
+     154
+    ],
+    "car.band.centre_port": [
+     634,
+     151
+    ],
+    "car.gate.emblem": [
+     633,
+     213
+    ],
+    "car.plate_sev.centre": [
+     457,
+     215
+    ],
+    "car.plate_ueg.centre": [
+     813,
+     215
+    ],
+    "car.upper.UEG": [
+     445,
+     124
+    ],
+    "car.upper.n02": [
+     826,
+     124
+    ],
+    "car.bracket_left": [
+     552,
+     241
+    ],
+    "car.bracket_right": [
+     718,
+     241
+    ],
+    "car.pod_A.n02": [
+     152,
+     135
+    ],
+    "car.pod_B.n02": [
+     1117,
+     134
+    ],
+    "car.pod_A.slot_top": [
+     146,
+     201
+    ],
+    "car.pod_B.slot_top": [
+     1123,
+     200
+    ],
+    "car.pod_A.face_outer_top": [
+     66,
+     110
+    ],
+    "car.pod_B.face_outer_top": [
+     1203,
+     112
+    ],
+    "car.pod_A.face_outer_bottom": [
+     64,
+     300
+    ],
+    "car.band.module_right": [
+     870,
+     157
+    ]
+   },
+   "lines": {}
+  },
+  "1739": {
+   "anchors": {
+    "car.pod_A.n02": [
+     185,
+     122
+    ],
+    "car.pod_B.n02": [
+     1053,
+     115
+    ],
+    "car.gate.emblem": [
+     612,
+     187
+    ],
+    "car.plate_sev.centre": [
+     457,
+     187
+    ],
+    "car.plate_ueg.centre": [
+     782,
+     187
+    ],
+    "car.band.centre_port": [
+     614,
+     133
+    ]
+   },
+   "lines": {}
+  },
+  "1757": {
+   "anchors": {
+    "car.pod_A.n02": [
+     257,
+     116
+    ],
+    "car.pod_B.n02": [
+     915,
+     97
+    ],
+    "car.gate.emblem": [
+     584,
+     158
+    ],
+    "car.plate_sev.centre": [
+     466,
+     160
+    ],
+    "car.plate_ueg.centre": [
+     712,
+     158
+    ]
+   },
+   "lines": {}
+  }
+ },
+ "parts": {
+  "porthole_module": {
+   "shape": "dark rounded block, deep bezel, glass 1.70x0.84 m",
+   "notes": "triangulated from 1595/1607/1619/1631/1643 tracing, face Y=16.45, centre (17.9, 6.67)"
+  }
+ },
+ "ratios": []
+}

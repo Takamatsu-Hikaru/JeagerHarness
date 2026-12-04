@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-03",
+  "validation": "source-reading-only",
+  "repositories": [
+    {
+      "repo": "lizaixi01/AgentCAD",
+      "sha": "0b8a5a0c50af707782cc340c2596a785bce4575f",
+      "files": [
+        {
+          "path": "docs/architecture.md",
+          "sha256": "36b875a55f9e17bc919595f1709893e0bfe06a49bc4275c32be742429118256f",
+          "bytes": 15356
+        },
+        {
+          "path": "docs/benchmarks.md",
+          "sha256": "69648388bc49bdc1e67797f5773526b0d68b64cef1c670c46ba24d80b18fe682",
+          "bytes": 21003
+        },
+        {
+          "path": "docs/decision-record.md",
+          "sha256": "e6172cea3d77db5670550ef3ba0d36c5e5fb6e885f506e3945cad374bfcdb8c2",
+          "bytes": 42627
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "b8e6dde59134f1e0859a20a7e0a1bc1d82bab9a9870c0ede7f5cb83618afd479",
+          "bytes": 1453
+        },
+        {
+          "path": "README.md",
+          "sha256": "5676ff7578966b9508e245a489242acadf3593e1432a5b3712cf1bf5a9dee437",
+          "bytes": 15904
+        },
+        {
+          "path": "src/agentcad/backends/freecad.py",
+          "sha256": "b06eb8c3470bea525545706c6c30d2ca4c00b04fb0b9e75397f9dec8c9a1ebae",
+          "bytes": 10866
+        },
+        {
+          "path": "src/agentcad/constraints.py",
+          "sha256": "60e7288b17361fc863a180691ec8cd55b44658738c6a0071cca14906e90424c0",
+          "bytes": 12686
+        },
+        {
+          "path": "src/agentcad/discovery.py",
+          "sha256": "9ca23ee831adf92d6799bce06c5eb57ba3ebd71471384d6834e777fac0e1c310",
+          "bytes": 2067
+        },
+        {
+          "path": "src/agentcad/engine.py",
+          "sha256": "6c61bf4c8349fe66585657eae9592099277a05411cb5df687f9e08c8ddb50751",
+          "bytes": 8279
+        },
+        {
+          "path": "src/agentcad/mcp_server.py",
+          "sha256": "8369d9b79158309a99bc3d9c7cfe3cda1845c63aaaf8c303ca6338969e4c7482",
+          "bytes": 34642
+        },
+        {
+          "path": "src/agentcad/service.py",
+          "sha256": "c1faa11323e0fd69ae650648c1c94d920bb478067353d7217f297ba22bdc29b8",
+          "bytes": 94768
+        },
+        {
+          "path": "src/agentcad/store.py",
+          "sha256": "9e89146c830932c89e6f9de5730d7e61f10e26e411c6c1e70662478bb9193716",
+          "bytes": 28600
+        },
+        {
+          "path": "src/agentcad/verification.py",
+          "sha256": "0783d50b2729130d89638e34a672710128bf5e346541f3c7f3386e2659cd51f2",
+          "bytes": 5420
+        }
+      ]
+    },
+    {
+      "repo": "jasonshaw0/CAD-Harness",
+      "sha": "6811d6a74e5ef66a9f92ac8decdd8cafd54025f9",
+      "files": [
+        {
+          "path": "docs/ARCHITECTURE.md",
+          "sha256": "f629a3b5daf9a2b0966e3cea7f70325d82c0aec0d835f99fb5a556c408b99ee6",
+          "bytes": 15414
+        },
+        {
+          "path": "examples/nema17-mount/project.py",
+          "sha256": "dbaa2cce828af33df64dd07769c80084925d3de31e23405a8edfbb9ff3d6651e",
+          "bytes": 7986
+        },
+        {
+          "path": "README.md",
+          "sha256": "a77bc9703b3566990fa483123739d5044ceae3e09425ef0b07a4a0a6edb10904",
+          "bytes": 5017
+        },
+        {
+          "path": "src/cadharness/measurements.py",
+          "sha256": "d1c57124b885f02f9c15e51dfc06a6d5ceb2dd4d9bd5240fec9ad614a7960ca8",
+          "bytes": 35374
+        },
+        {
+          "path": "src/cadharness/operations.py",
+          "sha256": "de81fe2af0d1d17e698d6d465c3f1a81cbf9ba3b84b7d0b5640c53481265ad40",
+          "bytes": 18823
+        },
+        {
+          "path": "src/cadharness/studio/mcp.py",
+          "sha256": "25f29e8730c958ded3b1cb3a775a8ac8bc1aa536813a8ec2822c6121feadbbce",
+          "bytes": 18035
+        },
+        {
+          "path": "src/cadharness/verification.py",
+          "sha256": "5661b27823d3cbe4ca068ec45210d7c217f1a5224ab862b594ef549b873ae3a0",
+          "bytes": 5281
+        },
+        {
+          "path": "src/cadharness/workflow/runner.py",
+          "sha256": "b6533d4d74693289c60949f13c35eedeb955fcf3d3a3a2527ea85d61b3a28ea0",
+          "bytes": 29623
+        }
+      ]
+    },
+    {
+      "repo": "sunnyday-technologies/CADCLAW",
+      "sha": "d6d371b154abfa011f843ede9f6d150119ef42c4",
+      "files": [
+        {
+          "path": "cadclaw/assembly_compiler.py",
+          "sha256": "faa8fc14243b4e01179a40e773230a519b15541bc803c31684e54cf3507e0d3a",
+          "bytes": 189204
+        },
+        {
+          "path": "cadclaw/disassembly.py",
+          "sha256": "d7f297a0a52c2e040053bac52061b898f95f078bfb929c8626f3716b43745fa3",
+          "bytes": 12517
+        },
+        {
+          "path": "cadclaw/harness.py",
+          "sha256": "74cde733b8718a16427cd412f8a6fae2047dcd2b502a1b362710385f487366c8",
+          "bytes": 49468
+        },
+        {
+          "path": "cadclaw/interference.py",
+          "sha256": "c8bb8ff47b96459c10686b6633b993cbaeb8a29bbfc8f53cc7daa76d1e55f870",
+          "bytes": 9198
+        },
+        {
+          "path": "cadclaw/kinematics.py",
+          "sha256": "589a650d9527e4194e5a98597d450f6db134a63764e40f9674593c405ef92fb0",
+          "bytes": 4603
+        },
+        {
+          "path": "docs/assembly-spec.md",
+          "sha256": "550a748293e72d4c42fcec000de5f28703308ac89049981a9ab54d9907a26f2e",
+          "bytes": 10518
+        },
+        {
+          "path": "README.md",
+          "sha256": "3004b46fd1d31be190a064e824c1a540ee7260be8df663694ad6fc02ab30ccff",
+          "bytes": 28244
+        }
+      ]
+    },
+    {
+      "repo": "MountainClimberJiwen/text-to-cad-assembly",
+      "sha": "f0c768537e3d1ef6b9f8cd49618905ae5152f64d",
+      "files": [
+        {
+          "path": "cad_asm/commands/check.py",
+          "sha256": "5f4dd1b73db2cba03c69dba53180be20b04fd6384a5ded2bcc65a62c838e68e6",
+          "bytes": 6213
+        },
+        {
+          "path": "cad_asm/commands/verify.py",
+          "sha256": "905ed87653379bee1bd262b3c45372f8d6c0d38cbaefe3da4bc2686d8a6c6f54",
+          "bytes": 1201
+        },
+        {
+          "path": "README.md",
+          "sha256": "c86546184cd5ab2fdbcc0976a9fac32c68dbf7177c4527abca2b1e2ff8217e72",
+          "bytes": 19633
+        },
+        {
+          "path": "skills/cad/references/prompt-refs.md",
+          "sha256": "f19e1d3b285caf3aae69e094796f0f164d7650aed1ef38a959941a350b5370f5",
+          "bytes": 2831
+        },
+        {
+          "path": "skills/cad/scripts/cadref/lookup.py",
+          "sha256": "296f785bb8855abc7211e13b61a3d4f1f8b2c645fe4d86bbfdc4b60aedca7b10",
+          "bytes": 9468
+        },
+        {
+          "path": "skills/cad/scripts/gen_step_assembly/cli.py",
+          "sha256": "b00560e45fe37419ef7f1a23a937361894e7aedbd0b2b1bbde92c28db4fc6276",
+          "bytes": 454
+        },
+        {
+          "path": "skills/cad/SKILL.md",
+          "sha256": "d1853d95bbb47b055d5c721a5b4b60a97b6b23aad9587c807c674718e8d2aa9a",
+          "bytes": 3504
+        },
+        {
+          "path": "viewer/lib/cadRefs.js",
+          "sha256": "a9adfb227146b6e84a69b4446350cc0086e15c470040dde9e812e2a5994396b8",
+          "bytes": 5322
+        },
+        {
+          "path": "viewer/lib/urdf/jointAnimation.js",
+          "sha256": "5ce793c3c15930057e89db9c7fec4ee2e1a9219acc593a1ebdfdc159ba49ff7f",
+          "bytes": 4416
+        },
+        {
+          "path": "viewer/lib/urdf/kinematics.js",
+          "sha256": "5e9e13753305d2b865c19720f341ece7d81184d1332365d688f454c20c9fe570",
+          "bytes": 15920
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1335 @@
+{
+ "shot": "l5_eva",
+ "frames": {
+  "2320": {
+   "anchors": {
+    "locker_far.ridge": [
+     864,
+     17
+    ],
+    "locker_far.toe": [
+     860,
+     82
+    ]
+   },
+   "lines": {
+    "cable_group.bright": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       730,
+       0
+      ],
+      [
+       742,
+       563
+      ]
+     ]
+    },
+    "cable_group.companion": {
+     "kind": "fold",
+     "pts": [
+      [
+       1213,
+       0
+      ],
+      [
+       1266,
+       550
+      ]
+     ]
+    },
+    "locker_far.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       769,
+       21
+      ],
+      [
+       864,
+       17
+      ],
+      [
+       902,
+       33
+      ],
+      [
+       895,
+       96
+      ],
+      [
+       860,
+       82
+      ],
+      [
+       764,
+       78
+      ],
+      [
+       769,
+       21
+      ]
+     ]
+    },
+    "locker_far.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       864,
+       17
+      ],
+      [
+       860,
+       82
+      ]
+     ]
+    },
+    "locker_far.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       816,
+       19
+      ],
+      [
+       812,
+       80
+      ]
+     ]
+    },
+    "locker_far.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       764,
+       78
+      ],
+      [
+       1052,
+       1
+      ]
+     ]
+    }
+   }
+  },
+  "2340": {
+   "anchors": {
+    "service_deck.lamp": [
+     244,
+     152
+    ],
+    "locker_near.toe": [
+     442,
+     16
+    ],
+    "locker_far.ridge": [
+     758,
+     142
+    ],
+    "locker_far.toe": [
+     756,
+     201
+    ],
+    "suit_near.sole": [
+     726,
+     100
+    ]
+   },
+   "lines": {
+    "service_deck.lower_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       16,
+       201
+      ],
+      [
+       51,
+       222
+      ],
+      [
+       135,
+       235
+      ],
+      [
+       212,
+       229
+      ]
+     ]
+    },
+    "service_deck.outrigger": {
+     "kind": "fold",
+     "pts": [
+      [
+       117,
+       89
+      ],
+      [
+       155,
+       126
+      ],
+      [
+       221,
+       148
+      ],
+      [
+       244,
+       152
+      ]
+     ]
+    },
+    "cable_group.bright": {
+     "kind": "fold",
+     "pts": [
+      [
+       1046,
+       0
+      ],
+      [
+       1107,
+       563
+      ]
+     ]
+    },
+    "locker_near.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       370,
+       57
+      ],
+      [
+       552,
+       32
+      ],
+      [
+       442,
+       16
+      ],
+      [
+       383,
+       136
+      ],
+      [
+       370,
+       57
+      ]
+     ]
+    },
+    "locker_near.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       426,
+       -70
+      ],
+      [
+       442,
+       16
+      ]
+     ]
+    },
+    "locker_near.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       398,
+       -6
+      ],
+      [
+       412,
+       76
+      ]
+     ]
+    },
+    "locker_near.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       383,
+       136
+      ],
+      [
+       335,
+       185
+      ]
+     ]
+    },
+    "locker_far.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       670,
+       150
+      ],
+      [
+       758,
+       142
+      ],
+      [
+       794,
+       156
+      ],
+      [
+       791,
+       215
+      ],
+      [
+       756,
+       201
+      ],
+      [
+       666,
+       208
+      ],
+      [
+       670,
+       150
+      ]
+     ]
+    },
+    "locker_far.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       758,
+       142
+      ],
+      [
+       756,
+       201
+      ]
+     ]
+    },
+    "locker_far.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       714,
+       146
+      ],
+      [
+       711,
+       204
+      ]
+     ]
+    },
+    "locker_far.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       666,
+       208
+      ],
+      [
+       923,
+       130
+      ]
+     ]
+    }
+   }
+  },
+  "2380": {
+   "anchors": {
+    "service_deck.lamp": [
+     887,
+     240
+    ],
+    "guideway.clamp_corner": [
+     88,
+     175
+    ],
+    "locker_near.ridge": [
+     300,
+     201
+    ],
+    "locker_near.toe": [
+     323,
+     318
+    ],
+    "locker_far.ridge": [
+     488,
+     368
+    ],
+    "locker_far.toe": [
+     490,
+     427
+    ],
+    "suit_near.sole": [
+     590,
+     379
+    ]
+   },
+   "lines": {
+    "guideway.clamp_lip": {
+     "kind": "step",
+     "pts": [
+      [
+       88,
+       175
+      ],
+      [
+       191,
+       152
+      ],
+      [
+       320,
+       111
+      ],
+      [
+       420,
+       71
+      ]
+     ]
+    },
+    "service_deck.tip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       755,
+       211
+      ],
+      [
+       790,
+       231
+      ],
+      [
+       863,
+       239
+      ],
+      [
+       887,
+       240
+      ],
+      [
+       923,
+       279
+      ],
+      [
+       923,
+       293
+      ]
+     ]
+    },
+    "locker_near.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       168,
+       308
+      ],
+      [
+       300,
+       201
+      ],
+      [
+       405,
+       224
+      ],
+      [
+       428,
+       338
+      ],
+      [
+       323,
+       318
+      ],
+      [
+       184,
+       415
+      ],
+      [
+       168,
+       308
+      ]
+     ]
+    },
+    "locker_near.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       300,
+       201
+      ],
+      [
+       323,
+       318
+      ]
+     ]
+    },
+    "locker_near.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       234,
+       254
+      ],
+      [
+       254,
+       366
+      ]
+     ]
+    },
+    "locker_near.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       184,
+       415
+      ],
+      [
+       70,
+       409
+      ]
+     ]
+    },
+    "locker_far.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       401,
+       374
+      ],
+      [
+       488,
+       368
+      ],
+      [
+       528,
+       379
+      ],
+      [
+       525,
+       424
+      ],
+      [
+       490,
+       427
+      ],
+      [
+       395,
+       418
+      ],
+      [
+       401,
+       374
+      ]
+     ]
+    },
+    "locker_far.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       488,
+       368
+      ],
+      [
+       490,
+       427
+      ]
+     ]
+    },
+    "locker_far.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       444,
+       371
+      ],
+      [
+       442,
+       422
+      ]
+     ]
+    },
+    "locker_far.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       395,
+       418
+      ],
+      [
+       708,
+       364
+      ]
+     ]
+    },
+    "suit_near.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       527,
+       197
+      ],
+      [
+       538,
+       187
+      ],
+      [
+       550,
+       181
+      ],
+      [
+       563,
+       179
+      ],
+      [
+       577,
+       187
+      ]
+     ]
+    },
+    "locker_near.pull_cup": {
+     "kind": "step",
+     "pts": [
+      [
+       248,
+       264
+      ],
+      [
+       270,
+       247
+      ],
+      [
+       281,
+       283
+      ],
+      [
+       253,
+       308
+      ],
+      [
+       248,
+       264
+      ]
+     ]
+    }
+   }
+  },
+  "2400": {
+   "anchors": {
+    "service_deck.lamp": [
+     1177,
+     263
+    ],
+    "locker_near.ridge": [
+     215,
+     397
+    ],
+    "locker_near.toe": [
+     247,
+     543
+    ],
+    "locker_far.ridge": [
+     333,
+     513
+    ],
+    "suit_near.sole": [
+     519,
+     550
+    ],
+    "suit_near.crown": [
+     470,
+     100
+    ]
+   },
+   "lines": {
+    "service_deck.inner_chord": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       916,
+       181
+      ],
+      [
+       1002,
+       221
+      ],
+      [
+       1042,
+       246
+      ],
+      [
+       1158,
+       333
+      ]
+     ]
+    },
+    "service_deck.lower_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       798,
+       290
+      ],
+      [
+       918,
+       345
+      ],
+      [
+       1036,
+       385
+      ],
+      [
+       1159,
+       346
+      ]
+     ]
+    },
+    "service_deck.lamp_housing": {
+     "kind": "step",
+     "pts": [
+      [
+       1150,
+       263
+      ],
+      [
+       1179,
+       257
+      ],
+      [
+       1192,
+       260
+      ],
+      [
+       1221,
+       295
+      ],
+      [
+       1220,
+       315
+      ],
+      [
+       1193,
+       318
+      ],
+      [
+       1151,
+       284
+      ]
+     ]
+    },
+    "locker_near.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       4,
+       507
+      ],
+      [
+       215,
+       397
+      ],
+      [
+       324,
+       416
+      ],
+      [
+       353,
+       562
+      ],
+      [
+       247,
+       543
+      ],
+      [
+       22,
+       643
+      ],
+      [
+       4,
+       507
+      ]
+     ]
+    },
+    "locker_near.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       215,
+       397
+      ],
+      [
+       247,
+       543
+      ]
+     ]
+    },
+    "locker_near.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       110,
+       452
+      ],
+      [
+       134,
+       593
+      ]
+     ]
+    },
+    "locker_near.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       22,
+       643
+      ],
+      [
+       -57,
+       515
+      ]
+     ]
+    },
+    "locker_far.shell": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       212,
+       523
+      ],
+      [
+       333,
+       513
+      ],
+      [
+       380,
+       525
+      ],
+      [
+       378,
+       580
+      ],
+      [
+       329,
+       585
+      ],
+      [
+       207,
+       575
+      ],
+      [
+       212,
+       523
+      ]
+     ]
+    },
+    "locker_far.endcap": {
+     "kind": "fold",
+     "pts": [
+      [
+       333,
+       513
+      ],
+      [
+       329,
+       585
+      ]
+     ]
+    },
+    "locker_far.door_joint": {
+     "kind": "seam",
+     "pts": [
+      [
+       272,
+       518
+      ],
+      [
+       268,
+       580
+      ]
+     ]
+    },
+    "locker_far.strap": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       207,
+       575
+      ],
+      [
+       598,
+       534
+      ]
+     ]
+    },
+    "suit_near.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       437,
+       356
+      ],
+      [
+       447,
+       346
+      ],
+      [
+       461,
+       339
+      ],
+      [
+       475,
+       338
+      ],
+      [
+       487,
+       341
+      ]
+     ]
+    }
+   }
+  },
+  "2430": {
+   "anchors": {
+    "guideway.clamp_corner": [
+     858,
+     371
+    ],
+    "suit_follow.sole": [
+     1056,
+     201
+    ],
+    "suit_follow.crown": [
+     1035,
+     10
+    ]
+   },
+   "lines": {
+    "guideway.lower_chord": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       335,
+       529
+      ],
+      [
+       411,
+       516
+      ],
+      [
+       533,
+       490
+      ],
+      [
+       657,
+       450
+      ],
+      [
+       766,
+       407
+      ],
+      [
+       858,
+       371
+      ]
+     ]
+    },
+    "guideway.clamp_lip": {
+     "kind": "step",
+     "pts": [
+      [
+       858,
+       371
+      ],
+      [
+       971,
+       318
+      ],
+      [
+       1076,
+       251
+      ],
+      [
+       1135,
+       213
+      ]
+     ]
+    },
+    "suit_follow.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       1023,
+       122
+      ],
+      [
+       1032,
+       117
+      ],
+      [
+       1041,
+       116
+      ],
+      [
+       1047,
+       118
+      ]
+     ]
+    },
+    "manipulator.release": {
+     "kind": "fold",
+     "pts": [
+      [
+       83,
+       446
+      ],
+      [
+       183,
+       390
+      ],
+      [
+       243,
+       350
+      ],
+      [
+       289,
+       322
+      ]
+     ]
+    }
+   }
+  },
+  "2452": {
+   "anchors": {
+    "pressure_column.port": [
+     690,
+     144
+    ],
+    "suit_follow.sole": [
+     1134,
+     313
+    ],
+    "suit_follow.crown": [
+     1107,
+     3
+    ]
+   },
+   "lines": {
+    "pressure_column.sleeve": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       638,
+       134
+      ],
+      [
+       642,
+       190
+      ],
+      [
+       652,
+       234
+      ],
+      [
+       665,
+       254
+      ],
+      [
+       694,
+       268
+      ],
+      [
+       722,
+       251
+      ],
+      [
+       727,
+       183
+      ],
+      [
+       728,
+       114
+      ]
+     ]
+    },
+    "pressure_column.deck_bands": {
+     "kind": "step",
+     "pts": [
+      [
+       639,
+       193
+      ],
+      [
+       657,
+       181
+      ],
+      [
+       691,
+       175
+      ],
+      [
+       723,
+       171
+      ]
+     ]
+    },
+    "aft_deck.box_rim": {
+     "kind": "fold",
+     "pts": [
+      [
+       395,
+       161
+      ],
+      [
+       513,
+       210
+      ],
+      [
+       640,
+       266
+      ],
+      [
+       711,
+       302
+      ]
+     ]
+    },
+    "suit_follow.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       1131,
+       182
+      ],
+      [
+       1139,
+       175
+      ],
+      [
+       1152,
+       172
+      ],
+      [
+       1165,
+       175
+      ]
+     ]
+    }
+   }
+  },
+  "2460": {
+   "anchors": {
+    "lower_carriage.chamfer": [
+     401,
+     414
+    ],
+    "pressure_column.port": [
+     921,
+     16
+    ],
+    "suit_follow.sole": [
+     1119,
+     354
+    ]
+   },
+   "lines": {
+    "lower_carriage.beam": {
+     "kind": "step",
+     "pts": [
+      [
+       13,
+       377
+      ],
+      [
+       197,
+       392
+      ],
+      [
+       401,
+       414
+      ]
+     ]
+    },
+    "lower_carriage.chamfer_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       401,
+       414
+      ],
+      [
+       405,
+       443
+      ],
+      [
+       465,
+       508
+      ],
+      [
+       492,
+       550
+      ]
+     ]
+    },
+    "suit_follow.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       1102,
+       205
+      ],
+      [
+       1116,
+       198
+      ],
+      [
+       1128,
+       198
+      ],
+      [
+       1147,
+       205
+      ]
+     ]
+    }
+   }
+  },
+  "2474": {
+   "anchors": {
+    "lower_carriage.chamfer": [
+     520,
+     325
+    ],
+    "aft_deck.case_left": [
+     451,
+     119
+    ],
+    "suit_follow.sole": [
+     793,
+     531
+    ]
+   },
+   "lines": {
+    "lower_carriage.beam": {
+     "kind": "step",
+     "pts": [
+      [
+       13,
+       305
+      ],
+      [
+       204,
+       312
+      ],
+      [
+       374,
+       316
+      ],
+      [
+       520,
+       325
+      ]
+     ]
+    },
+    "lower_carriage.chamfer_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       520,
+       325
+      ],
+      [
+       525,
+       348
+      ],
+      [
+       604,
+       414
+      ],
+      [
+       689,
+       464
+      ]
+     ]
+    },
+    "aft_deck.case_lid": {
+     "kind": "fold",
+     "pts": [
+      [
+       451,
+       119
+      ],
+      [
+       665,
+       139
+      ]
+     ]
+    },
+    "aft_deck.left_canister": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       119,
+       92
+      ],
+      [
+       141,
+       88
+      ],
+      [
+       204,
+       98
+      ],
+      [
+       218,
+       109
+      ],
+      [
+       202,
+       297
+      ],
+      [
+       182,
+       310
+      ],
+      [
+       110,
+       296
+      ]
+     ]
+    },
+    "suit_follow.thigh_id": {
+     "kind": "paint",
+     "pts": [
+      [
+       758,
+       326
+      ],
+      [
+       768,
+       323
+      ],
+      [
+       780,
+       326
+      ],
+      [
+       804,
+       335
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "service_deck": "an open rectangular lattice, a four-ended lamp bank on outriggers and dark recessed underside trays",
+  "guideway": "rolled, twin-chord track with gusset plates and projecting rectangular clamp covers",
+  "pressure_column": "silver pressure vessel, circular hatch, concentric gold guard rings and two flanking lattice spars",
+  "lower_carriage": "close, moving shield with chamfered corners, a heavy rolled upper edge and recessed fasteners",
+  "aft_deck": "layered soffit and rectangular distribution case under the service deck",
+  "cable_group": "elongated compound cables, thin cold highlights along selected strands",
+  "lockers": "Two-door case, paired hinges and socket insets. End seam sets the box orientation and separates the single access plate. Strap follows the outer return arc.",
+  "suits": "Crown and boot datum set the standing body axis and rig scale. Operator faces the camera below the rail, then turns side-on."
+ },
+ "ratios": [
+  "At 2400 the projecting lamp bank is about twice as long as its end cluster is wide.",
+  "The pressure hatch at 2452 spans about half the visible tank width.",
+  "At 2474 the chamfer begins two fifths of the frame width from the left.",
+  "Each double door spans two approximately square panels.",
+  "In frame 2380, the visible near case spans 260 pixels, roughly 0.20 of the frame."
+ ]
+}

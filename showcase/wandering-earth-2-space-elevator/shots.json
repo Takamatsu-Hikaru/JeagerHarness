@@ -1,0 +1,27 @@
+{
+  "fps": 30,
+  "size": [1280, 564],
+  "shots": {
+    "x01_gantry":      {"f0": 0,    "f1": 53,   "kind": "ext", "note": "ground: gantry, steam, pedestrian bridge withdraws, small crew"},
+    "x02_cargo_gate":  {"f0": 54,   "f1": 122,  "kind": "ext", "note": "ground: car side with cargo gate closing, trucks, small crew"},
+    "n01_seat_lock":   {"f0": 204,  "f1": 254,  "kind": "int", "note": "macro: seat lock mechanism, triangle emblem lights, red LEDs come on"},
+    "x03_platform":    {"f0": 255,  "f1": 293,  "kind": "ext", "note": "wide: car on launch platform between towers, sea and offshore base behind, steam"},
+    "x04_clamp":       {"f0": 294,  "f1": 341,  "kind": "ext", "note": "close: hydraulic clamp arm releases from the car, steam"},
+    "x05_ignition":    {"f0": 587,  "f1": 659,  "kind": "ext", "note": "from below: twin nozzles ignite, orange glow, haze"},
+    "x06_liftoff":     {"f0": 660,  "f1": 746,  "kind": "ext", "note": "wide: car rises out of a sea of smoke, camera tilts up to follow, blue sky"},
+    "x07_topdown":     {"f0": 829,  "f1": 930,  "kind": "ext", "note": "rolling top-down view of the car roof (UEG 02) climbing, sea and clouds far below"},
+    "n02_gload_a":     {"f0": 931,  "f1": 972,  "kind": "int", "note": "cabin monitor: G-LOAD 07.5G rising, window blur behind"},
+    "x08_sky":         {"f0": 1069, "f1": 1146, "kind": "ext", "note": "looking up: tether bundle into blue sky with clouds, small cars climbing away"},
+    "n03_gload_b":     {"f0": 1147, "f1": 1184, "kind": "int", "note": "cabin monitor: G-LOAD 08.7G -> 09.4G"},
+    "l1_pullout":      {"f0": 1595, "f1": 1757, "kind": "ext", "note": "long take 1: window macro, pull back along hull to full car with four firing booster pods"},
+    "l2_ring_sep":     {"f0": 1758, "f1": 1979, "kind": "ext", "note": "long take 2: car climbs tether fan, first ring structure, booster separation fireball, flash-out at 1980"},
+    "l3_ring2":        {"f0": 1980, "f1": 2129, "kind": "ext", "note": "long take 3: second ring, car passes, camera continues up the cables into darkness"},
+    "l4_car01":        {"f0": 2130, "f1": 2309, "kind": "ext", "note": "long take 4: dark column, then descending car 01 seen from above and from the side"},
+    "l5_eva":          {"f0": 2310, "f1": 2474, "kind": "ext", "note": "long take 5: suited EVA workers on exo-rigs moving cargo boxes along a curved track"},
+    "l6_cargo":        {"f0": 2475, "f1": 2609, "kind": "ext", "note": "long take 6: cargo transfer area, long box-girder module with panel roof"},
+    "l7_dock_a7":      {"f0": 2610, "f1": 2804, "kind": "ext", "note": "long take 7: Ark docking area A7: stacked ring decks, white trusses, central drum"},
+    "l8_spine":        {"f0": 2805, "f1": 2984, "kind": "ext", "note": "long take 8: station spine: vertical cable forest, rings, stacked modules, dark"},
+    "l9_sweep":        {"f0": 2985, "f1": 3089, "kind": "ext", "note": "long take 9: fast sweep over the station disc: concentric rings, gold panels, spokes"},
+    "l10_ark_reveal":  {"f0": 3090, "f1": 3321, "kind": "ext", "note": "long take 10: pull out to the whole Ark station over Earth, title graphic lower left"}
+  }
+}

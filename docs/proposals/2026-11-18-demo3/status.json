@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-18",
+  "steps": {
+    "1": {
+      "state": "done",
+      "status": "pass",
+      "report": "REPORT.md",
+      "label": "已完成，验收通过"
+    },
+    "2": {
+      "state": "depth_gate_verified_front_appearance_failed",
+      "status": "fail",
+      "report": "STEP2_REPORT.md",
+      "evidence": "D:/Craft/runtime/verification/appearance-gate/2026-11-18/final/summary.json",
+      "checks": {
+        "implementation": "pass",
+        "v1_depth": "fail",
+        "positive_control_depth": "pass",
+        "feedback_gate": "pass",
+        "camera_fit": "fail",
+        "head_silhouette": "fail",
+        "proportions": "fail",
+        "human_likeness": "not_checked",
+        "physical_toy_depth": "not_checked",
+        "assembly_and_motion": "not_checked"
+      },
+      "tests": {
+        "previous_count": 290,
+        "status": "pass",
+        "passed": 303,
+        "seconds": 181.97,
+        "warnings": 1,
+        "regression_cases_failed_on_old": 14,
+        "regression_cases_passed_on_current": 14,
+        "log": "D:/Craft/runtime/verification/appearance-gate/2026-11-18/pytest-full-stdio-env.log"
+      },
+      "label": "深度门可用；照片对比未通过"
+    },
+    "5": {
+      "state": "playback_only",
+      "status": "not_checked",
+      "label": "已能播放场景包；检查、关节和反馈未接",
+      "note": "workbench 的观测页读场景包并播放逐帧矩阵。验收条款未逐条核对。"
+    }
+  }
+}

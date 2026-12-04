@@ -1,0 +1,15 @@
+{
+  "actual_model": "deepseek-v4-pro",
+  "usage": {
+    "prompt_tokens": 5580,
+    "completion_tokens": 921,
+    "total_tokens": 6501,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 5580
+  },
+  "finish_reason": "stop",
+  "scope": "actual REPORT.md text review; no browsing, no CAD or experiment execution"
+}

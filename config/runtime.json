@@ -1,0 +1,11 @@
+{
+  "python": "3.12.13",
+  "python_exe": "runtime/venv/Scripts/python.exe",
+  "agentcad_path": "dependencies/AgentCAD",
+  "agentcad_commit": "59b8ba6dca241749fcee7bbda6a1d89070bd2e7a",
+  "backend": "build123d/OpenCascade",
+  "task_model": "gpt-6.1-terra",
+  "reasoning_effort": "high",
+  "service_tier": "default",
+  "path_base": "Craft root; ops/bootstrap.ps1 materializes the environment"
+}

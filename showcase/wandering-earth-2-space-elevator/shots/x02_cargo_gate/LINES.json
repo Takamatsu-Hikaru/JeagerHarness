@@ -1,0 +1,1382 @@
+{
+  "shot": "x02_cargo_gate",
+  "frames": {
+    "54": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          82,
+          136
+        ],
+        "left_bridge.roof.1": [
+          177,
+          147
+        ],
+        "left_bridge.sill.0": [
+          82,
+          202
+        ],
+        "left_bridge.sill.1": [
+          177,
+          215
+        ],
+        "left_wall.coping.0": [
+          93.2,
+          352.11
+        ],
+        "left_wall.coping.1": [
+          209.09,
+          347.99
+        ],
+        "right_bridge.roof.0": [
+          1080.44,
+          148.89
+        ],
+        "right_bridge.roof.1": [
+          1205.62,
+          122.5
+        ],
+        "right_bridge.sill.0": [
+          1079.2,
+          215.91
+        ],
+        "right_bridge.sill.1": [
+          1206.51,
+          197.81
+        ],
+        "right_cage.roof.0": [
+          956.74,
+          256.36
+        ],
+        "right_cage.roof.1": [
+          1032.78,
+          252.99
+        ],
+        "right_cage.sill.0": [
+          952.83,
+          316.73
+        ],
+        "right_cage.sill.1": [
+          1028.82,
+          333.8
+        ],
+        "right_wall.coping.0": [
+          1029.35,
+          343.75
+        ],
+        "right_wall.coping.1": [
+          1159.96,
+          350.41
+        ],
+        "cargo.header.0": [
+          375.89,
+          259.29
+        ],
+        "cargo.header.1": [
+          887.17,
+          259.21
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              82,
+              136
+            ],
+            [
+              177,
+              147
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              82,
+              202
+            ],
+            [
+              177,
+              215
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              93.2,
+              352.11
+            ],
+            [
+              209.09,
+              347.99
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1080.44,
+              148.89
+            ],
+            [
+              1205.62,
+              122.5
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1079.2,
+              215.91
+            ],
+            [
+              1206.51,
+              197.81
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              956.74,
+              256.36
+            ],
+            [
+              1032.78,
+              252.99
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              952.83,
+              316.73
+            ],
+            [
+              1028.82,
+              333.8
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1029.35,
+              343.75
+            ],
+            [
+              1159.96,
+              350.41
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              375.89,
+              259.29
+            ],
+            [
+              887.17,
+              259.21
+            ]
+          ]
+        }
+      }
+    },
+    "66": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          74,
+          133
+        ],
+        "left_bridge.roof.1": [
+          169,
+          145
+        ],
+        "left_bridge.sill.0": [
+          74,
+          202
+        ],
+        "left_bridge.sill.1": [
+          169,
+          215
+        ],
+        "left_wall.coping.0": [
+          97.16,
+          351.35
+        ],
+        "left_wall.coping.1": [
+          214.88,
+          347.47
+        ],
+        "right_bridge.roof.0": [
+          1083.37,
+          147.18
+        ],
+        "right_bridge.roof.1": [
+          1211.38,
+          122.07
+        ],
+        "right_bridge.sill.0": [
+          1083.73,
+          215.92
+        ],
+        "right_bridge.sill.1": [
+          1211.12,
+          197.09
+        ],
+        "right_cage.roof.0": [
+          954.39,
+          256.46
+        ],
+        "right_cage.roof.1": [
+          1029.06,
+          253.19
+        ],
+        "right_cage.sill.0": [
+          950.09,
+          316.52
+        ],
+        "right_cage.sill.1": [
+          1024.86,
+          333.26
+        ],
+        "right_wall.coping.0": [
+          1026.11,
+          343.48
+        ],
+        "right_wall.coping.1": [
+          1154.64,
+          349.14
+        ],
+        "cargo.header.0": [
+          377.68,
+          259.52
+        ],
+        "cargo.header.1": [
+          885.72,
+          259.3
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              74,
+              133
+            ],
+            [
+              169,
+              145
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              74,
+              202
+            ],
+            [
+              169,
+              215
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              97.16,
+              351.35
+            ],
+            [
+              214.88,
+              347.47
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1083.37,
+              147.18
+            ],
+            [
+              1211.38,
+              122.07
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1083.73,
+              215.92
+            ],
+            [
+              1211.12,
+              197.09
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              954.39,
+              256.46
+            ],
+            [
+              1029.06,
+              253.19
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              950.09,
+              316.52
+            ],
+            [
+              1024.86,
+              333.26
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1026.11,
+              343.48
+            ],
+            [
+              1154.64,
+              349.14
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              377.68,
+              259.52
+            ],
+            [
+              885.72,
+              259.3
+            ]
+          ]
+        }
+      }
+    },
+    "80": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          62,
+          131
+        ],
+        "left_bridge.roof.1": [
+          162,
+          143
+        ],
+        "left_bridge.sill.0": [
+          62,
+          201
+        ],
+        "left_bridge.sill.1": [
+          162,
+          214
+        ],
+        "left_wall.coping.0": [
+          104.29,
+          351.3
+        ],
+        "left_wall.coping.1": [
+          220.5,
+          346.73
+        ],
+        "right_bridge.roof.0": [
+          1087.53,
+          144.9
+        ],
+        "right_bridge.roof.1": [
+          1219.65,
+          119.09
+        ],
+        "right_bridge.sill.0": [
+          1087.14,
+          215.59
+        ],
+        "right_bridge.sill.1": [
+          1219.56,
+          198.21
+        ],
+        "right_cage.roof.0": [
+          951.27,
+          256.72
+        ],
+        "right_cage.roof.1": [
+          1024.05,
+          253.5
+        ],
+        "right_cage.sill.0": [
+          947.1,
+          316.28
+        ],
+        "right_cage.sill.1": [
+          1019.97,
+          332.69
+        ],
+        "right_wall.coping.0": [
+          1019.64,
+          342.72
+        ],
+        "right_wall.coping.1": [
+          1147.13,
+          348.32
+        ],
+        "cargo.header.0": [
+          379.73,
+          259.72
+        ],
+        "cargo.header.1": [
+          883.5,
+          259.51
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              62,
+              131
+            ],
+            [
+              162,
+              143
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              62,
+              201
+            ],
+            [
+              162,
+              214
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              104.29,
+              351.3
+            ],
+            [
+              220.5,
+              346.73
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1087.53,
+              144.9
+            ],
+            [
+              1219.65,
+              119.09
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1087.14,
+              215.59
+            ],
+            [
+              1219.56,
+              198.21
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              951.27,
+              256.72
+            ],
+            [
+              1024.05,
+              253.5
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              947.1,
+              316.28
+            ],
+            [
+              1019.97,
+              332.69
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1019.64,
+              342.72
+            ],
+            [
+              1147.13,
+              348.32
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              379.73,
+              259.72
+            ],
+            [
+              883.5,
+              259.51
+            ]
+          ]
+        }
+      }
+    },
+    "94": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          52,
+          128
+        ],
+        "left_bridge.roof.1": [
+          155,
+          141
+        ],
+        "left_bridge.sill.0": [
+          52,
+          201
+        ],
+        "left_bridge.sill.1": [
+          155,
+          213
+        ],
+        "left_wall.coping.0": [
+          111.0,
+          351.0
+        ],
+        "left_wall.coping.1": [
+          226.0,
+          346.0
+        ],
+        "right_bridge.roof.0": [
+          1092.0,
+          143.0
+        ],
+        "right_bridge.roof.1": [
+          1228.0,
+          116.0
+        ],
+        "right_bridge.sill.0": [
+          1092.0,
+          215.0
+        ],
+        "right_bridge.sill.1": [
+          1228.0,
+          197.0
+        ],
+        "right_cage.roof.0": [
+          948.0,
+          257.0
+        ],
+        "right_cage.roof.1": [
+          1019.0,
+          254.0
+        ],
+        "right_cage.sill.0": [
+          944.0,
+          316.0
+        ],
+        "right_cage.sill.1": [
+          1015.0,
+          332.0
+        ],
+        "right_wall.coping.0": [
+          1016.0,
+          342.0
+        ],
+        "right_wall.coping.1": [
+          1140.0,
+          348.0
+        ],
+        "cargo.header.0": [
+          382.0,
+          260.0
+        ],
+        "cargo.header.1": [
+          881.0,
+          260.0
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              52,
+              128
+            ],
+            [
+              155,
+              141
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              52,
+              201
+            ],
+            [
+              155,
+              213
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              111.0,
+              351.0
+            ],
+            [
+              226.0,
+              346.0
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1092.0,
+              143.0
+            ],
+            [
+              1228.0,
+              116.0
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1092.0,
+              215.0
+            ],
+            [
+              1228.0,
+              197.0
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              948.0,
+              257.0
+            ],
+            [
+              1019.0,
+              254.0
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              944.0,
+              316.0
+            ],
+            [
+              1015.0,
+              332.0
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1016.0,
+              342.0
+            ],
+            [
+              1140.0,
+              348.0
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              382.0,
+              260.0
+            ],
+            [
+              881.0,
+              260.0
+            ]
+          ]
+        }
+      }
+    },
+    "106": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          43,
+          125
+        ],
+        "left_bridge.roof.1": [
+          150,
+          138
+        ],
+        "left_bridge.sill.0": [
+          43,
+          200
+        ],
+        "left_bridge.sill.1": [
+          150,
+          212
+        ],
+        "left_wall.coping.0": [
+          115.78,
+          350.22
+        ],
+        "left_wall.coping.1": [
+          229.94,
+          345.26
+        ],
+        "right_bridge.roof.0": [
+          1095.68,
+          141.64
+        ],
+        "right_bridge.roof.1": [
+          1234.31,
+          114.26
+        ],
+        "right_bridge.sill.0": [
+          1095.51,
+          214.84
+        ],
+        "right_bridge.sill.1": [
+          1233.64,
+          196.17
+        ],
+        "right_cage.roof.0": [
+          945.58,
+          257.3
+        ],
+        "right_cage.roof.1": [
+          1015.06,
+          254.45
+        ],
+        "right_cage.sill.0": [
+          941.55,
+          315.79
+        ],
+        "right_cage.sill.1": [
+          1011.11,
+          331.47
+        ],
+        "right_wall.coping.0": [
+          1012.16,
+          341.24
+        ],
+        "right_wall.coping.1": [
+          1134.38,
+          347.04
+        ],
+        "cargo.header.0": [
+          383.52,
+          260.07
+        ],
+        "cargo.header.1": [
+          879.56,
+          260.03
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              43,
+              125
+            ],
+            [
+              150,
+              138
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              43,
+              200
+            ],
+            [
+              150,
+              212
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              115.78,
+              350.22
+            ],
+            [
+              229.94,
+              345.26
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1095.68,
+              141.64
+            ],
+            [
+              1234.31,
+              114.26
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1095.51,
+              214.84
+            ],
+            [
+              1233.64,
+              196.17
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              945.58,
+              257.3
+            ],
+            [
+              1015.06,
+              254.45
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              941.55,
+              315.79
+            ],
+            [
+              1011.11,
+              331.47
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1012.16,
+              341.24
+            ],
+            [
+              1134.38,
+              347.04
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              383.52,
+              260.07
+            ],
+            [
+              879.56,
+              260.03
+            ]
+          ]
+        }
+      }
+    },
+    "116": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          36,
+          123
+        ],
+        "left_bridge.roof.1": [
+          145,
+          136
+        ],
+        "left_bridge.sill.0": [
+          36,
+          199
+        ],
+        "left_bridge.sill.1": [
+          145,
+          212
+        ],
+        "left_wall.coping.0": [
+          120.24,
+          349.95
+        ],
+        "left_wall.coping.1": [
+          233.47,
+          344.66
+        ],
+        "right_bridge.roof.0": [
+          1098.88,
+          140.48
+        ],
+        "right_bridge.roof.1": [
+          1240.82,
+          112.32
+        ],
+        "right_bridge.sill.0": [
+          1098.89,
+          214.42
+        ],
+        "right_bridge.sill.1": [
+          1240.32,
+          194.85
+        ],
+        "right_cage.roof.0": [
+          943.34,
+          257.52
+        ],
+        "right_cage.roof.1": [
+          1011.53,
+          254.77
+        ],
+        "right_cage.sill.0": [
+          939.29,
+          315.56
+        ],
+        "right_cage.sill.1": [
+          1007.64,
+          331.21
+        ],
+        "right_wall.coping.0": [
+          1008.68,
+          340.9
+        ],
+        "right_wall.coping.1": [
+          1129.56,
+          346.11
+        ],
+        "cargo.header.0": [
+          384.83,
+          260.59
+        ],
+        "cargo.header.1": [
+          878.08,
+          260.06
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              36,
+              123
+            ],
+            [
+              145,
+              136
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              36,
+              199
+            ],
+            [
+              145,
+              212
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              120.24,
+              349.95
+            ],
+            [
+              233.47,
+              344.66
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1098.88,
+              140.48
+            ],
+            [
+              1240.82,
+              112.32
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1098.89,
+              214.42
+            ],
+            [
+              1240.32,
+              194.85
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              943.34,
+              257.52
+            ],
+            [
+              1011.53,
+              254.77
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              939.29,
+              315.56
+            ],
+            [
+              1007.64,
+              331.21
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1008.68,
+              340.9
+            ],
+            [
+              1129.56,
+              346.11
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              384.83,
+              260.59
+            ],
+            [
+              878.08,
+              260.06
+            ]
+          ]
+        }
+      }
+    },
+    "122": {
+      "anchors": {
+        "left_bridge.roof.0": [
+          32,
+          122
+        ],
+        "left_bridge.roof.1": [
+          143,
+          136
+        ],
+        "left_bridge.sill.0": [
+          32,
+          199
+        ],
+        "left_bridge.sill.1": [
+          143,
+          212
+        ],
+        "left_wall.coping.0": [
+          120.64,
+          349.93
+        ],
+        "left_wall.coping.1": [
+          235.4,
+          344.61
+        ],
+        "right_bridge.roof.0": [
+          1100.67,
+          139.82
+        ],
+        "right_bridge.roof.1": [
+          1244.15,
+          111.34
+        ],
+        "right_bridge.sill.0": [
+          1100.81,
+          214.26
+        ],
+        "right_bridge.sill.1": [
+          1243.5,
+          193.66
+        ],
+        "right_cage.roof.0": [
+          942.29,
+          257.64
+        ],
+        "right_cage.roof.1": [
+          1009.87,
+          254.86
+        ],
+        "right_cage.sill.0": [
+          938.09,
+          315.53
+        ],
+        "right_cage.sill.1": [
+          1005.56,
+          331.02
+        ],
+        "right_wall.coping.0": [
+          1007.82,
+          340.68
+        ],
+        "right_wall.coping.1": [
+          1126.87,
+          346.57
+        ],
+        "cargo.header.0": [
+          385.84,
+          260.63
+        ],
+        "cargo.header.1": [
+          877.32,
+          260.17
+        ]
+      },
+      "lines": {
+        "left_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              32,
+              122
+            ],
+            [
+              143,
+              136
+            ]
+          ]
+        },
+        "left_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              32,
+              199
+            ],
+            [
+              143,
+              212
+            ]
+          ]
+        },
+        "left_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              120.64,
+              349.93
+            ],
+            [
+              235.4,
+              344.61
+            ]
+          ]
+        },
+        "right_bridge.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1100.67,
+              139.82
+            ],
+            [
+              1244.15,
+              111.34
+            ]
+          ]
+        },
+        "right_bridge.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              1100.81,
+              214.26
+            ],
+            [
+              1243.5,
+              193.66
+            ]
+          ]
+        },
+        "right_cage.roof": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              942.29,
+              257.64
+            ],
+            [
+              1009.87,
+              254.86
+            ]
+          ]
+        },
+        "right_cage.sill": {
+          "kind": "fold",
+          "pts": [
+            [
+              938.09,
+              315.53
+            ],
+            [
+              1005.56,
+              331.02
+            ]
+          ]
+        },
+        "right_wall.coping": {
+          "kind": "step",
+          "pts": [
+            [
+              1007.82,
+              340.68
+            ],
+            [
+              1126.87,
+              346.57
+            ]
+          ]
+        },
+        "cargo.header": {
+          "kind": "step",
+          "pts": [
+            [
+              385.84,
+              260.63
+            ],
+            [
+              877.32,
+              260.17
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "parts": {
+    "left_bridge": "Telescoping glazed bridge, roof break and sill",
+    "right_bridge": "Glazed loading bridge, deep sill and tapered projected roof",
+    "left_wall": "Steel walkway nosing, side return visible",
+    "right_cage": "Curved safety rails around the near return of the balcony",
+    "right_wall": "Bright nosing of raised walkway above dock wall",
+    "cargo": "Upper lintel below the hull window band"
+  },
+  "ratios": [
+    "At frame 94 cargo lintel spans 499/1280 of picture width.",
+    "Right cage return projects 71/1280 wide."
+  ]
+}

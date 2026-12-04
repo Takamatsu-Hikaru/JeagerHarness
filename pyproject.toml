@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mechharness"
+version = "0.1.0"
+description = "A component, motion and evidence workbench for coding agents"
+requires-python = ">=3.11"
+dependencies = ["build123d>=0.10,<0.14", "mcp>=1.16,<2", "matplotlib>=3.10,<4", "Pillow>=11", "numpy>=2", "trimesh>=4.9,<5", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+vision = ["opencv-python-headless", "pycolmap", "onnxruntime", "manifold3d"]
+
+[project.scripts]
+mechharness = "mechharness.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"mechharness.workbench" = ["index.html", "static/*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

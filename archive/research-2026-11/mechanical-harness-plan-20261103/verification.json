@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-03",
+  "scope": "research artifact integrity, not CAD/runtime/demo validation",
+  "documents": 6,
+  "local_links_checked": 21,
+  "upstream_repositories": 6,
+  "source_files_hash_verified": 19,
+  "python_helpers_syntax_checked": 3,
+  "errors": []
+}

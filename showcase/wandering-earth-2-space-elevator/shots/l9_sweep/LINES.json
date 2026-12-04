@@ -1,0 +1,791 @@
+{
+  "shot": "l9_sweep",
+  "frames": {
+    "2985": {
+      "anchors": {
+        "fascia.inner_corner": [
+          742,
+          59
+        ]
+      },
+      "lines": {
+        "fascia.upper_edge": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              715,
+              77
+            ],
+            [
+              828,
+              66
+            ],
+            [
+              1008,
+              55
+            ],
+            [
+              1267,
+              53
+            ]
+          ]
+        },
+        "service_fork.cheek": {
+          "kind": "fold",
+          "pts": [
+            [
+              99,
+              306
+            ],
+            [
+              228,
+              171
+            ],
+            [
+              348,
+              44
+            ]
+          ]
+        }
+      }
+    },
+    "2991": {
+      "anchors": {
+        "outer_pier.north": [
+          451.8,
+          37.5
+        ],
+        "service_fork.tip": [
+          311,
+          119
+        ],
+        "fascia.inner_corner": [
+          340,
+          322
+        ]
+      },
+      "lines": {
+        "fascia.upper_edge": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              339,
+              322
+            ],
+            [
+              570,
+              333
+            ],
+            [
+              908,
+              341
+            ],
+            [
+              1209,
+              342
+            ]
+          ]
+        },
+        "service_fork.cheek": {
+          "kind": "fold",
+          "pts": [
+            [
+              27,
+              292
+            ],
+            [
+              138,
+              205
+            ],
+            [
+              312,
+              109
+            ]
+          ]
+        }
+      }
+    },
+    "2995": {
+      "anchors": {
+        "outer_pier.north": [
+          361.8,
+          109.5
+        ],
+        "outer_pier.middle": [
+          721.1,
+          106.8
+        ],
+        "service_fork.tip": [
+          254,
+          173
+        ],
+        "fascia.inner_corner": [
+          131,
+          425
+        ]
+      },
+      "lines": {
+        "fascia.upper_edge": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              131,
+              425
+            ],
+            [
+              338,
+              459
+            ],
+            [
+              572,
+              487
+            ],
+            [
+              816,
+              509
+            ]
+          ]
+        },
+        "service_fork.cheek": {
+          "kind": "fold",
+          "pts": [
+            [
+              18,
+              311
+            ],
+            [
+              129,
+              223
+            ],
+            [
+              250,
+              159
+            ]
+          ]
+        }
+      }
+    },
+    "3005": {
+      "anchors": {
+        "outer_pier.north": [
+          215.4,
+          214.1
+        ],
+        "outer_pier.middle": [
+          472.8,
+          282.7
+        ],
+        "service_fork.tip": [
+          181,
+          232
+        ]
+      },
+      "lines": {
+        "service_fork.cheek": {
+          "kind": "fold",
+          "pts": [
+            [
+              14,
+              281
+            ],
+            [
+              111,
+              235
+            ],
+            [
+              181,
+              216
+            ]
+          ]
+        },
+        "cabin.glazing": {
+          "kind": "step",
+          "pts": [
+            [
+              566,
+              338
+            ],
+            [
+              669,
+              340
+            ],
+            [
+              719,
+              345
+            ],
+            [
+              780,
+              355
+            ],
+            [
+              827,
+              369
+            ]
+          ]
+        }
+      }
+    },
+    "3015": {
+      "anchors": {
+        "outer_pier.north": [
+          177.5,
+          216.0
+        ],
+        "outer_pier.middle": [
+          321.1,
+          327.9
+        ],
+        "outer_pier.south": [
+          502.2,
+          483.0
+        ],
+        "utility.roof": [
+          735.2,
+          281.6
+        ],
+        "service_fork.tip": [
+          175,
+          203
+        ]
+      },
+      "lines": {
+        "outer_pier.joint": {
+          "kind": "seam",
+          "pts": [
+            [
+              289,
+              329
+            ],
+            [
+              340,
+              307
+            ],
+            [
+              454,
+              244
+            ]
+          ]
+        },
+        "utility.roof_lip": {
+          "kind": "step",
+          "pts": [
+            [
+              672,
+              286
+            ],
+            [
+              737,
+              317
+            ],
+            [
+              797,
+              290
+            ]
+          ]
+        }
+      }
+    },
+    "3025": {
+      "anchors": {
+        "outer_pier.north": [
+          187.8,
+          175.4
+        ],
+        "outer_pier.middle": [
+          255.9,
+          300.5
+        ],
+        "outer_pier.south": [
+          343.5,
+          461.5
+        ],
+        "utility.roof": [
+          585.7,
+          329.8
+        ]
+      },
+      "lines": {
+        "utility.roof_lip": {
+          "kind": "step",
+          "pts": [
+            [
+              486,
+              333
+            ],
+            [
+              568,
+              371
+            ],
+            [
+              624,
+              353
+            ]
+          ]
+        },
+        "habitat.outer_rail": {
+          "kind": "fold",
+          "pts": [
+            [
+              504,
+              23
+            ],
+            [
+              553,
+              148
+            ],
+            [
+              633,
+              247
+            ],
+            [
+              744,
+              344
+            ],
+            [
+              908,
+              448
+            ],
+            [
+              1071,
+              518
+            ]
+          ]
+        }
+      }
+    },
+    "3040": {
+      "anchors": {
+        "outer_pier.north": [
+          250.0,
+          81.0
+        ],
+        "outer_pier.middle": [
+          250.0,
+          204.0
+        ],
+        "outer_pier.south": [
+          258.0,
+          346.0
+        ],
+        "utility.roof": [
+          458.0,
+          300.0
+        ]
+      },
+      "lines": {
+        "rim.outboard_edge": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              32,
+              115
+            ],
+            [
+              20,
+              211
+            ],
+            [
+              15,
+              319
+            ],
+            [
+              20,
+              414
+            ],
+            [
+              31,
+              489
+            ],
+            [
+              52,
+              562
+            ]
+          ]
+        },
+        "outer_pier.south_fork": {
+          "kind": "fold",
+          "pts": [
+            [
+              258,
+              346
+            ],
+            [
+              300,
+              332
+            ],
+            [
+              363,
+              313
+            ]
+          ]
+        },
+        "utility.roof_lip": {
+          "kind": "step",
+          "pts": [
+            [
+              415,
+              310
+            ],
+            [
+              447,
+              338
+            ],
+            [
+              490,
+              331
+            ]
+          ]
+        },
+        "habitat.inner_race": {
+          "kind": "step",
+          "pts": [
+            [
+              630,
+              0
+            ],
+            [
+              612,
+              94
+            ],
+            [
+              621,
+              191
+            ],
+            [
+              651,
+              298
+            ],
+            [
+              705,
+              405
+            ],
+            [
+              800,
+              530
+            ]
+          ]
+        }
+      }
+    },
+    "3060": {
+      "anchors": {
+        "outer_pier.middle": [
+          362.5,
+          48.9
+        ],
+        "outer_pier.south": [
+          318.7,
+          140.1
+        ],
+        "utility.roof": [
+          444.2,
+          176.5
+        ],
+        "well.spindle": [
+          1002.9,
+          260.2
+        ]
+      },
+      "lines": {
+        "well.lower_lip": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              886,
+              342
+            ],
+            [
+              936,
+              374
+            ],
+            [
+              1002,
+              390
+            ],
+            [
+              1060,
+              383
+            ],
+            [
+              1113,
+              355
+            ]
+          ]
+        },
+        "pier_fork.boom": {
+          "kind": "fold",
+          "pts": [
+            [
+              320,
+              142
+            ],
+            [
+              360,
+              152
+            ],
+            [
+              404,
+              166
+            ]
+          ]
+        },
+        "habitat.inner_race": {
+          "kind": "step",
+          "pts": [
+            [
+              695,
+              0
+            ],
+            [
+              615,
+              74
+            ],
+            [
+              571,
+              163
+            ],
+            [
+              547,
+              262
+            ],
+            [
+              543,
+              338
+            ]
+          ]
+        }
+      }
+    },
+    "3070": {
+      "anchors": {
+        "outer_pier.south": [
+          386.3,
+          71.6
+        ],
+        "utility.roof": [
+          479.0,
+          129.7
+        ],
+        "well.spindle": [
+          911.6,
+          310.4
+        ],
+        "west.tip": [
+          177.4,
+          529.6
+        ]
+      },
+      "lines": {
+        "well.cross_spoke": {
+          "kind": "fold",
+          "pts": [
+            [
+              957,
+              308
+            ],
+            [
+              1006,
+              286
+            ],
+            [
+              1035,
+              273
+            ]
+          ]
+        },
+        "west.tip_outer_chord": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              178,
+              526
+            ],
+            [
+              245,
+              502
+            ],
+            [
+              337,
+              478
+            ]
+          ]
+        }
+      }
+    },
+    "3080": {
+      "anchors": {
+        "outer_pier.south": [
+          461.2,
+          28.0
+        ],
+        "utility.roof": [
+          523.6,
+          98.7
+        ],
+        "well.spindle": [
+          842.0,
+          338.0
+        ],
+        "west.tip": [
+          198.0,
+          378.0
+        ]
+      },
+      "lines": {
+        "well.cross_spoke": {
+          "kind": "fold",
+          "pts": [
+            [
+              886,
+              341
+            ],
+            [
+              923,
+              338
+            ],
+            [
+              947,
+              331
+            ]
+          ]
+        },
+        "west.tip_outer_chord": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              198,
+              373
+            ],
+            [
+              272,
+              359
+            ],
+            [
+              326,
+              353
+            ]
+          ]
+        },
+        "rim.arc_cut": {
+          "kind": "step",
+          "pts": [
+            [
+              172,
+              309
+            ],
+            [
+              194,
+              312
+            ],
+            [
+              213,
+              314
+            ]
+          ]
+        }
+      }
+    },
+    "3089": {
+      "anchors": {
+        "utility.roof": [
+          567.7,
+          82.5
+        ],
+        "well.spindle": [
+          795.7,
+          351.5
+        ],
+        "west.tip": [
+          236.8,
+          269.3
+        ]
+      },
+      "lines": {
+        "well.cross_spoke": {
+          "kind": "fold",
+          "pts": [
+            [
+              837,
+              358
+            ],
+            [
+              868,
+              363
+            ],
+            [
+              893,
+              364
+            ]
+          ]
+        },
+        "west.tip_outer_chord": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              237,
+              260
+            ],
+            [
+              292,
+              259
+            ],
+            [
+              339,
+              268
+            ]
+          ]
+        },
+        "rim.arc_cut": {
+          "kind": "step",
+          "pts": [
+            [
+              230,
+              202
+            ],
+            [
+              247,
+              207
+            ],
+            [
+              264,
+              211
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "parts": {
+    "outer_pier": {
+      "shape": "paired radial girders at the intermediate hoop"
+    },
+    "well": {
+      "shape": "deep spindle inside stepped cylindrical bearing"
+    },
+    "west": {
+      "shape": "white terminal shoulders at the outer end of the 36 degree spine"
+    },
+    "utility": {
+      "shape": "raised service room on the interrupted foil lane"
+    },
+    "service_fork": {
+      "shape": "near fork of white launch-side apron"
+    },
+    "fascia": {
+      "shape": "curved pale modular dock face"
+    },
+    "cabin": {
+      "shape": "receding dark box with three glazed slots"
+    },
+    "habitat": {
+      "shape": "recessed hatches on the continuous white middle race"
+    },
+    "rim": {
+      "shape": "broken exterior lattice arc"
+    }
+  },
+  "ratios": [
+    "Rim radius nominally 1000 m. The pier feet in the near quadrant lie at about 0.84 rim radius.",
+    "At 3080 the left cut end of the rim is 630 px left of the spindle; the outer spine tip sits 64 px lower than that cut end."
+  ]
+}

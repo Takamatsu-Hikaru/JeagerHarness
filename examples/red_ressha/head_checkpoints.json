@@ -1,0 +1,325 @@
+{
+  "task": "red-ressha-head-reference-rebuild-20261105",
+  "title": "红色烈车 · 头雕复刻工作台",
+  "scope": "装配与首个演示已完成：用户脸部组件替换旧面雕，保留认可头盔并接回整车；交付黑底驶入、变形、转正的完整渲染视频。",
+  "baseline": "D:/cadjeagerbench-runtime/red-ressha/face-plane-refinement/candidate-08/head-study.blend",
+  "references": [
+    "D:/Temp/codex-clipboard-32459e61-76d3-446a-b0fd-8e72f0749932.jpg",
+    "D:/Temp/codex-clipboard-5d80c124-6ade-4518-99c8-217c84aa9b90.jpg",
+    "D:/Temp/codex-clipboard-8b3616ac-6659-4764-ae6d-3ed614041aa9.jpg",
+    "D:/Temp/codex-clipboard-9efa7e04-5c4b-40c6-9313-864345d89223.jpg",
+    "D:/Temp/codex-clipboard-8007532f-d675-48cb-aa12-a37e9db2213a.jpg",
+    "D:/Temp/codex-clipboard-6f463cdd-d3ce-4fd1-8c79-1cf2c7b01e25.jpg",
+    "D:/Temp/codex-clipboard-9df4686d-3334-4be0-8da4-1b78562ff6ea.jpg",
+    "D:/Temp/codex-clipboard-49cf3fcd-92bc-479b-936b-7b91c2239666.jpg",
+    "D:/Temp/codex-clipboard-d6f0f1d9-8300-4dc9-b7b5-8d88e31fb52c.jpg",
+    "D:/Temp/codex-clipboard-0a82f8f1-5cdd-4b1a-916e-dd276084343a.jpg"
+  ],
+  "rules": [
+    "每个节点：原图观察 → 组成/邻接/包覆/前后关系 → 选择工具 → 独立候选 → 原图与灰模复查 → 接受或退回。",
+    "当前候选不能自己成为参考。镜片后的完整脸、眼睛与脸的连接、下巴内外边界必须显式检查。",
+    "鼻梁用真实相连折面及受控倒角；嘴唇用可编辑面片及原生局部操作；壳与顶饰先截面后刻线。",
+    "三维中心线和左右对称优先；禁止单张照片左右独立拉扯造成歪斜。",
+    "IoU分区报告；嘴缝分数不等于唇体、神态或整脸还原。灰模与原图视觉判断是节点门槛。",
+    "未通过节点不能以增加细节代替返工；连续两轮无有效改善重查构造。",
+    "每个候选保留原始文件与编辑记录；同一基线多候选择优，禁止未审版本连续累加。",
+    "每两个候选或每个节点完成时由独立监督复查；工具成功与作品通过分别记录。"
+  ],
+  "nodes": [
+    {
+      "id": "C0",
+      "name": "约束、原始证据与任务树",
+      "status": "accepted",
+      "depends": [],
+      "tools": [
+        "原图查看",
+        "只读模型审计",
+        "固定参考相机"
+      ],
+      "checks": [
+        "记录当前基线与原图",
+        "区分形体重构与微调",
+        "保护真实安装/轴线，不冻结错误外形"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "C1",
+      "name": "脸面、鼻梁折面与三维中心线",
+      "status": "accepted",
+      "progress_note": "接受的是连续、对称、可编辑的控制网格基础；鼻子与嘴部的视觉还原仍未完成。",
+      "depends": [
+        "C0"
+      ],
+      "tools": [
+        "稀疏语义控制网格",
+        "相连折面",
+        "Blender Subdivision/crease",
+        "去镜片灰模与截面"
+      ],
+      "checks": [
+        "鼻梁上宽下收、坡面连续、鼻端不呈刀片",
+        "脸颊与鼻侧相连、无独立凸板",
+        "中线一致，左右真实对称",
+        "原图正面与辅助视角均改善"
+      ],
+      "evidence": [
+        "D:/cadjeagerbench-runtime/red-ressha/.mechanical/visual/feedback-c79643e676394f58bf9e6cc24d7fa90b/reference-before-candidate.png"
+      ]
+    },
+    {
+      "id": "C2",
+      "name": "眼睛着生于脸面，薄护目镜与眉梁",
+      "status": "accepted",
+      "progress_note": "眼片贴脸、位于镜片内侧的局部装配检查已通过；最终光学与整脸观感仍在 C6 验收。",
+      "depends": [
+        "C1"
+      ],
+      "tools": [
+        "眼部镶嵌/表面贴合",
+        "镜片控制网格与厚度",
+        "相交与间隙",
+        "镜片开关对照"
+      ],
+      "checks": [
+        "眼睛基底接脸而非浮在镜片后",
+        "眼睛处于镜片内侧，无交叉",
+        "护目镜下沿和厚度贴近原件，不肉",
+        "眉梁包覆与鼻梁空间关系成立"
+      ],
+      "evidence": [
+        "D:/cadjeagerbench-runtime/red-ressha/.mechanical/visual/feedback-fb4f7aa363774b46beec2b4e10763f7e/reference-before-candidate.png",
+        "D:/cadjeagerbench-runtime/red-ressha/head-rebuild/c2-03/rebuilt-render-check.json"
+      ]
+    },
+    {
+      "id": "C3",
+      "name": "蓝色下巴包边、脸颊及鼻端立体复查",
+      "status": "deferred",
+      "progress_note": "按用户最新确认停止推进，保留已认可截图中的版本。历史精修记录保留。",
+      "depends": [
+        "C1"
+      ],
+      "tools": [
+        "内外边界控制线",
+        "对称比例编辑",
+        "材质区mask",
+        "法线与厚度检查"
+      ],
+      "checks": [
+        "蓝甲不歪，中线与脸一致",
+        "银蓝交界中央上提，外下缘较平缓",
+        "左右宽度与转折协调",
+        "无折裂/三角鼓包或悬空带"
+      ],
+      "evidence": [
+        "D:/cadjeagerbench-runtime/red-ressha/.mechanical/visual/feedback-540753441a234ad486550da0866d349d/reference-before-candidate.png",
+        "D:/cadjeagerbench-runtime/red-ressha/head-rebuild/c3-04/rebuilt-render-check.json",
+        "D:/cadjeagerbench-runtime/red-ressha/head-rebuild/nose-proportion-audit/nose-grid-comparison.png"
+      ]
+    },
+    {
+      "id": "C4",
+      "name": "人中、上下唇、嘴角和下唇回收",
+      "status": "deferred",
+      "progress_note": "按用户最新确认停止推进，保留已认可截图中的版本。历史精修记录保留。",
+      "depends": [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      "tools": [
+        "嘴周语义边环",
+        "原生比例编辑",
+        "受限顶点平滑",
+        "局部对照与纵截面"
+      ],
+      "checks": [
+        "上唇/嘴缝/下唇/回收四层分别成立",
+        "没有平行香肠条",
+        "嘴角融入颊面，神态对原图",
+        "至少一轮原生微调有可见且被复查接受的改善"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "C5",
+      "name": "红银侧盔、头盔、顶饰和真实刻槽",
+      "status": "accepted",
+      "progress_note": "用户认可 lower01；lower03 完成红块下延、银颈缩短，保持横轨和底沿。原图与灰模、独立复查接受。顶部保留用户认可版本，未合入 C5-09。",
+      "depends": [
+        "C1",
+        "C2"
+      ],
+      "tools": [
+        "截面与曲面编辑",
+        "局部控制笼",
+        "轮廓切槽/布尔",
+        "边缘倒角",
+        "嵌接与支承检查"
+      ],
+      "checks": [
+        "侧盔贴合脸面，不是两只罐体",
+        "头盔有参考中的体积变化",
+        "顶饰截面/弯折/沟槽对齐原图",
+        "凸点和饰件有支承，门片轴线保持"
+      ],
+      "evidence": [
+        "D:\\cadjeagerbench-runtime\\red-ressha\\head-rebuild\\helmet-final-20261105\\reference-before-after.png",
+        "D:\\cadjeagerbench-runtime\\red-ressha\\head-rebuild\\helmet-final-20261105\\edit-checks.json",
+        "D:\\cadjeagerbench-runtime\\red-ressha\\head-rebuild\\helmet-final-20261105\\red-ressha-head.blend"
+      ]
+    },
+    {
+      "id": "C7",
+      "name": "门片凹框、浮雕、刻线与倒角",
+      "status": "deferred",
+      "progress_note": "按用户最新确认停止推进，保留已认可截图中的版本。历史精修记录保留。",
+      "depends": [
+        "C0"
+      ],
+      "tools": [
+        "真实轮廓切槽",
+        "局部倒角",
+        "网格与法线",
+        "原图正侧对照"
+      ],
+      "checks": [
+        "原图凹框与分区层次成立",
+        "保留黑载臂与转轴及门片坐标",
+        "材质颗粒与真实凹凸分开",
+        "原图视觉复查决定接受"
+      ],
+      "evidence": []
+    },
+    {
+      "id": "C6",
+      "name": "用户脸部组件装配与最终交付",
+      "status": "accepted",
+      "progress_note": "用户提供新面雕替换旧版；头盔保留，整车安装完成。接受组件装配，不重开历史面部精修。",
+      "depends": [
+        "C5"
+      ],
+      "tools": [
+        "固定光照材质对照",
+        "全头/局部mask和边界误差",
+        "灰模多视图",
+        "独立视觉审查"
+      ],
+      "checks": [
+        "8 imported meshes unchanged; zero evaluated displacement in head coordinates",
+        "50 non-target head/scene objects unchanged, independently audited by feedback tool",
+        "Silver/blue front seam 175 samples: zero separation",
+        "Eye/face support passes; minimum eye/lens projected gap 0.9158 authoring mm",
+        "Face and both eyes versus lens: zero surface crossing pairs",
+        "81 door poses across 0–100 degrees: no incoming component/door surface crossings",
+        "200 original joint poses retained exactly; maximum world-matrix delta zero",
+        "1433 non-head train objects unchanged; original head mounting scale 0.82 retained",
+        "Saved head and train reopened for actual renders"
+      ],
+      "evidence": [
+        "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\acceptance.json",
+        "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\reference-before-after.png"
+      ],
+      "historical_full_head_checks": [
+        "金属漆与灰塑料分开",
+        "三张原图覆盖，未用候选图替代参考",
+        "所有节点通过且检查绑定最终文件",
+        "交付可编辑blend、控制网格、前后对照与修改记录"
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "stage": "C0",
+      "reviewer": "head_workflow_guard",
+      "decision": "accepted constraints; current geometry still fails",
+      "requirements": [
+        "space and semantic topology first",
+        "select operation by reference difference",
+        "real visual review controls acceptance"
+      ]
+    },
+    {
+      "stage": "C1",
+      "decision": "accepted continuous control foundation and shared boundary only",
+      "reviewer": "head_workflow_guard",
+      "followups": [
+        "C3 face width at nasal base, mouth corner, lower cheek",
+        "final short nasal end return",
+        "C2 eye support",
+        "C4 lips remain pending"
+      ]
+    },
+    "C2-03 独立复查接受：眼片真实贴脸且位于镜片内；眼形IoU .870/.861。C3先修下巴，C5壳体按互不冲突对象并行，整体未完成。",
+    "C3-02 独立接受：共享银蓝边连续，蓝区IoU .793；保持3D对称，局部收颊。下颊约宽6px/蓝底略圆留C6复核。C4只改嘴部。",
+    "用户视觉复查推翻C3局部接受：蓝边上端截断破坏镜片下连续性，下颚中央折角磨圆，鼻立体不足。先修这些，暂停C4；区域IoU改进不能抵消视觉关系错误。",
+    "新增仰视/斜侧证据：鼻端突出，嘴周整体拱起，蓝甲中央立体折棱，徽章横向贴壳弧度；C7门片按用户授权独立处理。",
+    {
+      "stage": "C5 lower03",
+      "decision": "accepted scoped closure",
+      "reviewer": "root + head_reference_design + user approved lower01 base",
+      "checks": [
+        "red/silver continuous shell",
+        "compact neck closer to original",
+        "rail/body fixed",
+        "face/upper helmet unchanged"
+      ],
+      "trial": "8da92dd33bea"
+    },
+    {
+      "stage": "final user-face integration",
+      "decision": "accepted",
+      "reviewer": "root + final_install_review",
+      "trial": "5d4707a1e72a",
+      "evidence": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\acceptance.json"
+    }
+  ],
+  "current_candidate": {
+    "path": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\head-installed.blend",
+    "sha256": "f9d1586d2c725e84d22e83b3957c575caa51a93b1e1bab3d9260d278ee64c990",
+    "status": "accepted user face + reviewed helmet assembly"
+  },
+  "progress_snapshot": {
+    "date": "2026-11-06",
+    "summary": "首个 Demo 完成：20秒、1080p、24fps，黑底驶入→完整变形→转正→停留3秒。480帧完整解码通过，成片关键画面已复查；认可模型的几何与原关节关系保留。",
+    "feedback_revision": 2,
+    "feedback_current": "D:\\cadjeagerbench-runtime\\workspaces\\default\\.mechanical\\visual\\feedback-5c5d648f3cdd439b918cc22ee779f1be\\edit\\candidate.blend",
+    "feedback_note": "新装配反馈会话已接受，无待审候选。严格对称阈值失败为源雕刻特征，原样保留。",
+    "candidates": [
+      {
+        "title": "最终头雕 · 用户脸 + 认可头盔",
+        "path": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\head-installed.blend",
+        "image": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\head-front.png",
+        "note": "脸部网格和材质原样导入；头盔不再改造型。"
+      },
+      {
+        "title": "接回整车 · 保留原关节",
+        "path": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\red-ressha-final.blend",
+        "image": "C:\\Users\\user\\Documents\\ChatGPT\\cadjeagerbench\\workspaces\\red-ressha-final-20261106\\installed-head-closeup.png",
+        "note": "第1–200帧原动画保留，200帧为展开状态。"
+      }
+    ]
+  },
+  "final_demo": {
+    "status": "accepted",
+    "video": "C:/Users/user/Documents/ChatGPT/cadjeagerbench/workspaces/red-ressha-first-demo/red-ressha-first-demo.mp4",
+    "scene": "C:/Users/user/Documents/ChatGPT/cadjeagerbench/workspaces/red-ressha-first-demo/red-ressha-demo.blend",
+    "evidence": "C:/Users/user/Documents/ChatGPT/cadjeagerbench/workspaces/red-ressha-first-demo/video-delivery.json",
+    "visual_review": "root inspected decoded MP4 frames 72/144/216/288/336/408; original storyboard independently accepted by final_install_review",
+    "checks": [
+      "1920x1080, 24 fps, 480 frames, 20 seconds; complete decode passed",
+      "Black background; train arrival, transformation, front reveal and 3-second hold",
+      "Fixed lens and camera distance; full-model framing retained",
+      "Source mesh geometry unchanged; retimed original joint transform error zero"
+    ]
+  },
+  "scope_decision": {
+    "date": "2026-11-06",
+    "user": "用户的新面雕替换原面雕；认可头盔保留。装配完成后追加并完成黑底全渲染变形演示。",
+    "deferred": [
+      "further face sculpting",
+      "upper helmet redesign"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+continuity check  x05_ignition  frames 587-659  (preview renders)
+[PASS] 1 picture jumps: none
+[PASS] 2 camera: single-frame jumps none; step keys none; median turn 0.03 deg/frame
+[PASS] 3 camera-pinned solid objects (0): none
+[PASS] 4 popping objects (0): none
+[info] screen-motion direction agreement with the film: 0.62 over 1 moving samples
+RESULT: PASS

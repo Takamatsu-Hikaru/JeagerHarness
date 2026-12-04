@@ -1,0 +1,184 @@
+{
+  "shot": "x08_sky",
+  "frames": {
+    "1069": {
+      "anchors": {},
+      "lines": {
+        "west.outer": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              124,
+              40
+            ],
+            [
+              101,
+              282
+            ],
+            [
+              75,
+              525
+            ]
+          ]
+        },
+        "east.outer": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1024,
+              40
+            ],
+            [
+              1043,
+              282
+            ]
+          ]
+        }
+      }
+    },
+    "1072": {
+      "anchors": {
+        "express.belly": [
+          666,
+          306
+        ]
+      },
+      "lines": {}
+    },
+    "1088": {
+      "anchors": {
+        "express.belly": [
+          673,
+          290
+        ]
+      },
+      "lines": {}
+    },
+    "1100": {
+      "anchors": {
+        "express.belly": [
+          671,
+          279
+        ]
+      },
+      "lines": {
+        "west.intermediate": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              474,
+              40
+            ],
+            [
+              448,
+              282
+            ],
+            [
+              422,
+              525
+            ]
+          ]
+        },
+        "east.outer": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              1026,
+              40
+            ],
+            [
+              1088,
+              282
+            ],
+            [
+              1149,
+              525
+            ]
+          ]
+        }
+      }
+    },
+    "1110": {
+      "anchors": {
+        "express.belly": [
+          666,
+          272
+        ],
+        "outer.belly": [
+          761,
+          133
+        ]
+      },
+      "lines": {}
+    },
+    "1118": {
+      "anchors": {
+        "express.belly": [
+          661,
+          268
+        ],
+        "east.belly": [
+          935,
+          110
+        ],
+        "outer.belly": [
+          817,
+          303
+        ]
+      },
+      "lines": {}
+    },
+    "1141": {
+      "anchors": {
+        "express.belly": [
+          647,
+          281
+        ],
+        "east.belly": [
+          1047,
+          400
+        ]
+      },
+      "lines": {}
+    },
+    "1146": {
+      "anchors": {},
+      "lines": {
+        "west.crown": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              615,
+              40
+            ],
+            [
+              604,
+              282
+            ],
+            [
+              592,
+              525
+            ]
+          ]
+        },
+        "east.outer": {
+          "kind": "silhouette",
+          "pts": [
+            [
+              809,
+              40
+            ],
+            [
+              888,
+              282
+            ],
+            [
+              968,
+              525
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

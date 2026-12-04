@@ -1,0 +1,913 @@
+{
+ "shot": "l7_dock_a7",
+ "frames": {
+  "2740": {
+   "anchors": {
+    "frame.c1": [
+     165,
+     495
+    ],
+    "frame.c2": [
+     975,
+     478
+    ],
+    "frame.s5_mid": [
+     90,
+     360
+    ],
+    "frame.s0_mid": [
+     560,
+     492
+    ],
+    "frame.s1_mid": [
+     1060,
+     250
+    ],
+    "drum.red10": [
+     378,
+     200
+    ],
+    "drum.red60": [
+     570,
+     213
+    ],
+    "drum.arrowL": [
+     458,
+     128
+    ],
+    "drum.rim_front": [
+     560,
+     250
+    ]
+   },
+   "lines": {
+    "drum.silhouette_left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       190,
+       0
+      ],
+      [
+       205,
+       100
+      ],
+      [
+       255,
+       190
+      ],
+      [
+       330,
+       245
+      ]
+     ]
+    },
+    "drum.bottom_rim": {
+     "kind": "seam",
+     "pts": [
+      [
+       330,
+       245
+      ],
+      [
+       450,
+       262
+      ],
+      [
+       560,
+       265
+      ],
+      [
+       700,
+       250
+      ],
+      [
+       830,
+       195
+      ]
+     ]
+    },
+    "drum.silhouette_right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       865,
+       0
+      ],
+      [
+       870,
+       100
+      ],
+      [
+       850,
+       170
+      ]
+     ]
+    },
+    "frame_s0.upper_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       165,
+       488
+      ],
+      [
+       560,
+       488
+      ],
+      [
+       975,
+       472
+      ]
+     ]
+    },
+    "frame_s5.upper_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       20,
+       230
+      ],
+      [
+       90,
+       360
+      ],
+      [
+       165,
+       488
+      ]
+     ]
+    },
+    "frame_s1.upper_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       975,
+       472
+      ],
+      [
+       1060,
+       250
+      ],
+      [
+       1140,
+       40
+      ]
+     ]
+    },
+    "module_r.silhouette": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1100,
+       290
+      ],
+      [
+       1270,
+       290
+      ],
+      [
+       1270,
+       470
+      ],
+      [
+       1100,
+       450
+      ]
+     ]
+    },
+    "wire.a": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       200,
+       440
+      ],
+      [
+       340,
+       215
+      ]
+     ]
+    },
+    "wire.b": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       415,
+       490
+      ],
+      [
+       430,
+       230
+      ]
+     ]
+    },
+    "wire.c": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       530,
+       490
+      ],
+      [
+       520,
+       240
+      ]
+     ]
+    },
+    "wire.d": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       715,
+       480
+      ],
+      [
+       625,
+       240
+      ]
+     ]
+    },
+    "wire.e": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       960,
+       470
+      ],
+      [
+       720,
+       225
+      ]
+     ]
+    }
+   }
+  },
+  "2750": {
+   "anchors": {
+    "frame.c1": [
+     183,
+     451
+    ],
+    "frame.c3": [
+     1105,
+     245
+    ]
+   },
+   "lines": {}
+  },
+  "2760": {
+   "anchors": {
+    "frame.c1": [
+     244,
+     463
+    ],
+    "frame.s5_mid": [
+     256,
+     374
+    ],
+    "frame.s1_mid": [
+     848,
+     547
+    ],
+    "road.front": [
+     560,
+     250
+    ],
+    "armA.module_end": [
+     960,
+     200
+    ]
+   },
+   "lines": {
+    "road.outer_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       240,
+       100
+      ],
+      [
+       330,
+       200
+      ],
+      [
+       560,
+       250
+      ],
+      [
+       740,
+       250
+      ]
+     ]
+    },
+    "drum_low.silhouette_left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       360,
+       260
+      ],
+      [
+       365,
+       330
+      ],
+      [
+       400,
+       420
+      ]
+     ]
+    },
+    "armA.module_silhouette": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       740,
+       0
+      ],
+      [
+       760,
+       120
+      ],
+      [
+       790,
+       160
+      ],
+      [
+       960,
+       200
+      ],
+      [
+       1040,
+       100
+      ]
+     ]
+    },
+    "tunnelA.lower_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       960,
+       200
+      ],
+      [
+       1100,
+       280
+      ],
+      [
+       1260,
+       380
+      ]
+     ]
+    }
+   }
+  },
+  "2728": {
+   "anchors": {
+    "frame.c2": [
+     1205,
+     265
+    ],
+    "frame.s5_mid": [
+     82,
+     451
+    ],
+    "frame.s0_mid": [
+     791,
+     423
+    ],
+    "frame.s1_mid": [
+     1144,
+     24
+    ]
+   },
+   "lines": {}
+  },
+  "2742": {
+   "anchors": {
+    "frame.c3": [
+     1142,
+     68
+    ]
+   },
+   "lines": {}
+  },
+  "2752": {
+   "anchors": {
+    "frame.s5_mid": [
+     178,
+     338
+    ],
+    "frame.s0_mid": [
+     463,
+     518
+    ],
+    "frame.s1_mid": [
+     936,
+     431
+    ]
+   },
+   "lines": {}
+  },
+  "2700": {
+   "anchors": {
+    "frame.s5_a": [
+     200,
+     375
+    ],
+    "deck.box_row": [
+     330,
+     210
+    ]
+   },
+   "lines": {
+    "frame_s5.upper_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       0,
+       400
+      ],
+      [
+       640,
+       365
+      ],
+      [
+       1150,
+       295
+      ]
+     ]
+    },
+    "frame_s5.lower_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       0,
+       480
+      ],
+      [
+       700,
+       450
+      ],
+      [
+       1230,
+       390
+      ]
+     ]
+    }
+   }
+  },
+  "2710": {
+   "anchors": {
+    "frame.s0_c1end": [
+     900,
+     470
+    ]
+   },
+   "lines": {}
+  },
+  "2774": {
+   "anchors": {
+    "top.rim_front": [
+     600,
+     285
+    ]
+   },
+   "lines": {
+    "top.rim": {
+     "kind": "fold",
+     "pts": [
+      [
+       410,
+       200
+      ],
+      [
+       600,
+       285
+      ],
+      [
+       860,
+       190
+      ]
+     ]
+    },
+    "column.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       510,
+       0
+      ],
+      [
+       505,
+       100
+      ]
+     ]
+    },
+    "column.right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       760,
+       0
+      ],
+      [
+       765,
+       100
+      ]
+     ]
+    },
+    "road.outer_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       360,
+       280
+      ],
+      [
+       380,
+       380
+      ],
+      [
+       450,
+       450
+      ],
+      [
+       560,
+       480
+      ]
+     ]
+    }
+   }
+  },
+  "2790": {
+   "anchors": {
+    "outer.ring_L": [
+     340,
+     295
+    ],
+    "canister.L": [
+     160,
+     200
+    ]
+   },
+   "lines": {
+    "outer_ring.top_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       320,
+       300
+      ],
+      [
+       500,
+       240
+      ],
+      [
+       760,
+       240
+      ],
+      [
+       930,
+       280
+      ]
+     ]
+    },
+    "column.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       548,
+       100
+      ],
+      [
+       548,
+       500
+      ]
+     ]
+    }
+   }
+  },
+  "2804": {
+   "anchors": {
+    "canister.R_top": [
+     1125,
+     370
+    ]
+   },
+   "lines": {
+    "column.top_rim": {
+     "kind": "fold",
+     "pts": [
+      [
+       590,
+       380
+      ],
+      [
+       660,
+       372
+      ],
+      [
+       740,
+       385
+      ]
+     ]
+    },
+    "outer_ring.far_arc": {
+     "kind": "fold",
+     "pts": [
+      [
+       760,
+       470
+      ],
+      [
+       860,
+       485
+      ],
+      [
+       960,
+       520
+      ]
+     ]
+    },
+    "canister_r.silhouette": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1100,
+       370
+      ],
+      [
+       1100,
+       490
+      ],
+      [
+       1160,
+       490
+      ],
+      [
+       1160,
+       370
+      ]
+     ]
+    }
+   }
+  },
+  "2690": {
+   "anchors": {
+    "deck.box_row": [
+     480,
+     120
+    ]
+   },
+   "lines": {
+    "frame_s5.upper_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       580,
+       185
+      ],
+      [
+       900,
+       140
+      ],
+      [
+       1280,
+       85
+      ]
+     ]
+    },
+    "frame_s5.lower_chord": {
+     "kind": "fold",
+     "pts": [
+      [
+       640,
+       300
+      ],
+      [
+       950,
+       245
+      ],
+      [
+       1280,
+       190
+      ]
+     ]
+    },
+    "wall.top_edge": {
+     "kind": "step",
+     "pts": [
+      [
+       340,
+       330
+      ],
+      [
+       700,
+       315
+      ],
+      [
+       1000,
+       300
+      ]
+     ]
+    },
+    "deck_k2.box_row": {
+     "kind": "paint",
+     "pts": [
+      [
+       320,
+       130
+      ],
+      [
+       480,
+       120
+      ],
+      [
+       640,
+       105
+      ]
+     ]
+    }
+   }
+  },
+  "2650": {
+   "anchors": {
+    "deck.lip_k7": [
+     830,
+     455
+    ]
+   },
+   "lines": {
+    "deck_k6.lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       60,
+       215
+      ],
+      [
+       300,
+       280
+      ],
+      [
+       600,
+       340
+      ],
+      [
+       900,
+       345
+      ],
+      [
+       1150,
+       330
+      ]
+     ]
+    },
+    "deck_k7.lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       80,
+       300
+      ],
+      [
+       300,
+       370
+      ],
+      [
+       600,
+       440
+      ],
+      [
+       900,
+       445
+      ],
+      [
+       1180,
+       420
+      ]
+     ]
+    },
+    "foreground.blur_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       0,
+       200
+      ],
+      [
+       400,
+       230
+      ],
+      [
+       800,
+       270
+      ],
+      [
+       1280,
+       300
+      ]
+     ]
+    }
+   }
+  },
+  "2614": {
+   "anchors": {},
+   "lines": {
+    "deck_k7.lip_underside": {
+     "kind": "fold",
+     "pts": [
+      [
+       140,
+       60
+      ],
+      [
+       420,
+       150
+      ],
+      [
+       760,
+       250
+      ],
+      [
+       1100,
+       350
+      ],
+      [
+       1280,
+       410
+      ]
+     ]
+    },
+    "deck_k7.bracket": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       140,
+       60
+      ],
+      [
+       150,
+       190
+      ],
+      [
+       230,
+       290
+      ],
+      [
+       330,
+       360
+      ]
+     ]
+    },
+    "blade.top_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       330,
+       0
+      ],
+      [
+       800,
+       40
+      ],
+      [
+       1280,
+       160
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "drum": {
+   "shape": "ribbed cylinder R24 z0..50 about (17,3)",
+   "notes": "96 panel columns, bands, red plates z6, arrows z13"
+  },
+  "frame": {
+   "shape": "hexagonal box-truss ring, corners at az 175/242/304 about (19.85,2.29), Rc 44.75, top on a 4 deg tilted plane z~-3..-9"
+  },
+  "decks": {
+   "shape": "11 stacked ring decks z -3..-45 about (16.5,5), lips r 21-23.6"
+  },
+  "road": {
+   "shape": "walkway ring z30.5 r24..32.5"
+  },
+  "top": {
+   "shape": "rim z50-52 r28, cone r20->14 z53-62, 12-sided column r14 z62-100 about (19.5,3.3)"
+  },
+  "arms": {
+   "shape": "3 docking arms az -93/148/18 z49: 2 framed white boxes r25-50, tunnel r3.2 to r82, gold end"
+  },
+  "outer_ring": {
+   "shape": "ring r86 z37 with machinery chain and canisters (az 28 r92 to z90, az149 r84 to z92)"
+  }
+ },
+ "ratios": [
+  "drum width : frame width = 0.53 at 2740 (x 190..870)",
+  "frame bottom side spans x 165..975 at 2740, 60-66 deg corner spacing -> hexagon",
+  "column : drum radius = 14 : 24 (2774)"
+ ]
+}

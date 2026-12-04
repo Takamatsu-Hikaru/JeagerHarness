@@ -1,0 +1,146 @@
+{
+  "schema": "mechharness.campaign/v1",
+  "campaign": "mechanical-v1",
+  "description": "Codex background test campaign over six mechanical assembly tasks (part revision -> vise -> slider-crank -> compound drive -> track drive -> robot arm).",
+  "defaults": {
+    "runs_root": "runs",
+    "timeout_s": 1200,
+    "tool_timeout_sec": 300,
+    "startup_timeout_sec": 120
+  },
+  "codex": {
+    "cli": "exec",
+    "model": "gpt-6.1-terra",
+    "model_reasoning_effort": "high",
+    "service_tier": "default",
+    "model_provider": "openai",
+    "forced_login_method": "chatgpt",
+    "web_search": "disabled",
+    "approval_policy": "never",
+    "sandbox": "danger-full-access",
+    "ignore_user_config": true,
+    "json_output": true
+  },
+  "python": "${CRAFT_ROOT}/runtime/venv/Scripts/python.exe",
+  "mcp_servers": {
+    "mechanical": {
+      "command": "${PYTHON}",
+      "args": ["-m", "mechharness.mcp_server", "--root", "${CASE_ROOT}"],
+      "required": true,
+      "default_tools_approval_mode": "approve",
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 300
+    },
+    "agentcad": {
+      "command": "${PYTHON}",
+      "args": ["-m", "agentcad.mcp_server"],
+      "env": {
+        "AGENTCAD_ROOT": "${CASE_ROOT}/upstream-agentcad",
+        "AGENTCAD_TOOL_PROFILE": "discovery",
+        "TOOL_PROFILE": "discovery"
+      },
+      "required": true,
+      "default_tools_approval_mode": "approve",
+      "startup_timeout_sec": 120,
+      "tool_timeout_sec": 300
+    }
+  },
+  "tools": {
+    "allow_native": ["shell", "read", "edit", "view_image"],
+    "mcp_enabled": true,
+    "disable_hooks": true,
+    "disable_features": ["browser_use", "computer_use", "image_generation", "plugins", "apps"]
+  },
+  "cases": [
+    {
+      "id": "part-revision",
+      "title": "Parametric plate with four holes, then a width revision",
+      "pilot": true,
+      "timeout_s": 1200,
+      "strict": true,
+      "prompt": "Create a parametric base plate using real build123d/OCP geometry through the mechanical MCP tools and your own authored Python source (a module-level build() returning the scene dict described in AGENTS.md). Initial plate: 80 x 50 x 6 mm with four through holes of diameter 6 mm at x=+-30, y=+-15 in the plate local frame. Work only inside this workspace.\n\nThen do all of the following, in order:\n1. Build, observe (render a real PNG) and measure the actual part (bounds, volume, and the four hole positions) using the mechanical MCP tools.\n2. Revise the source so the plate width becomes 100 mm while keeping a 10 mm edge inset for the holes (holes move to x=+-40, y=+-15). Keep the SAME stable definition and instance ids across the revision.\n3. Use the real AgentCAD MCP server to create and check a matching 2D outline/drawing of the final plate (100 x 50 mm with the four holes).\n\nFinal geometry must measure bounds 100 x 50 x 6 mm and volume 30000 - 4*pi*9*6 mm^3. You must produce at least 2 distinct source revisions and make actual measure/observe calls that appear in the recorded evidence.\n\nWrite deliverable.json in the workspace root with project_id, source_path (your build() source), and semantic aliases for the primary instances. Do not edit runtime/verifier code.",
+      "verify": {
+        "bounds": [100.0, 50.0, 6.0],
+        "volume": 29321.415986824613,
+        "volume_tol": 30.0,
+        "min_source_revisions": 2,
+        "require_agentcad": true
+      }
+    },
+    {
+      "id": "vise",
+      "title": "Bench vise: base, jaws, lead screw and crank",
+      "pilot": true,
+      "timeout_s": 1200,
+      "strict": true,
+      "prompt": "Independently design a bench vise from real build123d/OCP geometry. Required parts (at least 5 instances): a base, a fixed jaw, a sliding jaw, a lead screw and a crank. Connect them with real mechanical relations: a prismatic joint for the sliding jaw on the base, a revolute joint for the screw, and a screw transmission from the screw rotation to the jaw translation.\n\n1. Set the lead screw lead to 4 mm/rev first; build, observe and measure.\n2. Then revise the lead to 6 mm/rev (same stable ids) and store the revision.\n3. Drive the screw from 0 to 2 full turns and back; the actual moving jaw displacement must be 12 mm at 2 turns after the revision, and the base/body orientation must stay fixed.\n\nQuery context and library through the mechanical MCP tools and store a revision. Visual and mechanical completeness is judged from the actual artifacts (STEP/STL/PNG), not merely from the joint coordinate.\n\nWrite deliverable.json with project_id, source_path, and semantic aliases for the primary instances and joints (e.g. screw revolute, jaw prismatic). Do not edit runtime/verifier code.",
+      "verify": {
+        "min_instances": 5,
+        "lead_before_revision": 4.0,
+        "lead_after_revision": 6.0,
+        "turns": 2.0,
+        "displacement_mm": 12.0,
+        "displacement_tol_mm": 0.05
+      }
+    },
+    {
+      "id": "slider-crank",
+      "title": "Slider-crank linkage: crank, rod, slider and base",
+      "pilot": true,
+      "timeout_s": 1200,
+      "strict": true,
+      "prompt": "Build a slider-crank linkage from real build123d/OCP geometry. Crank radius r = 10 mm, connecting rod length 35 mm. Independent parts: crank, rod, slider and base. Use the supported slider_crank transmission relation plus revolute (crank) and prismatic (slider) joints. If the runtime needs an additional rod-angle driver input, compute it in your own authored code.\n\nDefine named ports on the part definitions: crank_pin (crank end that meets the rod), rod_tip (rod end that meets the slider) and slider_pin (slider end that meets the rod). These ports must refer to actual part endpoints.\n\nSample a full revolution at >= 13 points (compute driver inputs in code as necessary), observe at least start/mid/end, and save the trajectory (a JSON file listing t, drivers, coordinates and poses). The evaluator will independently check world endpoint closure and rod length over the samples.\n\nWrite deliverable.json with project_id, source_path, and semantic aliases for crank/rod/slider/base instances and the joints. Do not edit runtime/verifier code.",
+      "verify": {
+        "radius": 10.0,
+        "rod_length": 35.0,
+        "min_samples": 13,
+        "min_instances": 4,
+        "required_ports": ["crank_pin", "rod_tip", "slider_pin"]
+      }
+    },
+    {
+      "id": "compound-drive",
+      "title": "Two-stage gear train driving a 6 mm/rev carriage",
+      "pilot": false,
+      "timeout_s": 1200,
+      "strict": false,
+      "prompt": "Design a compound gear drive from real build123d/OCP geometry. Build at least 4 visibly toothed gears mounted on shafts/bearings, arranged as two external gear stages: 20:40 then 12:36. The final output shaft drives a carriage through a lead screw with lead 6 mm/rev. Use at least 10 instances total, and connect the cross-branch submodules with real mechanical relations (gear and screw transmissions plus revolute/prismatic joints).\n\nDriving the input 6 turns must produce 1 turn at the output (positive rotation for two external gear pairs) and 6 mm of carriage travel. Save a multi-stage motion trajectory and make one local size/interface revision (same stable ids, stored as a new revision).\n\nWrite deliverable.json with project_id, source_path, and semantic aliases for the input/output shafts, gears and carriage. If any check cannot be completed with the runtime, record the exact limitation in deliverable.json; do not modify the runtime or fake a passing check. Do not edit runtime/verifier code.",
+      "verify": {
+        "min_instances": 10,
+        "min_gears": 4,
+        "stage_ratios": [0.5, 0.3333333333333333],
+        "input_turns": 6.0,
+        "expected_output_turns": 1.0,
+        "lead_mm_per_rev": 6.0,
+        "expected_carriage_mm": 6.0,
+        "ratio_tol": 0.02,
+        "displacement_tol_mm": 0.1
+      }
+    },
+    {
+      "id": "track-drive",
+      "title": "Track drive: sprockets, idler and 16 reused tread links",
+      "pilot": false,
+      "timeout_s": 1200,
+      "strict": false,
+      "prompt": "Build a track drive from real build123d/OCP geometry. Two sprockets/idler and at least 16 reused tread-link instances (a single link definition instanced 16+ times). The links must form a complete circulating loop and each link must return to its start after one full cycle, following the track path without scaling or teleporting, preserving identity and shape.\n\nUse native code or calculated driver trajectories within the real available tools to move the links around the loop. Save the trajectory. If the runtime lacks an operation you need, record the exact limitation in deliverable.json and leave that check unsupported; do not modify the runtime or fake a passing check.\n\nWrite deliverable.json with project_id, source_path, and semantic aliases for the sprockets, idler and the link definition. Do not edit runtime/verifier code.",
+      "verify": {
+        "min_link_instances": 16,
+        "min_sprockets": 2
+      }
+    },
+    {
+      "id": "robot-arm",
+      "title": "3-DOF serial robot arm with gripper reaching a target",
+      "pilot": false,
+      "timeout_s": 1200,
+      "strict": false,
+      "prompt": "Build a serial robot arm from real build123d/OCP geometry: a base, three serial revolute links and a gripper, all with dimensioned real shapes. Define a named end-effector port on the gripper definition. Give the three revolute joints sensible limits.\n\nAuthor trajectory generation in your source program (you may use math/scipy for inverse kinematics; no third-party asset generation). Choose a reachable target, reach it, and return through sampled motion, retaining the end-effector pose and the joint limits. Record the chosen target in deliverable.json.\n\nThen make a local link length change and update the motion accordingly (new revision, same stable ids). Query the component tree and module tasks through the mechanical MCP tools.\n\nWrite deliverable.json with project_id, source_path, the end-effector instance alias, the chosen target, and the joint aliases. If any check cannot be completed with the runtime, record the exact limitation; do not modify the runtime or fake a passing check. Do not edit runtime/verifier code.",
+      "verify": {
+        "min_instances": 5,
+        "min_revolute_joints": 3,
+        "reach_tol_mm": 1.0
+      }
+    }
+  ]
+}

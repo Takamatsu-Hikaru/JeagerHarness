@@ -1,0 +1,125 @@
+{
+ "shot": "_selftest",
+ "frames": {
+  "660": {
+   "anchors": {
+    "hull.top_front_left": [
+     575,
+     288
+    ],
+    "tower.top": [
+     700,
+     30
+    ],
+    "plume.nozzle": [
+     640,
+     380
+    ],
+    "ghost.point": [
+     100,
+     100
+    ]
+   },
+   "lines": {
+    "hull.silhouette_top": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       575,
+       288
+      ],
+      [
+       800,
+       270
+      ]
+     ]
+    },
+    "hull.side_fold": {
+     "kind": "fold",
+     "pts": [
+      [
+       760,
+       250
+      ],
+      [
+       770,
+       380
+      ]
+     ]
+    },
+    "tower.left_chord": {
+     "kind": "seam",
+     "pts": [
+      [
+       700,
+       30
+      ],
+      [
+       700,
+       420
+      ]
+     ]
+    },
+    "label.edge": {
+     "kind": "paint",
+     "pts": [
+      [
+       600,
+       280
+      ],
+      [
+       700,
+       280
+      ]
+     ]
+    }
+   }
+  },
+  "670": {
+   "anchors": {
+    "hull.top_front_left": [
+     545,
+     330
+    ],
+    "tower.top": [
+     700,
+     30
+    ]
+   },
+   "lines": {
+    "hull.silhouette_top": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       500,
+       250
+      ],
+      [
+       760,
+       250
+      ]
+     ]
+    },
+    "deck.step": {
+     "kind": "step",
+     "pts": [
+      [
+       0,
+       450
+      ],
+      [
+       1280,
+       440
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "hull": {
+   "shape": "box"
+  }
+ },
+ "ratios": []
+}

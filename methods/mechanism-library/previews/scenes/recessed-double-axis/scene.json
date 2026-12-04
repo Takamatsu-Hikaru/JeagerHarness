@@ -1,0 +1,95 @@
+{
+ "unit": "mm",
+ "up": "+Z",
+ "front": "-Y",
+ "materials": {
+  "body": {
+   "color": [
+    0.62,
+    0.64,
+    0.67
+   ],
+   "metallic": 0.0,
+   "roughness": 0.45
+  },
+  "moving": {
+   "color": [
+    0.85,
+    0.33,
+    0.06
+   ],
+   "metallic": 0.0,
+   "roughness": 0.4
+  },
+  "pin": {
+   "color": [
+    0.78,
+    0.79,
+    0.81
+   ],
+   "metallic": 1.0,
+   "roughness": 0.3
+  },
+  "dark": {
+   "color": [
+    0.05,
+    0.05,
+    0.06
+   ],
+   "metallic": 0.0,
+   "roughness": 0.4
+  }
+ },
+ "parts": [
+  {
+   "id": "fixed_frame",
+   "pieces": [
+    {
+     "name": "fixed_frame",
+     "material": "body",
+     "mesh": "meshes/fixed_frame.stl"
+    }
+   ]
+  },
+  {
+   "id": "vertical_pin",
+   "pieces": [
+    {
+     "name": "vertical_pin",
+     "material": "body",
+     "mesh": "meshes/vertical_pin.stl"
+    }
+   ]
+  },
+  {
+   "id": "pivot",
+   "pieces": [
+    {
+     "name": "pivot",
+     "material": "dark",
+     "mesh": "meshes/pivot.stl"
+    }
+   ]
+  },
+  {
+   "id": "horizontal_pin",
+   "pieces": [
+    {
+     "name": "horizontal_pin",
+     "material": "body",
+     "mesh": "meshes/horizontal_pin.stl"
+    }
+   ]
+  },
+  {
+   "id": "arm_socket",
+   "pieces": [
+    {
+     "name": "arm_socket",
+     "material": "moving",
+     "mesh": "meshes/arm_socket.stl"
+    }
+   ]
+  }
+ ]
+}

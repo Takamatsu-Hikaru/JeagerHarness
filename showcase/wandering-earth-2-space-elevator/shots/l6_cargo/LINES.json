@@ -1,0 +1,568 @@
+{
+ "shot": "l6_cargo",
+ "frames": {
+  "2475": {
+   "anchors": {
+    "morevfx.label": [
+     450,
+     410
+    ],
+    "end.port_a": [
+     272,
+     487
+    ],
+    "worker.helmet": [
+     830,
+     130
+    ]
+   },
+   "lines": {
+    "end_blanket.top": {
+     "kind": "step",
+     "pts": [
+      [
+       0,
+       300
+      ],
+      [
+       560,
+       300
+      ]
+     ]
+    },
+    "arm.axis": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       400,
+       330
+      ],
+      [
+       620,
+       160
+      ],
+      [
+       830,
+       0
+      ]
+     ]
+    },
+    "tank_ribbed.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       150,
+       70
+      ],
+      [
+       150,
+       300
+      ]
+     ]
+    }
+   }
+  },
+  "2499": {
+   "anchors": {
+    "morevfx.label": [
+     410,
+     378
+    ],
+    "end.port_a": [
+     225,
+     447
+    ]
+   },
+   "lines": {}
+  },
+  "2523": {
+   "anchors": {
+    "tank_big.top": [
+     600,
+     30
+    ]
+   },
+   "lines": {}
+  },
+  "2535": {
+   "anchors": {
+    "tank_big.top": [
+     580,
+     85
+    ],
+    "mast.top": [
+     699,
+     55
+    ],
+    "roof.rib_p9": [
+     855,
+     213
+    ],
+    "roof.rib_m2": [
+     997,
+     200
+    ],
+    "roof.rib_m13": [
+     1134,
+     187
+    ],
+    "roof.rib_m24": [
+     1265,
+     175
+    ]
+   },
+   "lines": {
+    "roof.near_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       680,
+       230
+      ],
+      [
+       1265,
+       192
+      ]
+     ]
+    },
+    "roof.far_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       720,
+       120
+      ],
+      [
+       1265,
+       87
+      ]
+     ]
+    },
+    "roof.rib_m2": {
+     "kind": "fold",
+     "pts": [
+      [
+       886,
+       118
+      ],
+      [
+       997,
+       192
+      ]
+     ]
+    },
+    "roof.rib_m13": {
+     "kind": "fold",
+     "pts": [
+      [
+       1015,
+       118
+      ],
+      [
+       1134,
+       185
+      ]
+     ]
+    }
+   }
+  },
+  "2547": {
+   "anchors": {
+    "tank_big.top": [
+     537,
+     144
+    ],
+    "mast.top": [
+     612,
+     130
+    ],
+    "roof.rib_p9": [
+     668,
+     256
+    ],
+    "roof.rib_m2": [
+     780,
+     257
+    ],
+    "roof.rib_m13": [
+     893,
+     258
+    ],
+    "roof.rib_m24": [
+     1000,
+     259
+    ],
+    "roof.hatch_start": [
+     1160,
+     260
+    ]
+   },
+   "lines": {
+    "roof.near_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       420,
+       256
+      ],
+      [
+       800,
+       258
+      ],
+      [
+       1270,
+       262
+      ]
+     ]
+    },
+    "roof.far_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       560,
+       185
+      ],
+      [
+       1270,
+       182
+      ]
+     ]
+    },
+    "side.ledge_bosses": {
+     "kind": "step",
+     "pts": [
+      [
+       270,
+       375
+      ],
+      [
+       1270,
+       385
+      ]
+     ]
+    },
+    "module.end_left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       205,
+       215
+      ],
+      [
+       165,
+       300
+      ],
+      [
+       170,
+       560
+      ]
+     ]
+    }
+   }
+  },
+  "2560": {
+   "anchors": {
+    "tank_big.top": [
+     500,
+     185
+    ],
+    "module.end_top_near": [
+     255,
+     240
+    ],
+    "roof.rib_m2": [
+     620,
+     271
+    ],
+    "roof.rib_m13": [
+     702,
+     279
+    ],
+    "roof.rib_m24": [
+     781,
+     288
+    ],
+    "roof.hatch_start": [
+     876,
+     297
+    ],
+    "cube.centre": [
+     130,
+     375
+    ]
+   },
+   "lines": {
+    "roof.near_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       460,
+       265
+      ],
+      [
+       850,
+       293
+      ],
+      [
+       1270,
+       350
+      ]
+     ]
+    },
+    "roof.far_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       550,
+       205
+      ],
+      [
+       1270,
+       270
+      ]
+     ]
+    },
+    "side.ledge_bosses": {
+     "kind": "step",
+     "pts": [
+      [
+       400,
+       368
+      ],
+      [
+       700,
+       392
+      ]
+     ]
+    },
+    "cube.outline": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       0,
+       265
+      ],
+      [
+       150,
+       240
+      ],
+      [
+       265,
+       420
+      ],
+      [
+       250,
+       510
+      ]
+     ]
+    }
+   }
+  },
+  "2577": {
+   "anchors": {
+    "ueg.centre": [
+     408,
+     321
+    ]
+   },
+   "lines": {}
+  },
+  "2590": {
+   "anchors": {
+    "ueg.centre": [
+     300,
+     261
+    ]
+   },
+   "lines": {
+    "module.roof_far": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       365,
+       203
+      ],
+      [
+       900,
+       340
+      ]
+     ]
+    }
+   }
+  },
+  "2595": {
+   "anchors": {
+    "drum.top_c": [
+     1100,
+     103
+    ]
+   },
+   "lines": {
+    "drum.left": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1030,
+       100
+      ],
+      [
+       1000,
+       450
+      ]
+     ]
+    },
+    "drum.right": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       1175,
+       100
+      ],
+      [
+       1170,
+       440
+      ]
+     ]
+    },
+    "wing_low.upper_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       300,
+       555
+      ],
+      [
+       720,
+       450
+      ]
+     ]
+    }
+   }
+  },
+  "2600": {
+   "anchors": {
+    "drum.top_c": [
+     960,
+     130
+    ]
+   },
+   "lines": {}
+  },
+  "2604": {
+   "anchors": {
+    "drum.top_c": [
+     875,
+     148
+    ],
+    "hull.edge_left": [
+     230,
+     330
+    ]
+   },
+   "lines": {
+    "hull.top_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       230,
+       330
+      ],
+      [
+       1280,
+       140
+      ]
+     ]
+    }
+   }
+  },
+  "2609": {
+   "anchors": {
+    "hull.edge_left": [
+     150,
+     300
+    ]
+   },
+   "lines": {
+    "hull.top_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       150,
+       300
+      ],
+      [
+       1280,
+       220
+      ]
+     ]
+    },
+    "blade.lower_edge": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       330,
+       0
+      ],
+      [
+       1280,
+       345
+      ]
+     ]
+    },
+    "hull.windows": {
+     "kind": "paint",
+     "pts": [
+      [
+       130,
+       445
+      ],
+      [
+       500,
+       445
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "roof": {
+   "shape": "quilted cushion grid in bays of 11 u between raised bright rib frames",
+   "notes": "near edge y=8, far edge y=-22, rib frames at x=9-11k; dark raised hatch from x=-35 to -57"
+  },
+  "superstructure": {
+   "shape": "stepped trays + quilted pads, short wide tank, tall thin mast",
+   "notes": "x 9..52; tank top T (21.5,-13.7,5.3); mast top T (13.5,-9.8,7.9)"
+  },
+  "near_side": {
+   "shape": "open gallery over a ledge with bosses, big pale plates, darker lower band",
+   "notes": "side frame y=22.5; ledges z -11 / -27; bottom -38 (points)"
+  },
+  "end_face": {
+   "shape": "pale quilted blanket with round white ports",
+   "notes": "x=52-55, y -10..6.5, top z=0 (hit_plane of 2475/2499 traces)"
+  },
+  "drum": {
+   "shape": "banded vertical cylinder",
+   "notes": "top centre T (-277,-21,86.5) rms 2.7 px over 2595/2600/2604"
+  },
+  "ueg_car": {
+   "shape": "dark stepped car with 'UEG'",
+   "notes": "moves: screen-tracked 2563-2609"
+  },
+  "cargo_cube": {
+   "shape": "white bevelled cube, dark recessed handles",
+   "notes": "passes the lens 2554-2560, screen-tracked to 2609"
+  },
+  "end_hull": {
+   "shape": "dark slab with orange window strip (camera-space)",
+   "notes": "top edge keyed to traces 2597-2609"
+  }
+ },
+ "ratios": [
+  "module roof width 30 u : bay length 11 u (2535/2547)",
+  "near side height 38 u = 1.15 x roof width",
+  "drum radius 21 u ~ roof width x 0.7 (2595)",
+  "cube 4.2 u ~ 1/7 of roof width"
+ ]
+}

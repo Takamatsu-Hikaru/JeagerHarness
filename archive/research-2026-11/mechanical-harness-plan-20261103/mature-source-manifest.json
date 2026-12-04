@@ -1,0 +1,141 @@
+[
+  {
+    "repo": "seansackowitz/mcp-freecad",
+    "sha": "685341437f26f2a62e0122cdb893d09ae30b5034",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 12477,
+        "sha256": "7e6ddb1b5e135813b664391d32df364af4e2b267a5544d53f361e3cbdb171dd1"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 985,
+        "sha256": "e1b500f86839c541bc006f6bce8df0c85102646c27c9f1bb72520d22bf4c9740"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "repo": "looooo/freecad.gears",
+    "sha": "83ec154b1925347622b61812f75d2ed51e956b9f",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 4706,
+        "sha256": "781ee2f1b636429c2194d06e167b96655a5af406c31984c55be3cfc3b6ce6d12"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 35149,
+        "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+      },
+      {
+        "path": "freecad/gears/connector.py",
+        "bytes": 17320,
+        "sha256": "3792a03cde9c2ae7096d7e08ec12a731b66a1ede489ef0848281a1902e290646"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "repo": "JakobThiessen/FreeCad_MCP_Server",
+    "sha": "f1ca258fb1aa4cc60add294cf3b1090157073097",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 22749,
+        "sha256": "518b23dc6144c11f9acdc777b9ca2ca5536d1c3007054992824421f1e7bb96ab"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 422,
+        "sha256": "4230fbb7d5d1de898809e6a4b27e0807fb81484d2fd46e66ede0bb51f7ca175b"
+      },
+      {
+        "path": "freecad_addon/freecad_ai_bridge/assembly_ops.py",
+        "bytes": 21983,
+        "sha256": "d914c5103ffe6944bec1ac5579d7bd6fa45544e2ab34f3f13a2c33ffa09cca6a"
+      },
+      {
+        "path": "src/freecad_mcp/server.py",
+        "bytes": 134923,
+        "sha256": "86b972863223ada463c1bf092e43aeeff5631afcc163b0b8874ba0c0ce212cd2"
+      },
+      {
+        "path": "docs/CONTRACTS.md",
+        "bytes": 54540,
+        "sha256": "d7bd12d3b1d5f9d282744cb2c2fcf14d6a23c51e714f2894d92c3448e8699280"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "repo": "neka-nat/freecad-mcp",
+    "sha": "8babe9927ce8e6e8fe7dd6ae2ffa2c93776e845a",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 2808,
+        "sha256": "6660a198366756b9fc99f87dfdb6515c9746158494bc805a492e7a8482bab121"
+      },
+      {
+        "path": "pyproject.toml",
+        "bytes": 967,
+        "sha256": "2695dd3297cf9b970dd0998a621468222f4fb0feb690ff390af37454098fc698"
+      },
+      {
+        "path": "src/freecad_mcp/server.py",
+        "bytes": 31279,
+        "sha256": "80aba311dd4e88a6d5908d5b53b6b959733bacff65ecb128679352491a26f84f"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "repo": "gumyr/bd_warehouse",
+    "sha": "c88b9a4ac5d6b3c7365ec2910e3b5575596ee38e",
+    "files": [
+      {
+        "path": "README.md",
+        "bytes": 2517,
+        "sha256": "7502dcb5b6ae866c563d84859bdad475cddf11c9a30b46100d34f5f6d0cae49b"
+      },
+      {
+        "path": "LICENSE",
+        "bytes": 11357,
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "src/bd_warehouse/gear.py",
+        "bytes": 88948,
+        "sha256": "44ef079e34c08bfd54400698d5fc01b6ab301eb3ac510bbdde9d43f7df17393f"
+      }
+    ],
+    "missing": []
+  },
+  {
+    "repo": "FreeCAD/FreeCAD",
+    "sha": "219c9931212e48ffe12326d531c237857d80c62e",
+    "files": [
+      {
+        "path": "src/Mod/Assembly/JointObject.py",
+        "bytes": 93182,
+        "sha256": "e430ef406257cb78070a3ad700281a6da71c76cf6813222a9a0e29581196df41"
+      },
+      {
+        "path": "src/Mod/Assembly/CommandCreateSimulation.py",
+        "bytes": 44651,
+        "sha256": "9d59900572dec7308f082f35bfe702775b32a202260b7877ec321bf4b2253e6a"
+      },
+      {
+        "path": "src/Mod/Assembly/App/AssemblyObject.cpp",
+        "bytes": 92120,
+        "sha256": "07bb85d913d810a4280a46425d7ccbd6fbc4eaf36d0718079c8ac8466e219ea6"
+      }
+    ],
+    "missing": [
+      "src/Mod/Assembly/SimulationObject.py"
+    ]
+  }
+]

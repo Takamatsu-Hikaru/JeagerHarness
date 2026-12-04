@@ -1,0 +1,16 @@
+import sys; sys.path.insert(0,r"D:\Craft\projects\shot-replica")
+import bpy, sr, os
+HERE=os.path.dirname(os.path.abspath(__file__))
+sc=sr.scene.reset(None,587,587)
+sc.render.resolution_x=320; sc.render.resolution_y=200; sc.render.resolution_percentage=100
+cam=sr.cam.make("cam", lens=50)
+cam.location=(0,-10,0); cam.rotation_euler=(1.5708,0,0)
+ob=sr.proj.quad_at("q",cam,587,[(0,0),(320,0),(320,200),(0,200)],20.0)
+m=bpy.data.materials.new("m"); m.use_nodes=True; nt=m.node_tree; nt.nodes.clear()
+o=nt.nodes.new("ShaderNodeOutputMaterial"); e=nt.nodes.new("ShaderNodeEmission")
+tc=nt.nodes.new("ShaderNodeTexCoord"); s=nt.nodes.new("ShaderNodeSeparateXYZ")
+nt.links.new(tc.outputs["Generated"],s.inputs[0])
+r=nt.nodes.new("ShaderNodeValToRGB"); r.color_ramp.elements[0].color=(1,0,0,1); r.color_ramp.elements[1].color=(0,0,1,1)
+nt.links.new(s.outputs["Y"],r.inputs[0]); nt.links.new(r.outputs[0],e.inputs[0]); nt.links.new(e.outputs[0],o.inputs["Surface"])
+ob.data.materials.append(m)
+sc.render.filepath=os.path.join(HERE,"dbg","ytest.png"); bpy.ops.render.render(write_still=True)

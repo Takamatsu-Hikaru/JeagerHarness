@@ -1,0 +1,19 @@
+{
+  "reference": "photo11, original 1024 x 1366",
+  "camera": "validation/head-registration.json -> camera_path; frozen",
+  "annotation_method": "Manual visible feature boundaries read from original photo and unchanged 3x crop; photo13 used to interpret shape, not score.",
+  "uncertainty_px": 5,
+  "crop": [375, 765, 550, 910],
+  "features": {
+    "nose": {
+      "polygon": [[440,783],[478,781],[480,811],[487,824],[483,834],[445,835],[438,826],[441,811]],
+      "scope": "Visible projecting nose bridge and tip below the goggles; excludes nose behind goggles.",
+      "geometry_threshold_mm": 0.20
+    },
+    "mouth": {
+      "polygon": [[406,858],[420,851],[446,850],[469,850],[489,854],[513,862],[519,874],[512,875],[505,867],[485,862],[468,861],[446,861],[423,862],[411,869],[406,877],[401,874]],
+      "scope": "Visible recessed mouth seam; excludes broad metallic highlight on lower face.",
+      "geometry_threshold_mm": 0.06
+    }
+  }
+}

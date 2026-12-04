@@ -1,0 +1,768 @@
+{
+ "shot": "l4_car01",
+ "frames": {
+  "2164": {
+   "anchors": {
+    "collar.left_shoe": [
+     450,
+     216
+    ],
+    "collar.right_shoe": [
+     564,
+     213
+    ]
+   },
+   "lines": {
+    "collar.upper_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       421,
+       220
+      ],
+      [
+       439,
+       217
+      ],
+      [
+       491,
+       223
+      ],
+      [
+       548,
+       220
+      ],
+      [
+       584,
+       217
+      ]
+     ]
+    },
+    "collar.fascia_sill": {
+     "kind": "step",
+     "pts": [
+      [
+       419,
+       243
+      ],
+      [
+       472,
+       244
+      ],
+      [
+       522,
+       241
+      ],
+      [
+       588,
+       246
+      ]
+     ]
+    },
+    "shoe.crosshead_span": {
+     "kind": "seam",
+     "pts": [
+      [
+       450,
+       216
+      ],
+      [
+       564,
+       213
+      ]
+     ]
+    }
+   }
+  },
+  "2170": {
+   "anchors": {
+    "collar.left_shoe": [
+     479,
+     203
+    ],
+    "collar.right_shoe": [
+     601,
+     200
+    ]
+   },
+   "lines": {
+    "collar.upper_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       447,
+       211
+      ],
+      [
+       468,
+       207
+      ],
+      [
+       512,
+       211
+      ],
+      [
+       568,
+       209
+      ],
+      [
+       625,
+       202
+      ]
+     ]
+    },
+    "collar.fascia_sill": {
+     "kind": "step",
+     "pts": [
+      [
+       445,
+       244
+      ],
+      [
+       493,
+       245
+      ],
+      [
+       540,
+       236
+      ],
+      [
+       590,
+       239
+      ],
+      [
+       631,
+       244
+      ]
+     ]
+    },
+    "shoe.crosshead_span": {
+     "kind": "seam",
+     "pts": [
+      [
+       479,
+       203
+      ],
+      [
+       601,
+       200
+      ]
+     ]
+    },
+    "cable.left_glint": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       229,
+       0
+      ],
+      [
+       207,
+       280
+      ],
+      [
+       181,
+       563
+      ]
+     ]
+    }
+   }
+  },
+  "2182": {
+   "anchors": {
+    "collar.left_shoe": [
+     574,
+     186
+    ],
+    "collar.right_shoe": [
+     709,
+     182
+    ]
+   },
+   "lines": {
+    "collar.upper_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       540,
+       199
+      ],
+      [
+       558,
+       193
+      ],
+      [
+       605,
+       196
+      ],
+      [
+       684,
+       191
+      ],
+      [
+       731,
+       190
+      ]
+     ]
+    },
+    "collar.fascia_sill": {
+     "kind": "step",
+     "pts": [
+      [
+       537,
+       238
+      ],
+      [
+       586,
+       238
+      ],
+      [
+       617,
+       229
+      ],
+      [
+       686,
+       229
+      ],
+      [
+       737,
+       235
+      ]
+     ]
+    },
+    "shoe.crosshead_span": {
+     "kind": "seam",
+     "pts": [
+      [
+       574,
+       186
+      ],
+      [
+       709,
+       182
+      ]
+     ]
+    }
+   }
+  },
+  "2192": {
+   "anchors": {
+    "collar.left_shoe": [
+     692,
+     190
+    ],
+    "collar.right_shoe": [
+     828,
+     188
+    ]
+   },
+   "lines": {
+    "collar.upper_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       690,
+       200
+      ],
+      [
+       720,
+       196
+      ],
+      [
+       773,
+       200
+      ],
+      [
+       824,
+       194
+      ],
+      [
+       861,
+       207
+      ]
+     ]
+    },
+    "collar.fascia_sill": {
+     "kind": "step",
+     "pts": [
+      [
+       689,
+       241
+      ],
+      [
+       730,
+       237
+      ],
+      [
+       784,
+       238
+      ],
+      [
+       839,
+       241
+      ],
+      [
+       879,
+       246
+      ]
+     ]
+    },
+    "shoe.crosshead_span": {
+     "kind": "seam",
+     "pts": [
+      [
+       692,
+       190
+      ],
+      [
+       828,
+       188
+      ]
+     ]
+    },
+    "carrier.lower_lip": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       215,
+       353
+      ],
+      [
+       236,
+       396
+      ],
+      [
+       298,
+       410
+      ],
+      [
+       358,
+       405
+      ]
+     ]
+    }
+   }
+  },
+  "2224": {
+   "anchors": {
+    "sleeve.A": [
+     1132,
+     250
+    ],
+    "sleeve.B": [
+     411,
+     175
+    ],
+    "sleeve.C": [
+     121,
+     328
+    ],
+    "sleeve.D": [
+     1048,
+     458
+    ],
+    "pad.corner": [
+     347,
+     404
+    ],
+    "coupler.a": [
+     568,
+     91
+    ],
+    "coupler.b": [
+     777,
+     109
+    ]
+   },
+   "lines": {
+    "pad.outer_lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       347,
+       404
+      ],
+      [
+       660,
+       445
+      ]
+     ]
+    },
+    "sleeve.C_rim": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       84,
+       329
+      ],
+      [
+       111,
+       337
+      ],
+      [
+       135,
+       335
+      ],
+      [
+       158,
+       323
+      ]
+     ]
+    },
+    "coupler.crown": {
+     "kind": "step",
+     "pts": [
+      [
+       568,
+       91
+      ],
+      [
+       777,
+       109
+      ]
+     ]
+    }
+   }
+  },
+  "2236": {
+   "anchors": {
+    "sleeve.A": [
+     1219,
+     313
+    ],
+    "sleeve.B": [
+     552,
+     99
+    ],
+    "sleeve.C": [
+     114,
+     246
+    ],
+    "coupler.a": [
+     570,
+     225
+    ],
+    "coupler.b": [
+     730,
+     283
+    ],
+    "pad.corner": [
+     281,
+     356
+    ]
+   },
+   "lines": {
+    "pad.outer_lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       281,
+       356
+      ],
+      [
+       545,
+       478
+      ]
+     ]
+    },
+    "sleeve.C_rim": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       80,
+       248
+      ],
+      [
+       104,
+       255
+      ],
+      [
+       132,
+       251
+      ],
+      [
+       151,
+       242
+      ]
+     ]
+    },
+    "coupler.crown": {
+     "kind": "step",
+     "pts": [
+      [
+       570,
+       225
+      ],
+      [
+       730,
+       283
+      ]
+     ]
+    }
+   }
+  },
+  "2246": {
+   "anchors": {
+    "sleeve.A": [
+     1154,
+     427
+    ],
+    "sleeve.B": [
+     730,
+     103
+    ],
+    "sleeve.C": [
+     237,
+     171
+    ],
+    "coupler.a": [
+     588,
+     215
+    ],
+    "coupler.b": [
+     659,
+     294
+    ],
+    "pad.corner": [
+     310,
+     282
+    ]
+   },
+   "lines": {
+    "pad.outer_lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       310,
+       282
+      ],
+      [
+       350,
+       425
+      ]
+     ]
+    },
+    "sleeve.C_rim": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       207,
+       166
+      ],
+      [
+       222,
+       174
+      ],
+      [
+       245,
+       175
+      ],
+      [
+       263,
+       168
+      ]
+     ]
+    },
+    "coupler.crown": {
+     "kind": "step",
+     "pts": [
+      [
+       588,
+       215
+      ],
+      [
+       659,
+       294
+      ]
+     ]
+    }
+   }
+  },
+  "2256": {
+   "anchors": {
+    "sleeve.A": [
+     976,
+     468
+    ],
+    "sleeve.B": [
+     897,
+     181
+    ],
+    "sleeve.C": [
+     429,
+     167
+    ],
+    "sleeve.D": [
+     239,
+     461
+    ],
+    "coupler.a": [
+     650,
+     230
+    ],
+    "coupler.b": [
+     628,
+     290
+    ],
+    "pad.corner": [
+     420,
+     258
+    ]
+   },
+   "lines": {
+    "pad.outer_lip": {
+     "kind": "fold",
+     "pts": [
+      [
+       420,
+       258
+      ],
+      [
+       326,
+       388
+      ]
+     ]
+    },
+    "sleeve.C_rim": {
+     "kind": "silhouette",
+     "pts": [
+      [
+       404,
+       166
+      ],
+      [
+       419,
+       171
+      ],
+      [
+       440,
+       171
+      ],
+      [
+       454,
+       167
+      ]
+     ]
+    },
+    "coupler.crown": {
+     "kind": "step",
+     "pts": [
+      [
+       650,
+       230
+      ],
+      [
+       628,
+       290
+      ]
+     ]
+    }
+   }
+  },
+  "2300": {
+   "anchors": {
+    "pod.number": [
+     405,
+     77
+    ],
+    "keeper.lower_right": [
+     817,
+     419
+    ]
+   },
+   "lines": {
+    "pod.number_bar": {
+     "kind": "paint",
+     "pts": [
+      [
+       386,
+       52
+      ],
+      [
+       401,
+       54
+      ]
+     ]
+    },
+    "pod.recess": {
+     "kind": "step",
+     "pts": [
+      [
+       454,
+       85
+      ],
+      [
+       450,
+       140
+      ],
+      [
+       449,
+       193
+      ],
+      [
+       491,
+       202
+      ]
+     ]
+    },
+    "keeper.lower_edge": {
+     "kind": "fold",
+     "pts": [
+      [
+       730,
+       418
+      ],
+      [
+       772,
+       418
+      ],
+      [
+       817,
+       419
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "parts": {
+  "collar": {
+   "shape": "Chamfered crosshead with inset fascia on a fluted cylinder",
+   "notes": "Upper lip and lower step define the fascia depth. The two front guide shoe centres set the metric scale and registration."
+  },
+  "shoe": {
+   "shape": "Opposed cable sockets joined by crosshead",
+   "notes": "Each socket is a cast boss on the physical collar. Its inboard face borders a recess."
+  },
+  "cable": {
+   "shape": "Multiple depths of smooth guide tubes",
+   "notes": "A broad near strand clears the distant collar between 2158 and 2164. Thin bright outer strands slide past the empty space beside it."
+  },
+  "carrier": {
+   "shape": "Drum, service decks and bridge trusses",
+   "notes": "The lower lip of the station carrier moves down behind the collar, first entering from above near 2187."
+  },
+  "sleeve": {
+   "shape": "Four flanged tether sleeves on the weathered 01 corner pods."
+  },
+  "coupler": {
+   "shape": "Suspended transverse carriage with two vertical guides; seats in the open well by 2232."
+  },
+  "pad": {
+   "shape": "Dark rectangular roof with smooth perimeter plates and four hinged leaves over the centre channel."
+  },
+  "pod": {
+   "shape": "Paired white end housings with C-shaped recess, hydraulic rams and dark number."
+  },
+  "keeper": {
+   "shape": "Forged underbody latch with transverse channel, recessed keeper and polished spindle",
+   "notes": "The folded lower edge terminates at the right mounting leg. The exit-plane estimate is checked against the independent 2300 projection."
+  }
+ },
+ "ratios": [
+  "At 2170, front sleeve spacing is 122 px against a 190 px crosshead width.",
+  "At 2170, bright fascia depth is about 34 px or 18% of crosshead width.",
+  "The guide rows span 37-38 m across the car; the sleeve spacing along the car is 52 m.",
+  "The crossbar attachment centres are 12.9 m apart. The carriage is 10 m above its seated height at 2224."
+ ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>机构工作台</title>
+<script src="/static/boot.js"></script>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <a class="brand" href="#observe">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="17" r="3.2"/><circle cx="17" cy="7" r="3.2"/><path d="M9.3 14.7l5.4-5.4"/></svg>
+      <span>机构工作台</span>
+    </a>
+    <label class="pick"><span>项目</span><select id="project" aria-label="项目"></select></label>
+    <nav id="nav" aria-label="工作台导航"></nav>
+    <div class="side-foot">
+      <div class="seg" id="theme" role="group" aria-label="外观">
+        <button data-theme="system">自动</button><button data-theme="light">浅色</button><button data-theme="dark">深色</button>
+      </div>
+      <p class="hint">只读页面 · 仅本机可访问</p>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div class="top-title"><h1 id="heading"></h1><p id="sub" class="muted"></p></div>
+      <input id="search" type="search" autocomplete="off" aria-label="搜索">
+    </header>
+    <p id="notice" class="muted" role="status">正在读取本地数据…</p>
+    <div id="content"></div>
+  </main>
+</div>
+<div id="drawer" class="drawer" hidden><div class="drawer-shade" data-close></div><aside class="drawer-body" id="drawer-body" aria-label="详情"></aside></div>
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lb-close" data-close aria-label="关闭">×</button>
+  <button class="lb-step" data-step="-1" aria-label="上一张">‹</button>
+  <figure><img id="lb-image" alt=""><figcaption id="lb-caption"></figcaption></figure>
+  <button class="lb-step" data-step="1" aria-label="下一张">›</button>
+</div>
+<script src="/static/viewer.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>

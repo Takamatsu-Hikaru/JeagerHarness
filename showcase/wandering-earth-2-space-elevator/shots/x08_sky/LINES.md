@@ -1,0 +1,5 @@
+﻿# x08_sky measurements
+
+The six cable traces mark visible strand centres in the western and eastern suspension fans at three camera pitches. The near western stays overlap the guideway in the opening. The upright western crown and raked eastern fan frame the cars at the end. These traces constrain the fan planes and angular strand widths in support_fix.py. Different strands occupy the same part of the image over time.
+
+The vehicle landmarks are the centres of the dark belly silhouettes. The corresponding empties sit inside the keel of each SEV-02. The six frames containing belly landmarks were withheld from all three travel fits. The reference often merges a pod or cable into the dark keel, so the measurement concerns the projected centre of the visible car body. The guide wires run through the pod mouths. The maintenance frame stays at the bottom of the launch span, and the flame and condensation trails hang below the corner bells. Direct daylight reaches the upper pod faces and leaves the underside in shade.

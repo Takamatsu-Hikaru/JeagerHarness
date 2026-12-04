@@ -1,0 +1,471 @@
+{
+  "schema": "mechharness.mechanism_library/v1",
+  "use_tags": ["收纳", "翻折", "滑动遮盖", "关节换位", "单向限位", "可拆", "两轴关节", "末端切换", "直线导向", "同步联动", "轴向止脱", "轴向旋转"],
+  "entries": [
+    {
+      "id": "native.captured-hinge",
+      "preview": {"view": {"scene": "previews/scenes/captured-hinge", "parts": [], "anchor": null, "focus": [], "frames": [{"label": "合拢", "frame": 0}, {"label": "展开 90°", "frame": 48}]}, "images": [{"file": "previews/captured-hinge__0.png", "caption": "合拢"}, {"file": "previews/captured-hinge__1.png", "caption": "展开 90°"}]},
+      "title": "双耳支承铰链与 C 形止脱件",
+      "tier": "native_template",
+      "uses": ["翻折", "轴向止脱"],
+      "use_examples": ["肩根或车门的单轴支承试件", "验证只看同轴或只看干涉会遗漏支承不足"],
+      "tags": ["铰链", "轴孔", "C扣", "止脱", "revolute", "retainer"],
+      "summary": "固定叉座的两耳分别支承真实销轴，活动臂绕 Z 轴翻折。销帽和槽内 C 形件定义轴向限位。",
+      "files": {"entry": "native/captured_hinge/entry.py", "checks": "native/captured_hinge/checks.py", "readme": "native/captured_hinge/README.md"},
+      "interfaces": ["fork.axis ↔ leaf.eye", "pin.groove ↔ keeper.seat"],
+      "states": ["closed", "open"],
+      "assembly_order": ["将活动臂环置于叉耳间并对齐孔", "从下侧沿 +Z 插入销轴", "在上侧槽处装入 C 形止脱件"],
+      "parameters_mm": {"bore_radius": 2.15, "shaft_radius": 2.0, "ear_thickness": 3.0, "leaf_eye_thickness": 6.4},
+      "coverage": "名义实体、轴孔和离散翻折。C 形件弹性装入、扣合力、止脱力和循环寿命待实体评估。"
+    },
+    {
+      "id": "native.recessed-double-axis",
+      "preview": {"view": {"scene": "previews/scenes/recessed-double-axis", "parts": [], "anchor": null, "focus": [], "frames": [{"label": "收在凹座里", "frame": 0}, {"label": "竖轴转出", "frame": 48}, {"label": "横轴翻折", "frame": 96}]}, "images": [{"file": "previews/recessed-double-axis__0.png", "caption": "收在凹座里"}, {"file": "previews/recessed-double-axis__1.png", "caption": "竖轴转出"}, {"file": "previews/recessed-double-axis__2.png", "caption": "横轴翻折"}]},
+      "title": "内嵌正交双轴肩座",
+      "tier": "native_template",
+      "uses": ["收纳", "翻折", "两轴关节", "轴向止脱"],
+      "tags": ["双轴", "内嵌", "肩座", "G1", "orthogonal pivot"],
+      "summary": "五件原生实体。固定叉座捕获竖销，转块携带横销让臂座翻折。",
+      "files": {"entry": "native/recessed_double_axis/entry.py", "checks": "native/recessed_double_axis/checks.py", "readme": "native/recessed_double_axis/README.md"},
+      "interfaces": ["fixed_frame ↔ vertical_pin ↔ pivot", "pivot ↔ horizontal_pin ↔ arm_socket"],
+      "states": ["recessed", "deployed"],
+      "coverage": "槽宽、臂长、轴深与间隙可调。两轴实测孔段和十对实体的离散姿态，含退销反例。"
+    },
+    {
+      "id": "native.reversible-dock",
+      "preview": {"view": {"scene": "previews/scenes/reversible-dock", "parts": [], "anchor": null, "focus": [], "frames": [{"label": "开闸，插舌在外", "frame": 0}, {"label": "插入到位", "frame": 48}, {"label": "落闸锁住", "frame": 96}]}, "images": [{"file": "previews/reversible-dock__0.png", "caption": "开闸，插舌在外"}, {"file": "previews/reversible-dock__1.png", "caption": "插入到位"}, {"file": "previews/reversible-dock__2.png", "caption": "落闸锁住"}]},
+      "title": "有闸舌的可逆直线对接",
+      "tier": "native_template",
+      "uses": ["可拆", "直线导向", "轴向止脱"],
+      "tags": ["滑槽", "导轨", "锁扣", "位姿", "dock", "latch"],
+      "summary": "导槽、插舌、活动闸门三个实体。提闸、入座和落闸按顺序完成，逆序可退出。",
+      "files": {"entry": "native/reversible_dock/entry.py", "checks": "native/reversible_dock/checks.py", "readme": "native/reversible_dock/README.md"},
+      "interfaces": ["housing guide ↔ tongue", "gate ↔ tongue recess"],
+      "states": ["removed", "locked"],
+      "coverage": "连续净空、带姿态的释放与扣合、轴向退出阻挡和错误顺序反例。"
+    },
+    {
+      "id": "freecad.lm8uu",
+      "preview": {"view": {"scene": "previews/scenes/lm8uu", "parts": [], "anchor": null, "focus": [], "frames": [{"label": "导入的 STEP", "frame": 0}]}, "images": [{"file": "previews/lm8uu__0.png", "caption": "导入的 STEP"}]},
+      "title": "FreeCAD-library LM8UU 直线轴承",
+      "tier": "inspected_asset",
+      "uses": ["直线导向"],
+      "tags": ["滑轨", "直线轴承", "伸缩", "linear bearing", "slider", "STEP"],
+      "summary": "现成轴承包络和孔。能作为圆杆滑动机构的尺寸参考和干涉代理。",
+      "files": {"step": "assets/freecad-lm8uu/LM8uu.stp", "editable": "assets/freecad-lm8uu/LM8uu.fcstd", "license": "assets/freecad-lm8uu/LICENSE-Assets.txt"},
+      "source": {"url": "https://github.com/FreeCAD/FreeCAD-library/tree/f5ca01cdcaa2f69b9295a6382719c2d90628780c/Mechanical%20Parts/Bearings/linear_bearings", "revision": "f5ca01cdcaa2f69b9295a6382719c2d90628780c", "author": "Juan Gonzalez-Gomez (Obijuan)", "license": "CC-BY-3.0", "license_url": "https://creativecommons.org/licenses/by/3.0/", "changes": "Unmodified upstream STEP and FreeCAD files."},
+      "interfaces": ["源坐标 +Z 圆杆轴", "名义内孔 8 mm", "外包络 15 × 15 × 24 mm"],
+      "coverage": "导入并复查真实 B-rep。滚珠、保持架和导轨承载行为未由这份简化实体表达。"
+    },
+    {
+      "id": "reference.g1-inset-dual-axis",
+      "title": "G1 驾驶室凹座与正交双轴转块",
+      "tier": "reference",
+      "uses": ["收纳", "翻折", "两轴关节"],
+      "tags": ["双轴", "内嵌", "肩座", "G1", "orthogonal pivot"],
+      "summary": "原始专利的车体凹座与上下支承捕获大臂转块竖轴，转块横轴再穿入大臂壳。小臂也通过嵌在壳角的正交转块连接。",
+      "source": {"url": "https://patents.google.com/patent/US4516948A/en", "revision": "US4516948A, figures 2 and 4", "author": "Takara Co., Ltd.", "license": "外链参考"},
+      "interfaces": ["躯干凹座 11a 的上下支承 11b ↔ 转块 31 的轴 32", "大臂侧孔 12a ↔ 转块轴 33", "大臂下端承座 12b ↔ 肘部转块轴 37", "小臂壳角凹座 14a 的对向支承 14b ↔ 肘部转块轴 36"],
+      "coverage": "可用于约束拓扑与零件归属。外壳内部没有精确量测的尺寸仍须定标。"
+    },
+    {
+      "id": "reference.bosl2-dovetail",
+      "title": "BOSL2 楔形燕尾滑道",
+      "tier": "reference",
+      "uses": ["直线导向"],
+      "tags": ["滑槽", "滑轨", "伸缩", "dovetail", "slider"],
+      "summary": "公母燕尾件可查长度、斜角、锥度和公差的参数选择，适合作为滑入式接口。",
+      "source": {"url": "https://github.com/BelfrySCAD/BOSL2/blob/ca677d0cf7a70fdd302dcbdb622e074ac2eaa5b3/joiners.scad", "documentation": "https://github.com/BelfrySCAD/BOSL2/wiki/joiners.scad", "revision": "ca677d0cf7a70fdd302dcbdb622e074ac2eaa5b3", "author": "BelfrySCAD contributors", "license": "BSD-2-Clause"},
+      "coverage": "上游参数化 OpenSCAD 源可读。行程限位和装入路径由实际装配追加验证。"
+    },
+    {
+      "id": "reference.bosl2-gears",
+      "title": "BOSL2 渐开线齿轮与接触参数",
+      "tier": "reference",
+      "uses": ["同步联动"],
+      "tags": ["齿轮", "同步", "联动", "gear", "coupling"],
+      "summary": "齿廓和中心距从模数、齿数和压力角推导。可用于左右机械同步的几何起点。",
+      "source": {"url": "https://github.com/BelfrySCAD/BOSL2/blob/ca677d0cf7a70fdd302dcbdb622e074ac2eaa5b3/gears.scad", "documentation": "https://github.com/BelfrySCAD/BOSL2/wiki/gears.scad", "revision": "ca677d0cf7a70fdd302dcbdb622e074ac2eaa5b3", "author": "BelfrySCAD contributors", "license": "BSD-2-Clause"},
+      "coverage": "上游开放参数化齿廓。壳体内的装配中心距、相位和侧隙按任务验证。"
+    },
+    {
+      "id": "reference.boxee-snap-latch",
+      "title": "boxee.scad 翻盖卡扣",
+      "tier": "reference",
+      "uses": ["翻折", "轴向止脱"],
+      "tags": ["卡扣", "对接", "锁扣", "扣座", "dock", "snap fit", "latch"],
+      "summary": "可查询翻转扣体、扣合座和铰链选择，并观察承载结构与弹性卡止的位置关系。",
+      "source": {"url": "https://github.com/conyx/boxee.scad/tree/469c910ff7d092228017d9044bbc27bb34753dc5", "revision": "469c910ff7d092228017d9044bbc27bb34753dc5", "author": "conyx", "license": "CC-BY-SA-4.0"},
+      "coverage": "参考上游开源装配，参数移植后还要看装入、止挡和释放空间。"
+    },
+    {
+      "id": "reference.fourbar-pmks",
+      "title": "WPI PMKS 平面四连杆",
+      "tier": "reference",
+      "uses": ["同步联动"],
+      "tags": ["四连杆", "闭环", "four-bar", "linkage"],
+      "summary": "用平面连杆长度和固定支点查看闭环的装配支路、关节位置和耦合轨迹。",
+      "source": {"url": "https://github.com/PMKS-Web/PMKS", "revision": "上游项目主页", "author": "PMKS+ team at Worcester Polytechnic Institute", "license": "MIT"},
+      "coverage": "平面闭环分析对照工具。三维实体回填、支承和止脱由 harness 检查。"
+    },
+    {
+      "id": "reference.joint-schematics",
+      "title": "交互机械建模的关节截面与止挡",
+      "tier": "reference",
+      "uses": ["翻折"],
+      "tags": ["关节", "截面", "球关节", "止挡", "hinge", "ball joint"],
+      "summary": "Gil Ureta 等人把运动关系与接触几何一起设计，补充材料给出了铰链、球铰等参数截面。",
+      "source": {"url": "https://panchagil.github.io/papers/mechanisms_extra.pdf", "revision": "CGF 2016 supplement", "author": "Francisca Gil Ureta, Chelsea Tymms, Denis Zorin", "license": "论文外链参考"},
+      "coverage": "关节放置和真实接触面的设计思路，后续可用在骨架拟合之后的实体生成。"
+    },
+    {
+      "id": "reference.twisty-snap-rotation",
+      "title": "SIGGRAPH 多轴拼块的弹性扣合与防脱转轴",
+      "tier": "reference",
+      "uses": ["轴向止脱", "轴向旋转"],
+      "tags": ["弹性扣", "八角扣", "分度研究", "扣合转轴", "snap fit", "rotation"],
+      "summary": "图 20 展示内芯、空心轴和带切缝的弹性装入方式。装配时两边各自挠曲，装好后芯轴可原地转动。",
+      "source": {"url": "https://web.engr.oregonstate.edu/~mjb/cs550/Projects/Papers/CTwistyJoints.pdf", "revision": "SIGGRAPH 2015 §7.3, DOI 10.1145/2766961", "author": "Timothy Sun, Changxi Zheng", "license": "论文外链参考"},
+      "coverage": "提供弹性装入与保持思路。八个停位所需的轮廓、回弹和分度力须另行设计与验证。"
+    },
+    {
+      "id": "reference.demo3-flip-crank",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["core", "AP_crank", "AP_cap", "BP_crank", "BP_cap"], "anchor": "core", "focus": ["AP_crank", "AP_cap", "BP_crank", "BP_cap"], "frames": [{"label": "普通形态", "frame": 0}, {"label": "超级形态", "frame": 2049}]}, "images": [{"file": "previews/demo3-flip-crank__0.png", "caption": "普通形态"}, {"file": "previews/demo3-flip-crank__1.png", "caption": "超级形态"}]},
+      "title": "180° 翻转换位曲柄",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "关节换位",
+        "翻折"
+      ],
+      "summary": "用半转把关节从一个位置移到另一个位置，使换位前后的关节轴线平行。把曲柄轴放在两目标点的中点，曲柄轴垂直于两点的连线。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_crank"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "演示换位角_deg": 180
+      },
+      "coverage": "中点规则要求两端在同一垂直于曲柄轴的平面。若被搬轴垂直于曲柄轴，半转保持轴线平行但反转有向轴。原型的带向端口需要另验。还需核对曲柄扫过的壳体空间和定位。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-cap-clevis",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["BP_crank", "BP_cap", "BP_ut"], "anchor": "BP_crank", "focus": [], "frames": [{"label": "直立", "frame": 2049}, {"label": "出拳", "frame": 1663}]}, "images": [{"file": "previews/demo3-cap-clevis__0.png", "caption": "直立"}, {"file": "previews/demo3-cap-clevis__1.png", "caption": "出拳"}]},
+      "title": "球帽与叉耳两轴肩髋",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "两轴关节"
+      ],
+      "summary": "用曲柄侧的销带球帽前后摆，再用球帽叉耳中的销带上段外展。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_cap",
+          "build_ut"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py",
+        "evidence_path": "D:/Craft/projects/kabutack-demo3/notes/LESSONS_for_harness.md"
+      },
+      "declared_ranges": {
+        "前后摆限位_rad": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "两轴中心偏置_mm": 5
+      },
+      "measured_ranges": {
+        "外展扫查限位_rad": [
+          -0.8,
+          0.8
+        ]
+      },
+      "coverage": "前后摆的输入限位来自关节表。外展扫查受当前装配和相邻关节姿态约束，两轴联动的全域未查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-roll-sleeve",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["AP_ut", "AP_lt", "AP_sh"], "anchor": "AP_ut", "focus": [], "frames": [{"label": "普通形态（作手臂）", "frame": 0}, {"label": "超级形态（作腿）", "frame": 2049}]}, "images": [{"file": "previews/demo3-roll-sleeve__0.png", "caption": "普通形态（作手臂）"}, {"file": "previews/demo3-roll-sleeve__1.png", "caption": "超级形态（作腿）"}]},
+      "title": "芯轴上的自转套筒",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "轴向旋转",
+        "末端切换"
+      ],
+      "summary": "套筒绕上段芯轴转动，切换肢体朝向，后段膝肘随套筒一起转。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_ut",
+          "build_lt"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "自转限位_rad": [
+          -3.141592653589793,
+          3.141592653589793
+        ],
+        "芯轴半径_mm": 2.7,
+        "套筒内半径_mm": 2.9
+      },
+      "coverage": "演示用过半转，支承长度因 A/B 段而异。轴向保持、磨损和多轴组合净空待查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-u-channel",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["AP_lt", "AP_sh"], "anchor": "AP_lt", "focus": [], "frames": [{"label": "伸直", "frame": 2049}, {"label": "下蹲时弯曲", "frame": 1100}]}, "images": [{"file": "previews/demo3-u-channel__0.png", "caption": "伸直"}, {"file": "previews/demo3-u-channel__1.png", "caption": "下蹲时弯曲"}]},
+      "title": "U 形槽单向膝肘",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "单向限位",
+        "翻折"
+      ],
+      "summary": "把活动舌置于 U 形槽内，给一侧弯曲留空间，用反向的槽壁约束运动。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_lt",
+          "build_shin_a",
+          "build_forearm_b"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py",
+        "evidence_path": "D:/Craft/projects/kabutack-demo3/notes/LESSONS_for_harness.md"
+      },
+      "declared_ranges": {
+        "关节表限位_rad": [
+          -0.05,
+          1.45
+        ]
+      },
+      "measured_ranges": {
+        "正向扫查上限_rad": 1.45
+      },
+      "coverage": "反向还允许 0.05 rad 的小行程。1.45 rad 来自当前装配扫查。需要独立验证实体止挡和承载。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-sliding-band",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["core", "band"], "anchor": "core", "focus": ["band"], "frames": [{"label": "普通形态", "frame": 0}, {"label": "超级形态", "frame": 2049}]}, "images": [{"file": "previews/demo3-sliding-band__0.png", "caption": "普通形态"}, {"file": "previews/demo3-sliding-band__1.png", "caption": "超级形态"}]},
+      "title": "带让位槽的滑动盖环",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "滑动遮盖",
+        "直线导向"
+      ],
+      "summary": "盖环沿机身内缩段滑动，切换脸和腰带的显露位置。两侧割槽让开换位曲柄。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/body.py",
+        "functions": [
+          "build_band"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "Z向行程_mm": [
+          0,
+          15.5
+        ],
+        "环壁厚_mm": 2,
+        "芯体内缩_mm": 2.3
+      },
+      "coverage": "让位槽尺寸跟着当前曲柄位置。全行程净空、导向余量和定位待查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-hatch-stowed-head",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["core", "hatch", "neck", "shead"], "anchor": "core", "focus": ["hatch", "neck", "shead"], "frames": [{"label": "头收在背舱里", "frame": 0}, {"label": "舱门打开，头翻出途中", "frame": 1239}, {"label": "头翻出到位", "frame": 2049}], "yaw": 2.5}, "images": [{"file": "previews/demo3-hatch-stowed-head__0.png", "caption": "头收在背舱里"}, {"file": "previews/demo3-hatch-stowed-head__1.png", "caption": "舱门打开，头翻出途中"}, {"file": "previews/demo3-hatch-stowed-head__2.png", "caption": "头翻出到位"}]},
+      "title": "背舱门与翻出式藏头",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "收纳",
+        "翻折"
+      ],
+      "summary": "先打开背舱门，再绕舱门上的轴翻出倒挂的头。头部铰链的承载板主体留在轴后，前沿为头部扫掠让位。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/body.py",
+        "functions": [
+          "build_hatch",
+          "build_neck",
+          "place_super_head"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py",
+        "evidence_path": "D:/Craft/projects/kabutack-demo3/checks/path_final_s0.log"
+      },
+      "declared_ranges": {
+        "舱门限位_rad": [
+          -1.75,
+          0
+        ],
+        "翻头限位_rad": [
+          0,
+          3.141592653589793
+        ]
+      },
+      "coverage": "朝向和动作顺序影响通行。更换头雕后要重查舱门、头、芯体三者的运动。最终全片终检未完成。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-folding-foot-slab",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["BP_sh", "BP_ankle", "BP_e1"], "anchor": "BP_sh", "focus": [], "frames": [{"label": "作腿：脚板展开", "frame": 0}, {"label": "作手臂：脚板折回", "frame": 2049}]}, "images": [{"file": "previews/demo3-folding-foot-slab__0.png", "caption": "作腿：脚板展开"}, {"file": "previews/demo3-folding-foot-slab__1.png", "caption": "作手臂：脚板折回"}]},
+      "title": "折叠脚板",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "收纳",
+        "翻折",
+        "末端切换"
+      ],
+      "summary": "B 肢作腿时展开脚板，作手臂时折回前臂。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_slab_b"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "关节表限位_deg": [
+          0,
+          90
+        ]
+      },
+      "coverage": "折起前后要查另一侧脚板和拳头的让位。无独立踝关节，承载和脚掌平贴待查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-toe-flap",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["AP_sh", "AP_ankle", "AP_e1"], "anchor": "AP_sh", "focus": [], "frames": [{"label": "作手臂：脚尖折回", "frame": 0}, {"label": "作腿：脚尖展开", "frame": 2049}]}, "images": [{"file": "previews/demo3-toe-flap__0.png", "caption": "作手臂：脚尖折回"}, {"file": "previews/demo3-toe-flap__1.png", "caption": "作腿：脚尖展开"}]},
+      "title": "翻板脚尖",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "收纳",
+        "翻折",
+        "末端切换"
+      ],
+      "summary": "A 肢作腿时展开脚尖延长接地面，作手臂时把脚尖折回。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "build_toe_a"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "关节表限位_deg": [
+          -90,
+          0
+        ]
+      },
+      "coverage": "脚尖随小腿转动。与对侧脚尖的间隙依赖折叠顺序，脚掌贴地角度和承载待查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-sliding-fist",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["AP_sh", "AP_ankle", "AP_e2"], "anchor": "AP_sh", "focus": [], "frames": [{"label": "作手臂：拳头伸出", "frame": 0}, {"label": "作腿：拳头收回", "frame": 2049}]}, "images": [{"file": "previews/demo3-sliding-fist__0.png", "caption": "作手臂：拳头伸出"}, {"file": "previews/demo3-sliding-fist__1.png", "caption": "作腿：拳头收回"}]},
+      "title": "轴向滑出拳头",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "收纳",
+        "直线导向",
+        "末端切换"
+      ],
+      "summary": "用导杆把拳头沿肢体轴伸出或收回，把脚和手的空间分时使用。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/limbs.py",
+        "functions": [
+          "_fist",
+          "build_fist_a",
+          "build_fist_b"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py"
+      },
+      "declared_ranges": {
+        "A行程_mm": [
+          0,
+          8
+        ],
+        "B行程_mm": [
+          0,
+          9.5
+        ]
+      },
+      "coverage": "A/B 行程方向相反。检查拳头和脚板的动作顺序。导杆止脱、定位和握持强度待查。",
+      "status": "demo 级，未做反例"
+    },
+    {
+      "id": "reference.demo3-removable-helmet",
+      "preview": {"view": {"scene": "D:/Craft/projects/kabutack-demo3/export/scene", "parts": ["core", "helmet", "neck"], "anchor": null, "focus": ["helmet"], "frames": [{"label": "戴着头盔", "frame": 0}, {"label": "头盔沿颈轴抬起", "frame": 1124}]}, "images": [{"file": "previews/demo3-removable-helmet__0.png", "caption": "戴着头盔"}, {"file": "previews/demo3-removable-helmet__1.png", "caption": "头盔沿颈轴抬起"}]},
+      "title": "带双侧手臂通道的可摘头盔",
+      "tier": "reference",
+      "tags": [
+        "demo3",
+        "卡布达"
+      ],
+      "uses": [
+        "可拆"
+      ],
+      "summary": "头盔套住颈块，两侧拱形通道让开手臂，沿颈轴抬起可摘下。",
+      "source": {
+        "path": "D:/Craft/projects/kabutack-demo3/cad/normal_head.py",
+        "functions": [
+          "build_helmet",
+          "_helmet_parts",
+          "_cavity"
+        ],
+        "motion_path": "D:/Craft/projects/kabutack-demo3/cad/assembly.py",
+        "evidence_path": "D:/Craft/projects/kabutack-demo3/notes/normal_head/verify_out.txt"
+      },
+      "declared_ranges": {
+        "手臂避让区半径_mm": 8.5
+      },
+      "measured_ranges": {
+        "颈块最小距离_mm": 0.32,
+        "手臂避让区最小距离_mm": 0.4,
+        "脸最小距离_mm": 0.542,
+        "抬起采样区间_mm": [0.5, 20],
+        "抬起采样点数": 12,
+        "抬起采样最大交体积_mm3": 0
+      },
+      "coverage": "净空来自帽盔验证输出。抬起方向按 HN 坐标 +Z 离散检查。扣紧、摘下后的运动和实物装配待查。",
+      "status": "demo 级，未做反例"
+    }
+  ]
+}

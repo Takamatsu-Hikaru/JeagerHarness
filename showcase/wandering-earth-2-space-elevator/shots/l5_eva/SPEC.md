@@ -1,0 +1,4 @@
+# L5 EVA
+2310–2474 at 30 fps, 1280 × 564. Camera rises beneath a rail-mounted work rig, circles past its double-door cargo cases and through the shaft to a second rider. Hard sun, opaque smoked helmets, black sky. Start from the previous black frame; the outgoing shot passes the right shin housing and reveals the next service module at left. The third rig sits higher on the rail.
+
+Rebuild the animated asset with `bash tools/bl.sh assets/eva_rig/build.py`, then `bash tools/bl.sh shots/l5_eva/build.py`. The five editable body/case paths come from `tools/prepare_subject.py`. The image measurements and recovered 35.71 mm camera remain in this folder. No outside plates are sampled in the render.
