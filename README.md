@@ -23,6 +23,12 @@ A workbench for coding agents that build mechanical parts and replicate real obj
 
 All replicas in this repository (the space-elevator shots of *The Wandering Earth 2*, the ToQ-Oh toy trains, Kabutack, G1 Optimus Prime, Jaeger-style mechs) are fan **tributes** made for technical study, **not for any commercial use**. All rights in those works, characters, names and designs belong to their owners. The repository contains only our own code, specs and notes, and no film frames or toy photographs. Rights holders who object can contact us and the material will be removed.
 
+## 许可证 / License
+
+代码、文档和我们自己做的模型以 [MIT](LICENSE) 许可发布。复刻对象本身（上面列出的作品、角色、外观设计）的权利不在此许可范围内，仍归原权利人所有。
+
+Our code, docs and models are released under the [MIT License](LICENSE). The replicated works themselves (the films, toys, characters and designs listed above) are not covered by this license; their rights remain with their owners.
+
 ## 入口 / Start here
 
 - `AGENTS.md`：给 agent 的入口，告诉它按任务先读什么。
